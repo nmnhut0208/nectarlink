@@ -7041,6 +7041,9 @@ pub fn report_reply_max_chars() -> u32 {
 }
 
 #[cfg(test)]
+mod conversion_tests;
+
+#[cfg(test)]
 mod tests {
     use super::*;
 
