@@ -8,6 +8,8 @@
 //! `EdgeDropWindow.qml` so dropping sends the files straight to the active
 //! phone (or shows a toast if no phone is online) without stealing focus.
 
+#![allow(unsafe_code)]
+
 use std::{
     cell::Cell,
     ffi::OsString,

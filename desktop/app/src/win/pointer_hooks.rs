@@ -18,6 +18,8 @@
 //! The hook procedures only read two atomics and queue an event: Windows
 //! drops a low-level hook that's slow to answer.
 
+#![allow(unsafe_code)]
+
 use std::sync::{
     Mutex,
     atomic::{AtomicBool, AtomicI32, Ordering},
