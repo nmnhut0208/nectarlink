@@ -1311,17 +1311,32 @@
 <context>
     <name>Battery</name>
     <message>
-        <location filename="rust_strings.h" line="86"/>
+        <location filename="rust_strings.h" line="87"/>
         <source>%1 is fully charged</source>
         <translation>%1はフル充電です</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="89"/>
+        <location filename="rust_strings.h" line="88"/>
+        <source>%1 reached %2%</source>
+        <translation>%1 が %2% になりました</translation>
+    </message>
+    <message>
+        <location filename="rust_strings.h" line="91"/>
+        <source>Plug it in soon.</source>
+        <translation>そろそろ充電してください。</translation>
+    </message>
+    <message>
+        <location filename="rust_strings.h" line="92"/>
+        <source>Unplug it to protect the battery.</source>
+        <translation>バッテリー保護のため充電を止めてください。</translation>
+    </message>
+    <message>
+        <location filename="rust_strings.h" line="93"/>
         <source>You can unplug it.</source>
         <translation>取り外しても構いません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="90"/>
+        <location filename="rust_strings.h" line="94"/>
         <source>Your phone</source>
         <translation>お使いのスマートフォン</translation>
     </message>
@@ -1331,14 +1346,42 @@
         <translation>%1 の充電量が %2% になりました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="88"/>
+        <location filename="rust_strings.h" line="86"/>
+        <source>%1 is at %2%</source>
+        <translation>%1 の残量は %2% です</translation>
+    </message>
+    <message>
+        <location filename="rust_strings.h" line="90"/>
         <source>%1&apos;s battery is low</source>
         <translation>%1のバッテリー残量が少なくなっています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="87"/>
+        <location filename="rust_strings.h" line="89"/>
         <source>%1% left. Charge it soon.</source>
         <translation>残り %1%。早めに充電してください。</translation>
+    </message>
+</context>
+<context>
+    <name>BatteryPillText</name>
+    <message>
+        <location filename="../qml/components/BatteryPillText.qml" line="24"/>
+        <source>Unplug · %1%</source>
+        <translation>外す · %1%</translation>
+    </message>
+    <message>
+        <location filename="../qml/components/BatteryPillText.qml" line="26"/>
+        <source>Charging</source>
+        <translation>充電中</translation>
+    </message>
+    <message>
+        <location filename="../qml/components/BatteryPillText.qml" line="28"/>
+        <source>Low · %1%</source>
+        <translation>低下 · %1%</translation>
+    </message>
+    <message>
+        <location filename="../qml/components/BatteryPillText.qml" line="29"/>
+        <source>Low</source>
+        <translation>低下</translation>
     </message>
 </context>
 <context>
@@ -1723,137 +1766,137 @@
 <context>
     <name>Calls</name>
     <message>
-        <location filename="rust_strings.h" line="91"/>
+        <location filename="rust_strings.h" line="95"/>
         <source>%1 call on %2</source>
         <translation>%2 の %1 通話</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="94"/>
+        <location filename="rust_strings.h" line="98"/>
         <source>Calling %1</source>
         <translation>%1に発信中</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="99"/>
+        <location filename="rust_strings.h" line="103"/>
         <source>Missed call from %1</source>
         <translation>%1からの不在着信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="101"/>
+        <location filename="rust_strings.h" line="105"/>
         <source>No microphone on this PC to talk with.</source>
         <translation>通話に使えるマイクがこのPCに見つかりません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="103"/>
+        <location filename="rust_strings.h" line="107"/>
         <source>On a call with %1</source>
         <translation>%1との通話中</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="106"/>
+        <location filename="rust_strings.h" line="110"/>
         <source>That call is over.</source>
         <translation>その通話は終了しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="109"/>
+        <location filename="rust_strings.h" line="113"/>
         <source>The call&apos;s sound went back to the phone because the phone stopped sending it. Some phones don&apos;t let apps keep a call&apos;s sound.</source>
         <translation>スマートフォンが通話の音声を送らなくなったため、通話の音声はスマートフォンに戻りました。通話の音声をアプリに渡し続けられないスマートフォンもあります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="113"/>
+        <location filename="rust_strings.h" line="117"/>
         <source>This phone doesn&apos;t let NectarLink reach its calls&apos; sound.</source>
         <translation>このスマートフォンではNectarLinkによる通話音声の取得が許可されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="114"/>
+        <location filename="rust_strings.h" line="118"/>
         <source>Unknown caller</source>
         <translation>不明な発信者</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="116"/>
+        <location filename="rust_strings.h" line="120"/>
         <source>Windows keeps NectarLink off the microphone. Turn on Settings › Privacy &amp; security › Microphone › Let desktop apps access your microphone, then try again.</source>
         <translation>Windows が NectarLink のマイク使用をブロックしています。設定 › プライバシーとセキュリティ › マイク › デスクトップ アプリがマイクにアクセスできるようにする をオンにして、もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="117"/>
+        <location filename="rust_strings.h" line="121"/>
         <source>macOS keeps NectarLink off the microphone. Turn on System Settings › Privacy &amp; Security › Microphone › NectarLink, then try again.</source>
         <translation>macOS が NectarLink のマイク使用をブロックしています。システム設定 › プライバシーとセキュリティ › マイク › NectarLink をオンにして、もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="107"/>
+        <location filename="rust_strings.h" line="111"/>
         <source>The PC&apos;s microphone couldn&apos;t be started. Pick another one in Settings › Camera &amp; Audio › Microphone for calls, or try again.</source>
         <translation>PC のマイクを開始できませんでした。設定 › カメラとオーディオ › 通話用マイク で別のマイクを選ぶか、もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="108"/>
+        <location filename="rust_strings.h" line="112"/>
         <source>The PC&apos;s speakers couldn&apos;t be started.</source>
         <translation>PCのスピーカーを起動できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="92"/>
+        <location filename="rust_strings.h" line="96"/>
         <source>%1 · on %2</source>
         <translation>%1 · %2 で</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="93"/>
+        <location filename="rust_strings.h" line="97"/>
         <source>Answer</source>
         <translation>応答</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="96"/>
+        <location filename="rust_strings.h" line="100"/>
         <source>Decline</source>
         <translation>拒否</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="97"/>
+        <location filename="rust_strings.h" line="101"/>
         <source>Earpiece</source>
         <translation>受話口</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="98"/>
+        <location filename="rust_strings.h" line="102"/>
         <source>End</source>
         <translation>通話終了</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="100"/>
+        <location filename="rust_strings.h" line="104"/>
         <source>Mute</source>
         <translation>ミュート</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="102"/>
+        <location filename="rust_strings.h" line="106"/>
         <source>On %1</source>
         <translation>%1 で</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="104"/>
+        <location filename="rust_strings.h" line="108"/>
         <source>Silence</source>
         <translation>消音</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="105"/>
+        <location filename="rust_strings.h" line="109"/>
         <source>Speaker</source>
         <translation>スピーカー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="115"/>
+        <location filename="rust_strings.h" line="119"/>
         <source>Unmute</source>
         <translation>ミュート解除</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="95"/>
+        <location filename="rust_strings.h" line="99"/>
         <source>Calls are turned off for this phone.</source>
         <translation>このスマートフォンでは通話がオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="110"/>
+        <location filename="rust_strings.h" line="114"/>
         <source>The phone couldn&apos;t place that call.</source>
         <translation>スマートフォンで発信できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="111"/>
+        <location filename="rust_strings.h" line="115"/>
         <source>The phone doesn&apos;t place calls for this PC. Allow it in the NectarLink app on the phone.</source>
         <translation>スマートフォンはこの PC からの発信を許可していません。スマートフォンの NectarLink アプリで許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="112"/>
+        <location filename="rust_strings.h" line="116"/>
         <source>The phone isn&apos;t connected.</source>
         <translation>スマートフォンが接続されていません。</translation>
     </message>
@@ -2244,39 +2287,47 @@
     </message>
 </context>
 <context>
+    <name>ChargeTargetPicker</name>
+    <message>
+        <location filename="../qml/components/ChargeTargetPicker.qml" line="22"/>
+        <source>%1%</source>
+        <translation>%1%</translation>
+    </message>
+</context>
+<context>
     <name>Chat</name>
     <message>
-        <location filename="rust_strings.h" line="118"/>
+        <location filename="rust_strings.h" line="122"/>
         <source>A note can have up to 8192 characters.</source>
         <translation>メモは最大 8192 文字までです。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="119"/>
+        <location filename="rust_strings.h" line="123"/>
         <source>New note</source>
         <translation>新しいメモ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="122"/>
+        <location filename="rust_strings.h" line="126"/>
         <source>That note was deleted.</source>
         <translation>そのメモは削除されました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="124"/>
+        <location filename="rust_strings.h" line="128"/>
         <source>Update NectarLink on the device to chat.</source>
         <translation>チャットするにはデバイスの NectarLink を更新してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="120"/>
+        <location filename="rust_strings.h" line="124"/>
         <source>Saved %1.</source>
         <translation>%1 を保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="121"/>
+        <location filename="rust_strings.h" line="125"/>
         <source>That file was moved or deleted.</source>
         <translation>そのファイルは移動または削除されています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="123"/>
+        <location filename="rust_strings.h" line="127"/>
         <source>The file couldn&apos;t be saved there. Choose another folder.</source>
         <translation>そこにはファイルを保存できませんでした。別のフォルダーを選んでください。</translation>
     </message>
@@ -2445,67 +2496,67 @@
 <context>
     <name>Clipboard</name>
     <message>
-        <location filename="rust_strings.h" line="125"/>
+        <location filename="rust_strings.h" line="129"/>
         <source>Copied from %1</source>
         <translation>%1からコピーしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="126"/>
+        <location filename="rust_strings.h" line="130"/>
         <source>Copied from %1.</source>
         <translation>%1からコピーしました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="127"/>
+        <location filename="rust_strings.h" line="131"/>
         <source>Copied to clipboard</source>
         <translation>クリップボードにコピーしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="128"/>
+        <location filename="rust_strings.h" line="132"/>
         <source>Sending copied files to %1…</source>
         <translation>コピーしたファイルを%1に送信…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="129"/>
+        <location filename="rust_strings.h" line="133"/>
         <source>Sent to %1.</source>
         <translation>%1 に送信しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="130"/>
+        <location filename="rust_strings.h" line="134"/>
         <source>That clip is no longer in clipboard history.</source>
         <translation>そのクリップはクリップボードの履歴から消えました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="131"/>
+        <location filename="rust_strings.h" line="135"/>
         <source>That image can&apos;t be read.</source>
         <translation>その画像は読み取れません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="132"/>
+        <location filename="rust_strings.h" line="136"/>
         <source>That image is too large to send.</source>
         <translation>その画像は大きすぎて送信できません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="133"/>
+        <location filename="rust_strings.h" line="137"/>
         <source>That&apos;s too much text to send at once.</source>
         <translation>一度に送信するにはテキストが多すぎます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="134"/>
+        <location filename="rust_strings.h" line="138"/>
         <source>The clipboard is turned off for %1.</source>
         <translation>%1 のクリップボードがオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="135"/>
+        <location filename="rust_strings.h" line="139"/>
         <source>There&apos;s no text, image, or file on the clipboard.</source>
         <translation>クリップボードにテキスト、画像、ファイルはありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="136"/>
+        <location filename="rust_strings.h" line="140"/>
         <source>Update NectarLink on %1 to send it images.</source>
         <translation>画像を送信するには、%1でNectarLinkを更新してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="137"/>
+        <location filename="rust_strings.h" line="141"/>
         <source>What you copied is marked private by its app, so it wasn&apos;t sent.</source>
         <translation>コピーしたものはアプリ側で非公開に設定されているため、送信されませんでした。</translation>
     </message>
@@ -2601,807 +2652,807 @@
         <translation>%1 · %2 ms</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="145"/>
+        <location filename="rust_strings.h" line="149"/>
         <source>Browse all 28 features, live capability status, and where to find them</source>
         <translation>全28種類の機能、リアルタイムの動作状況、および各機能の場所を確認できます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="146"/>
+        <location filename="rust_strings.h" line="150"/>
         <source>Browse phone storage in File Explorer</source>
         <translation>エクスプローラーでスマートフォンのストレージを参照する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="147"/>
+        <location filename="rust_strings.h" line="151"/>
         <source>Call %1</source>
         <translation>%1 に発信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="149"/>
+        <location filename="rust_strings.h" line="153"/>
         <source>Calling %1 on %2…</source>
         <translation>%2 で %1 に発信中…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="153"/>
+        <location filename="rust_strings.h" line="157"/>
         <source>Capture a photo on your phone and paste it into the active window</source>
         <translation>スマートフォンで写真を撮影し、アクティブなウィンドウに貼り付ける</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="154"/>
+        <location filename="rust_strings.h" line="158"/>
         <source>Check Wake-on-LAN status in Settings</source>
         <translation>設定でWake-on-LANの状態を確認する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="157"/>
+        <location filename="rust_strings.h" line="161"/>
         <source>Connection Doctor</source>
         <translation>接続診断</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="158"/>
+        <location filename="rust_strings.h" line="162"/>
         <source>Continue copied video on phone</source>
         <translation>スマートフォンでコピーした動画の続きを再生</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="160"/>
+        <location filename="rust_strings.h" line="164"/>
         <source>Copied image</source>
         <translation>コピーした画像</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="161"/>
+        <location filename="rust_strings.h" line="165"/>
         <source>Copied number</source>
         <translation>コピー済みの番号</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="162"/>
+        <location filename="rust_strings.h" line="166"/>
         <source>Copy: %1</source>
         <translation>コピー: %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="164"/>
+        <location filename="rust_strings.h" line="168"/>
         <source>Customize Home</source>
         <translation>ホームをカスタマイズ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="167"/>
+        <location filename="rust_strings.h" line="171"/>
         <source>Diagnose and fix firewall, discovery, or network issues</source>
         <translation>ファイアウォール、検出、またはネットワークの問題を診断して解決する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="171"/>
+        <location filename="rust_strings.h" line="175"/>
         <source>Features guide</source>
         <translation>機能ガイド</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="173"/>
+        <location filename="rust_strings.h" line="177"/>
         <source>Find %1</source>
         <translation>%1を検索</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="174"/>
+        <location filename="rust_strings.h" line="178"/>
         <source>Find my phone</source>
         <translation>スマートフォンを探す</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="177"/>
+        <location filename="rust_strings.h" line="181"/>
         <source>From %1</source>
         <translation>%1から</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="189"/>
+        <location filename="rust_strings.h" line="193"/>
         <source>Hand off document to phone</source>
         <translation>ドキュメントをスマートフォンに転送</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="191"/>
+        <location filename="rust_strings.h" line="195"/>
         <source>Handoff · Doc</source>
         <translation>ハンドオフ · ドキュメント</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="192"/>
+        <location filename="rust_strings.h" line="196"/>
         <source>Handoff · Map</source>
         <translation>ハンドオフ · マップ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="193"/>
+        <location filename="rust_strings.h" line="197"/>
         <source>Handoff · Video</source>
         <translation>ハンドオフ · ビデオ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="194"/>
+        <location filename="rust_strings.h" line="198"/>
         <source>Hide Shelf</source>
         <translation>Shelf を非表示にする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="195"/>
+        <location filename="rust_strings.h" line="199"/>
         <source>Make %1 ring at full volume</source>
         <translation>%1を最大音量で鳴らす</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="196"/>
+        <location filename="rust_strings.h" line="200"/>
         <source>Make phone ring at full volume</source>
         <translation>スマートフォンを最大音量で鳴らす</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="198"/>
+        <location filename="rust_strings.h" line="202"/>
         <source>Mirror %1</source>
         <translation>%1 をミラーリング</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="199"/>
+        <location filename="rust_strings.h" line="203"/>
         <source>Mirror Apps</source>
         <translation>アプリのミラーリング</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="200"/>
+        <location filename="rust_strings.h" line="204"/>
         <source>Mirror phone screen</source>
         <translation>スマートフォンの画面をミラーリング</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="202"/>
+        <location filename="rust_strings.h" line="206"/>
         <source>Move, resize, hide or add the cards on Home</source>
         <translation>ホームのカードを移動、サイズ変更、非表示、追加します</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="203"/>
+        <location filename="rust_strings.h" line="207"/>
         <source>Mute %1&apos;s ringer</source>
         <translation>%1の着信音をミュートする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="206"/>
+        <location filename="rust_strings.h" line="210"/>
         <source>No physical network adapter found for Wake-on-LAN.</source>
         <translation>Wake-on-LAN用の物理ネットワーク アダプターが見つかりませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="211"/>
+        <location filename="rust_strings.h" line="215"/>
         <source>Open %1</source>
         <translation>%1を開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="212"/>
+        <location filename="rust_strings.h" line="216"/>
         <source>Open %1 in a window from %2</source>
         <translation>%2 から %1 をウィンドウで開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="213"/>
+        <location filename="rust_strings.h" line="217"/>
         <source>Open %1&apos;s Cloud Files folder in Explorer</source>
         <translation>%1のCloud Filesフォルダーをエクスプローラーで開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="214"/>
+        <location filename="rust_strings.h" line="218"/>
         <source>Open Shelf</source>
         <translation>Shelf を開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="215"/>
+        <location filename="rust_strings.h" line="219"/>
         <source>Open conversation on %1</source>
         <translation>%1で会話を開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="216"/>
+        <location filename="rust_strings.h" line="220"/>
         <source>Open copied link on phone</source>
         <translation>コピーしたリンクをスマートフォンで開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="217"/>
+        <location filename="rust_strings.h" line="221"/>
         <source>Open copied location in Maps on phone</source>
         <translation>コピーした場所をスマートフォンのマップで開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="218"/>
+        <location filename="rust_strings.h" line="222"/>
         <source>Open last photo</source>
         <translation>直前の写真を開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="219"/>
+        <location filename="rust_strings.h" line="223"/>
         <source>Open last photo from %1</source>
         <translation>%1 から最後の写真を開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="220"/>
+        <location filename="rust_strings.h" line="224"/>
         <source>Open newest photo or screenshot</source>
         <translation>最新の写真またはスクリーンショットを開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="221"/>
+        <location filename="rust_strings.h" line="225"/>
         <source>Open the newest photo or screenshot from %1</source>
         <translation>%1 から最新の写真またはスクリーンショットを開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="222"/>
+        <location filename="rust_strings.h" line="226"/>
         <source>Open voice recordings folder for %1</source>
         <translation>%1 の音声録音フォルダーを開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="223"/>
+        <location filename="rust_strings.h" line="227"/>
         <source>Opened Recordings folder. Start a voice note in NectarLink on %1 to send it here.</source>
         <translation>録音フォルダーを開きました。%1 の NectarLink でボイスメモを開始して、ここに送信します。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="225"/>
+        <location filename="rust_strings.h" line="229"/>
         <source>Pair a new phone</source>
         <translation>新しいスマートフォンをペアリングする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="226"/>
+        <location filename="rust_strings.h" line="230"/>
         <source>Pause phone notifications</source>
         <translation>スマートフォンの通知を一時停止する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="229"/>
+        <location filename="rust_strings.h" line="233"/>
         <source>Place a phone call or open in dialer</source>
         <translation>電話をかける、またはダイヤラーを開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="230"/>
+        <location filename="rust_strings.h" line="234"/>
         <source>Place call on %1</source>
         <translation>%1に電話をかける</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="231"/>
+        <location filename="rust_strings.h" line="235"/>
         <source>Quick Toggles</source>
         <translation>クイック切り替え</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="233"/>
+        <location filename="rust_strings.h" line="237"/>
         <source>Re-open the step-by-step setup walkthrough</source>
         <translation>ステップバイステップのセットアップ手順を再表示する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="234"/>
+        <location filename="rust_strings.h" line="238"/>
         <source>Ready on %1</source>
         <translation>%1で準備完了</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="235"/>
+        <location filename="rust_strings.h" line="239"/>
         <source>Recent Activity</source>
         <translation>最近のアクティビティ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="237"/>
+        <location filename="rust_strings.h" line="241"/>
         <source>Reconnect paired phones and refresh notifications and media</source>
         <translation>ペアリング済みのスマートフォンを再接続し、通知とメディアを更新する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="238"/>
+        <location filename="rust_strings.h" line="242"/>
         <source>Record voice</source>
         <translation>音声を録音</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="240"/>
+        <location filename="rust_strings.h" line="244"/>
         <source>Resume phone notifications</source>
         <translation>スマートフォンの通知を再開する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="244"/>
+        <location filename="rust_strings.h" line="248"/>
         <source>Ringer: Silent</source>
         <translation>着信音：サイレント</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="245"/>
+        <location filename="rust_strings.h" line="249"/>
         <source>Ringer: Sound</source>
         <translation>着信音：サウンド</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="246"/>
+        <location filename="rust_strings.h" line="250"/>
         <source>Ringer: Vibrate</source>
         <translation>着信音：バイブレーション</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="247"/>
+        <location filename="rust_strings.h" line="251"/>
         <source>Ringing %1…</source>
         <translation>%1が鳴っています…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="249"/>
+        <location filename="rust_strings.h" line="253"/>
         <source>Scan a document on your phone and paste it into the active window</source>
         <translation>スマートフォンでドキュメントをスキャンし、アクティブなウィンドウに貼り付ける</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="250"/>
+        <location filename="rust_strings.h" line="254"/>
         <source>Scan document with phone</source>
         <translation>スマートフォンでドキュメントをスキャンする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="252"/>
+        <location filename="rust_strings.h" line="256"/>
         <source>Send a document to %1 and open it automatically upon arrival</source>
         <translation>%1 にドキュメントを送信し、到着時に自動的に開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="254"/>
+        <location filename="rust_strings.h" line="258"/>
         <source>Send clipboard</source>
         <translation>クリップボードを送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="255"/>
+        <location filename="rust_strings.h" line="259"/>
         <source>Send clipboard to %1</source>
         <translation>クリップボードを%1に送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="256"/>
+        <location filename="rust_strings.h" line="260"/>
         <source>Send copied text or image</source>
         <translation>コピーしたテキストや画像を送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="257"/>
+        <location filename="rust_strings.h" line="261"/>
         <source>Send copied text or image to %1</source>
         <translation>コピーしたテキストまたは画像を %1 に送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="258"/>
+        <location filename="rust_strings.h" line="262"/>
         <source>Send live keystrokes and text to %1 without screen mirroring</source>
         <translation>画面ミラーリングなしで、キー入力とテキストを%1に送信する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="259"/>
+        <location filename="rust_strings.h" line="263"/>
         <source>Set %1&apos;s ringer mode to normal sound</source>
         <translation>%1の着信音モードを通常のサウンドに設定する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="260"/>
+        <location filename="rust_strings.h" line="264"/>
         <source>Set %1&apos;s ringer mode to vibrate</source>
         <translation>%1の着信音モードをバイブレーションに設定する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="262"/>
+        <location filename="rust_strings.h" line="266"/>
         <source>Setup walkthrough</source>
         <translation>セットアップ手順</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="264"/>
+        <location filename="rust_strings.h" line="268"/>
         <source>Show QR code and pairing code to link another phone</source>
         <translation>別のスマートフォンを連携するためのQRコードとペアリングコードを表示する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="265"/>
+        <location filename="rust_strings.h" line="269"/>
         <source>Slide-out edge panel with latest photo, screenshot, clipboard, and recent files</source>
         <translation>最新の写真、スクリーンショット、クリップボード、最近使用したファイルを表示するスライドアウト式エッジパネル</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="266"/>
+        <location filename="rust_strings.h" line="270"/>
         <source>Start a new message conversation</source>
         <translation>新しいメッセージのやり取りを開始する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="267"/>
+        <location filename="rust_strings.h" line="271"/>
         <source>Starting phone webcam…</source>
         <translation>スマートフォンのウェブカメラを起動しています…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="268"/>
+        <location filename="rust_strings.h" line="272"/>
         <source>Stop phone webcam</source>
         <translation>スマートフォンのウェブカメラを停止</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="269"/>
+        <location filename="rust_strings.h" line="273"/>
         <source>Stop pop-ups for a while. They still collect on Home.</source>
         <translation>しばらくポップアップを停止します。通知は引き続きホームに表示されます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="271"/>
+        <location filename="rust_strings.h" line="275"/>
         <source>Stop typing on phone</source>
         <translation>スマートフォンでの入力を停止</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="272"/>
+        <location filename="rust_strings.h" line="276"/>
         <source>Stopped phone webcam.</source>
         <translation>スマートフォンのウェブカメラを停止しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="273"/>
+        <location filename="rust_strings.h" line="277"/>
         <source>Stream %1&apos;s camera into the NectarLink virtual webcam</source>
         <translation>%1のカメラ映像をNectarLinkの仮想ウェブカメラにストリーミングする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="274"/>
+        <location filename="rust_strings.h" line="278"/>
         <source>Stream %1&apos;s screen in a desktop window</source>
         <translation>%1の画面をデスクトップウィンドウでストリーミングする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="275"/>
+        <location filename="rust_strings.h" line="279"/>
         <source>Switch Bluetooth on %1</source>
         <translation>%1のBluetoothをオンにする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="276"/>
+        <location filename="rust_strings.h" line="280"/>
         <source>Switch Do Not Disturb on %1</source>
         <translation>%1のサイレント モードを切り替える</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="277"/>
+        <location filename="rust_strings.h" line="281"/>
         <source>Switch Wi-Fi on %1</source>
         <translation>%1 のWi-Fiをオンにする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="278"/>
+        <location filename="rust_strings.h" line="282"/>
         <source>Switch to %1</source>
         <translation>%1に切り替える</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="279"/>
+        <location filename="rust_strings.h" line="283"/>
         <source>Switch torch / flashlight on %1</source>
         <translation>%1 のライトをオンにする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="280"/>
+        <location filename="rust_strings.h" line="284"/>
         <source>Sync now</source>
         <translation>今すぐ同期</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="281"/>
+        <location filename="rust_strings.h" line="285"/>
         <source>Syncing devices…</source>
         <translation>デバイスを同期中…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="282"/>
+        <location filename="rust_strings.h" line="286"/>
         <source>Take photo with phone</source>
         <translation>スマートフォンで写真を撮る</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="283"/>
+        <location filename="rust_strings.h" line="287"/>
         <source>Text %1</source>
         <translation>%1 にメッセージ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="284"/>
+        <location filename="rust_strings.h" line="288"/>
         <source>That file is no longer in its saved location.</source>
         <translation>そのファイルはもう保存先にありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="285"/>
+        <location filename="rust_strings.h" line="289"/>
         <source>Toggle Bluetooth</source>
         <translation>Bluetoothの切り替え</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="286"/>
+        <location filename="rust_strings.h" line="290"/>
         <source>Toggle Do Not Disturb</source>
         <translation>サイレント モードの切り替え</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="287"/>
+        <location filename="rust_strings.h" line="291"/>
         <source>Toggle Flashlight</source>
         <translation>ライトの切り替え</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="288"/>
+        <location filename="rust_strings.h" line="292"/>
         <source>Toggle Wi-Fi</source>
         <translation>Wi-Fiの切り替え</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="289"/>
+        <location filename="rust_strings.h" line="293"/>
         <source>Type on phone with PC keyboard</source>
         <translation>PC用キーボードでスマートフォンに入力する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="291"/>
+        <location filename="rust_strings.h" line="295"/>
         <source>Use phone as webcam</source>
         <translation>スマートフォンをウェブカメラとして使用する</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="296"/>
+        <location filename="rust_strings.h" line="300"/>
         <source>Wake-on-LAN is ready on %1 (phones can wake this PC).</source>
         <translation>%1 で Wake-on-LAN が利用可能です（スマートフォンでこの PC を起動できます）。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="139"/>
+        <location filename="rust_strings.h" line="143"/>
         <source>%1 · Clone</source>
         <translation>%1 · クローン</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="140"/>
+        <location filename="rust_strings.h" line="144"/>
         <source>%1 · Work</source>
         <translation>%1 · 仕事</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="138"/>
+        <location filename="rust_strings.h" line="142"/>
         <source>%1 (offline)</source>
         <translation>%1（オフライン）</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="141"/>
+        <location filename="rust_strings.h" line="145"/>
         <source>Actions</source>
         <translation>操作</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="142"/>
+        <location filename="rust_strings.h" line="146"/>
         <source>Appearance, hotkeys, webcam, recordings, and permissions</source>
         <translation>外観、ショートカットキー、ウェブカメラ、録音、権限</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="143"/>
+        <location filename="rust_strings.h" line="147"/>
         <source>Bluetooth turned off</source>
         <translation>Bluetooth をオフにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="144"/>
+        <location filename="rust_strings.h" line="148"/>
         <source>Bluetooth turned on</source>
         <translation>Bluetooth をオンにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="148"/>
+        <location filename="rust_strings.h" line="152"/>
         <source>Call history, contacts, and dialpad</source>
         <translation>通話履歴、連絡先、ダイヤルパッド</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="150"/>
+        <location filename="rust_strings.h" line="154"/>
         <source>Calls</source>
         <translation>通話</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="151"/>
+        <location filename="rust_strings.h" line="155"/>
         <source>Can&apos;t tell whether Wake-on-LAN is on for %1</source>
         <translation>%1 の Wake-on-LAN がオンかどうか確認できません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="152"/>
+        <location filename="rust_strings.h" line="156"/>
         <source>Can&apos;t tell whether Wake-on-LAN is on for %1. Check Settings.</source>
         <translation>%1 の Wake-on-LAN がオンかどうか確認できません。設定を確認してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="155"/>
+        <location filename="rust_strings.h" line="159"/>
         <source>Clipboard</source>
         <translation>クリップボード</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="156"/>
+        <location filename="rust_strings.h" line="160"/>
         <source>Connected</source>
         <translation>接続済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="159"/>
+        <location filename="rust_strings.h" line="163"/>
         <source>Continuity</source>
         <translation>連係</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="163"/>
+        <location filename="rust_strings.h" line="167"/>
         <source>Current phone notifications, inline replies, and actions</source>
         <translation>スマートフォンの現在の通知、その場での返信、アクション</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="165"/>
+        <location filename="rust_strings.h" line="169"/>
         <source>Device</source>
         <translation>デバイス</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="166"/>
+        <location filename="rust_strings.h" line="170"/>
         <source>Device status, quick toggles, transfers, and notifications</source>
         <translation>デバイスの状態、クイック設定、転送、通知</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="168"/>
+        <location filename="rust_strings.h" line="172"/>
         <source>Dial</source>
         <translation>発信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="169"/>
+        <location filename="rust_strings.h" line="173"/>
         <source>Do Not Disturb turned off</source>
         <translation>サイレント モードをオフにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="170"/>
+        <location filename="rust_strings.h" line="174"/>
         <source>Do Not Disturb turned on</source>
         <translation>サイレント モードをオンにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="172"/>
+        <location filename="rust_strings.h" line="176"/>
         <source>File</source>
         <translation>ファイル</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="175"/>
+        <location filename="rust_strings.h" line="179"/>
         <source>Flashlight turned off</source>
         <translation>ライトをオフにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="176"/>
+        <location filename="rust_strings.h" line="180"/>
         <source>Flashlight turned on</source>
         <translation>ライトをオンにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="178"/>
+        <location filename="rust_strings.h" line="182"/>
         <source>Go to Apps &amp; Mirroring</source>
         <translation>アプリとミラーリングへ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="179"/>
+        <location filename="rust_strings.h" line="183"/>
         <source>Go to Calls</source>
         <translation>通話へ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="180"/>
+        <location filename="rust_strings.h" line="184"/>
         <source>Go to Features guide</source>
         <translation>機能ガイドへ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="181"/>
+        <location filename="rust_strings.h" line="185"/>
         <source>Go to Home</source>
         <translation>ホームへ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="182"/>
+        <location filename="rust_strings.h" line="186"/>
         <source>Go to Media &amp; Deck</source>
         <translation>メディアと Deck へ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="183"/>
+        <location filename="rust_strings.h" line="187"/>
         <source>Go to Messages</source>
         <translation>メッセージへ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="184"/>
+        <location filename="rust_strings.h" line="188"/>
         <source>Go to Notifications</source>
         <translation>通知へ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="185"/>
+        <location filename="rust_strings.h" line="189"/>
         <source>Go to Photos</source>
         <translation>写真へ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="186"/>
+        <location filename="rust_strings.h" line="190"/>
         <source>Go to Settings</source>
         <translation>設定へ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="187"/>
+        <location filename="rust_strings.h" line="191"/>
         <source>Go to Timeline</source>
         <translation>Timeline へ移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="188"/>
+        <location filename="rust_strings.h" line="192"/>
         <source>Guide</source>
         <translation>ガイド</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="190"/>
+        <location filename="rust_strings.h" line="194"/>
         <source>Handoff</source>
         <translation>ハンドオフ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="197"/>
+        <location filename="rust_strings.h" line="201"/>
         <source>Messages</source>
         <translation>メッセージ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="201"/>
+        <location filename="rust_strings.h" line="205"/>
         <source>Mirror your phone screen or open individual apps</source>
         <translation>スマートフォンの画面をミラーリング、またはアプリを個別に開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="204"/>
+        <location filename="rust_strings.h" line="208"/>
         <source>Navigation</source>
         <translation>移動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="205"/>
+        <location filename="rust_strings.h" line="209"/>
         <source>New</source>
         <translation>新規</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="207"/>
+        <location filename="rust_strings.h" line="211"/>
         <source>Now Playing controls and audio output switcher</source>
         <translation>再生中のコントロールと音声出力の切り替え</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="208"/>
+        <location filename="rust_strings.h" line="212"/>
         <source>Off</source>
         <translation>オフ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="209"/>
+        <location filename="rust_strings.h" line="213"/>
         <source>Offline</source>
         <translation>オフライン</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="210"/>
+        <location filename="rust_strings.h" line="214"/>
         <source>On</source>
         <translation>オン</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="224"/>
+        <location filename="rust_strings.h" line="228"/>
         <source>Page</source>
         <translation>ページ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="227"/>
+        <location filename="rust_strings.h" line="231"/>
         <source>Photo</source>
         <translation>写真</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="228"/>
+        <location filename="rust_strings.h" line="232"/>
         <source>Pinned</source>
         <translation>ピン留め</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="236"/>
+        <location filename="rust_strings.h" line="240"/>
         <source>Recent photos, screenshots, and videos from your phone</source>
         <translation>スマートフォンの最近の写真、スクリーンショット、動画</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="239"/>
+        <location filename="rust_strings.h" line="243"/>
         <source>Recording</source>
         <translation>録音</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="241"/>
+        <location filename="rust_strings.h" line="245"/>
         <source>Ringer set to silent</source>
         <translation>着信音をサイレントにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="242"/>
+        <location filename="rust_strings.h" line="246"/>
         <source>Ringer set to sound</source>
         <translation>着信音をサウンドにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="243"/>
+        <location filename="rust_strings.h" line="247"/>
         <source>Ringer set to vibrate</source>
         <translation>着信音をバイブレーションにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="248"/>
+        <location filename="rust_strings.h" line="252"/>
         <source>SMS, MMS, RCS, and chat conversations</source>
         <translation>SMS、MMS、RCS、チャットの会話</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="251"/>
+        <location filename="rust_strings.h" line="255"/>
         <source>Searchable guide to every feature, status badge, and shortcut</source>
         <translation>すべての機能、ステータス表示、ショートカットを検索できるガイド</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="253"/>
+        <location filename="rust_strings.h" line="257"/>
         <source>Send a web URL, video with timestamp, or map location on your clipboard to your phone</source>
         <translation>クリップボードの Web の URL、タイムスタンプ付きの動画、地図の場所をスマートフォンに送信します</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="261"/>
+        <location filename="rust_strings.h" line="265"/>
         <source>Setup</source>
         <translation>セットアップ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="263"/>
+        <location filename="rust_strings.h" line="267"/>
         <source>Shelf</source>
         <translation>Shelf</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="290"/>
+        <location filename="rust_strings.h" line="294"/>
         <source>Unified history of files, photos, clips, and calls</source>
         <translation>ファイル、写真、クリップ、通話をまとめた履歴</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="292"/>
+        <location filename="rust_strings.h" line="296"/>
         <source>Wake PC</source>
         <translation>PCを起動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="293"/>
+        <location filename="rust_strings.h" line="297"/>
         <source>Wake-on-LAN</source>
         <translation>Wake-on-LAN</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="294"/>
+        <location filename="rust_strings.h" line="298"/>
         <source>Wake-on-LAN is off on %1</source>
         <translation>%1 の Wake-on-LAN はオフです</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="295"/>
+        <location filename="rust_strings.h" line="299"/>
         <source>Wake-on-LAN is off on %1. Check Settings.</source>
         <translation>%1 の Wake-on-LAN はオフです。設定を確認してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="297"/>
+        <location filename="rust_strings.h" line="301"/>
         <source>Wi-Fi turned off</source>
         <translation>Wi-Fi をオフにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="298"/>
+        <location filename="rust_strings.h" line="302"/>
         <source>Wi-Fi turned on</source>
         <translation>Wi-Fi をオンにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="232"/>
+        <location filename="rust_strings.h" line="236"/>
         <source>Quit NectarLink</source>
         <translation>NectarLinkを終了</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="270"/>
+        <location filename="rust_strings.h" line="274"/>
         <source>Stop running on this PC until you open it again</source>
         <translation>もう一度開くまで、この PC での動作を停止します</translation>
     </message>
@@ -3417,127 +3468,127 @@
 <context>
     <name>ContinuityCamera</name>
     <message>
-        <location filename="rust_strings.h" line="301"/>
+        <location filename="rust_strings.h" line="305"/>
         <source>Allow Photos access for %1 in Settings first.</source>
         <translation>まず「設定」で%1への写真アクセスを許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="302"/>
+        <location filename="rust_strings.h" line="306"/>
         <source>Camera capture cancelled on %1.</source>
         <translation>%1でカメラ撮影がキャンセルされました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="303"/>
+        <location filename="rust_strings.h" line="307"/>
         <source>Camera is busy on %1.</source>
         <translation>%1でカメラが使用中です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="304"/>
+        <location filename="rust_strings.h" line="308"/>
         <source>Camera permission was denied on %1.</source>
         <translation>%1 でカメラの権限が拒否されました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="305"/>
+        <location filename="rust_strings.h" line="309"/>
         <source>Couldn’t copy image to clipboard: %1</source>
         <translation>画像をクリップボードにコピーできませんでした: %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="306"/>
+        <location filename="rust_strings.h" line="310"/>
         <source>Couldn’t open camera on %1: %2</source>
         <translation>%1でカメラを開けませんでした: %2</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="307"/>
+        <location filename="rust_strings.h" line="311"/>
         <source>Image is on your clipboard. Press Ctrl+V in your target app.</source>
         <translation>画像がクリップボードにコピーされました。対象アプリで Ctrl+V を押してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="308"/>
+        <location filename="rust_strings.h" line="312"/>
         <source>Opening camera on %1…</source>
         <translation>%1でカメラを起動しています…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="309"/>
+        <location filename="rust_strings.h" line="313"/>
         <source>Opening document scanner on %1…</source>
         <translation>%1 でドキュメントスキャナーを開いています…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="310"/>
+        <location filename="rust_strings.h" line="314"/>
         <source>Pair your phone first to take a photo or scan a document.</source>
         <translation>写真を撮影したり書類をスキャンしたりするには、まずスマートフォンをペアリングしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="311"/>
+        <location filename="rust_strings.h" line="315"/>
         <source>Pasted into %1</source>
         <translation>%1に貼り付けました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="316"/>
+        <location filename="rust_strings.h" line="320"/>
         <source>Scan a document on %1…</source>
         <translation>%1 でドキュメントをスキャン…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="320"/>
+        <location filename="rust_strings.h" line="324"/>
         <source>Take a photo on %1…</source>
         <translation>%1で写真を撮る…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="299"/>
+        <location filename="rust_strings.h" line="303"/>
         <source>%1 doesn’t support Continuity Camera yet.</source>
         <translation>%1 はまだ連係カメラに対応していません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="300"/>
+        <location filename="rust_strings.h" line="304"/>
         <source>%1 is not connected.</source>
         <translation>%1 が接続されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="312"/>
+        <location filename="rust_strings.h" line="316"/>
         <source>Pasted into the active window</source>
         <translation>アクティブなウィンドウに貼り付けました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="313"/>
+        <location filename="rust_strings.h" line="317"/>
         <source>Photo from %1 copied to clipboard</source>
         <translation>%1 の写真をクリップボードにコピーしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="314"/>
+        <location filename="rust_strings.h" line="318"/>
         <source>Photo from %1 pasted into %2</source>
         <translation>%1 の写真を %2 に貼り付けました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="315"/>
+        <location filename="rust_strings.h" line="319"/>
         <source>Photo ready on clipboard</source>
         <translation>クリップボードに写真の準備完了</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="317"/>
+        <location filename="rust_strings.h" line="321"/>
         <source>Scanned document from %1 copied to clipboard</source>
         <translation>%1 でスキャンしたドキュメントをクリップボードにコピーしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="318"/>
+        <location filename="rust_strings.h" line="322"/>
         <source>Scanned document from %1 pasted into %2</source>
         <translation>%1 でスキャンしたドキュメントを %2 に貼り付けました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="319"/>
+        <location filename="rust_strings.h" line="323"/>
         <source>Scanned document ready on clipboard</source>
         <translation>スキャンしたドキュメントをクリップボードに用意しました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="321"/>
+        <location filename="rust_strings.h" line="325"/>
         <source>your previous window</source>
         <translation>前のウィンドウ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="322"/>
+        <location filename="rust_strings.h" line="326"/>
         <source>“%1” is no longer open, so NectarLink didn’t paste automatically. Switch to the window where you want your photo from %2 and click Paste into active window, or press Ctrl+V anywhere.</source>
         <translation>「%1」が閉じられたため、NectarLink は自動で貼り付けませんでした。%2 の写真を貼り付けたいウィンドウに切り替えて「アクティブなウィンドウに貼り付け」をクリックするか、任意の場所で Ctrl+V を押してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="323"/>
+        <location filename="rust_strings.h" line="327"/>
         <source>“%1” is no longer open, so NectarLink didn’t paste automatically. Switch to the window where you want your scanned document from %2 and click Paste into active window, or press Ctrl+V anywhere.</source>
         <translation>「%1」が閉じられたため、NectarLink は自動で貼り付けませんでした。%2 でスキャンしたドキュメントを貼り付けたいウィンドウに切り替えて「アクティブなウィンドウに貼り付け」をクリックするか、任意の場所で Ctrl+V を押してください。</translation>
     </message>
@@ -3545,7 +3596,7 @@
 <context>
     <name>CoreHost</name>
     <message>
-        <location filename="rust_strings.h" line="324"/>
+        <location filename="rust_strings.h" line="328"/>
         <source>Dropped %1 queued item(s) for %2 (device unpaired).</source>
         <translation>%2 宛てのキュー済みアイテム %1 件を破棄しました（デバイスのペアリングが解除されました）。</translation>
     </message>
@@ -3610,197 +3661,197 @@
 <context>
     <name>Deck</name>
     <message>
-        <location filename="rust_strings.h" line="332"/>
+        <location filename="rust_strings.h" line="336"/>
         <source>Alt + Tab</source>
         <translation>Alt + Tab</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="333"/>
+        <location filename="rust_strings.h" line="337"/>
         <source>Application path must end with .exe or .lnk.</source>
         <translation>アプリケーションのパスは .exe または .lnk で終わる必要があります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="338"/>
+        <location filename="rust_strings.h" line="342"/>
         <source>Choose a key for the shortcut.</source>
         <translation>ショートカット用のキーを選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="334"/>
+        <location filename="rust_strings.h" line="338"/>
         <source>Asks on the phone first</source>
         <translation>先にスマホで確認します</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="328"/>
+        <location filename="rust_strings.h" line="332"/>
         <source>1 step</source>
         <translation>1 手順</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="325"/>
+        <location filename="rust_strings.h" line="329"/>
         <source>%1 steps</source>
         <translation>%1 手順</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="331"/>
+        <location filename="rust_strings.h" line="335"/>
         <source>Add the macro&apos;s steps.</source>
         <translation>マクロの手順を追加してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="329"/>
+        <location filename="rust_strings.h" line="333"/>
         <source>A macro can have up to %1 steps.</source>
         <translation>マクロの手順は最大 %1 個です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="352"/>
+        <location filename="rust_strings.h" line="356"/>
         <source>Step %1: %2</source>
         <translation>手順 %1: %2</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="353"/>
+        <location filename="rust_strings.h" line="357"/>
         <source>Step %1: restart, shut down and macros can&apos;t be steps.</source>
         <translation>手順 %1: 再起動、シャットダウン、マクロは手順にできません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="354"/>
+        <location filename="rust_strings.h" line="358"/>
         <source>Step %1: wait at most 10 seconds.</source>
         <translation>手順 %1: 待ち時間は 10 秒までです。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="330"/>
+        <location filename="rust_strings.h" line="334"/>
         <source>A macro can wait 30 seconds in all.</source>
         <translation>マクロの待ち時間は合計 30 秒までです。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="339"/>
+        <location filename="rust_strings.h" line="343"/>
         <source>Choose an application (.exe or .lnk) on this PC.</source>
         <translation>このPC上のアプリケーション（.exeまたは.lnk）を選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="341"/>
+        <location filename="rust_strings.h" line="345"/>
         <source>Enter a command to run on this PC.</source>
         <translation>このPCで実行するコマンドを入力してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="342"/>
+        <location filename="rust_strings.h" line="346"/>
         <source>Enter an application path (/usr/bin/..., .desktop, or .AppImage).</source>
         <translation>アプリケーションのパス（/usr/bin/...、.desktop、または .AppImage）を入力してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="343"/>
+        <location filename="rust_strings.h" line="347"/>
         <source>Enter an http:// or https:// web address.</source>
         <translation>http:// または https:// のウェブアドレスを入力してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="344"/>
+        <location filename="rust_strings.h" line="348"/>
         <source>Enter the text snippet to type.</source>
         <translation>入力するテキストスニペットを入力してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="345"/>
+        <location filename="rust_strings.h" line="349"/>
         <source>Invalid action configuration.</source>
         <translation>無効なアクション設定です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="346"/>
+        <location filename="rust_strings.h" line="350"/>
         <source>Invalid tile properties.</source>
         <translation>タイルのプロパティが無効です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="347"/>
+        <location filename="rust_strings.h" line="351"/>
         <source>Media key</source>
         <translation>メディアキー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="351"/>
+        <location filename="rust_strings.h" line="355"/>
         <source>Page not found.</source>
         <translation>ページが見つかりません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="358"/>
+        <location filename="rust_strings.h" line="362"/>
         <source>This page already has the maximum number of tiles (24).</source>
         <translation>このページにはすでに最大数のタイル（24枚）が配置されています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="359"/>
+        <location filename="rust_strings.h" line="363"/>
         <source>Tile not found.</source>
         <translation>タイルが見つかりません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="362"/>
+        <location filename="rust_strings.h" line="366"/>
         <source>Use a single key (a-z, 0-9, f1-f12, enter, tab, space, escape, arrows, etc.).</source>
         <translation>単一のキー（a-z、0-9、f1-f12、enter、tab、space、escape、矢印など）を使用します。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="363"/>
+        <location filename="rust_strings.h" line="367"/>
         <source>Web address must start with http:// or https://.</source>
         <translation>ウェブアドレスは http:// または https:// で始まる必要があります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="340"/>
+        <location filename="rust_strings.h" line="344"/>
         <source>Choose what turning it on does, and what turning it off does.</source>
         <translation>オンにしたときとオフにしたときの動作を選んでください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="326"/>
+        <location filename="rust_strings.h" line="330"/>
         <source>%1: %2</source>
         <translation>%1: %2</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="327"/>
+        <location filename="rust_strings.h" line="331"/>
         <source>%1: restart, shut down, macros and toggles can&apos;t be used here.</source>
         <translation>%1: 再起動、シャットダウン、マクロ、オン/オフはここでは使えません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="361"/>
+        <location filename="rust_strings.h" line="365"/>
         <source>Turning on</source>
         <translation>オンにする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="360"/>
+        <location filename="rust_strings.h" line="364"/>
         <source>Turning off</source>
         <translation>オフにする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="350"/>
+        <location filename="rust_strings.h" line="354"/>
         <source>On / off</source>
         <translation>オン / オフ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="349"/>
+        <location filename="rust_strings.h" line="353"/>
         <source>On</source>
         <translation>オン</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="348"/>
+        <location filename="rust_strings.h" line="352"/>
         <source>Off</source>
         <translation>オフ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="335"/>
+        <location filename="rust_strings.h" line="339"/>
         <source>Can&apos;t open that picture.</source>
         <translation>その画像を開けません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="356"/>
+        <location filename="rust_strings.h" line="360"/>
         <source>That picture is over 20 MB. Choose a smaller one.</source>
         <translation>その画像は20 MBを超えています。小さい画像を選んでください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="336"/>
+        <location filename="rust_strings.h" line="340"/>
         <source>Can&apos;t read that picture. Try a PNG or JPEG.</source>
         <translation>その画像を読み込めません。PNGかJPEGをお試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="355"/>
+        <location filename="rust_strings.h" line="359"/>
         <source>That picture has too much detail to send to a phone. Try a simpler one.</source>
         <translation>その画像は細かすぎてスマートフォンに送れません。シンプルな画像をお試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="337"/>
+        <location filename="rust_strings.h" line="341"/>
         <source>Can&apos;t save the picture.</source>
         <translation>画像を保存できません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="357"/>
+        <location filename="rust_strings.h" line="361"/>
         <source>The picture is missing. Choose it again.</source>
         <translation>画像が見つかりません。もう一度選んでください。</translation>
     </message>
@@ -4453,7 +4504,7 @@
 <context>
     <name>DiscordPresence</name>
     <message>
-        <location filename="rust_strings.h" line="364"/>
+        <location filename="rust_strings.h" line="368"/>
         <source>via NectarLink</source>
         <translation>NectarLink 経由</translation>
     </message>
@@ -4497,477 +4548,477 @@
 <context>
     <name>Doctor</name>
     <message>
-        <location filename="rust_strings.h" line="366"/>
+        <location filename="rust_strings.h" line="370"/>
         <source>%1 Open NectarLink on the phone and keep both on the same network. If the phone asks to run in the background, allow it.</source>
         <translation>%1 スマートフォンでNectarLinkを開き、両方を同じネットワークに接続したままにします。スマートフォンからバックグラウンドでの実行を求められた場合は、許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="367"/>
+        <location filename="rust_strings.h" line="371"/>
         <source>%1 announces itself at %2, which isn&apos;t in a private range such as 192.168.x.x. NectarLink connects on such a network once both apps are up to date. Until then, turn on Connect over mobile data on both, or connect with a USB cable.</source>
         <translation>%1 は %2 で自身を通知しますが、このアドレスは 192.168.x.x のようなプライベート範囲ではありません。両方のアプリが最新の状態になれば、NectarLink はこのようなネットワーク上でも接続できるようになります。それまでは、双方で「モバイルデータ通信経由で接続」を有効にするか、USBケーブルで接続してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="368"/>
+        <location filename="rust_strings.h" line="372"/>
         <source>%1 days ago</source>
         <translation>%1日前</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="369"/>
+        <location filename="rust_strings.h" line="373"/>
         <source>%1 hours ago</source>
         <translation>%1時間前</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="370"/>
+        <location filename="rust_strings.h" line="374"/>
         <source>%1 is connected</source>
         <translation>%1 が接続されています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="371"/>
+        <location filename="rust_strings.h" line="375"/>
         <source>%1 is on this Wi-Fi at an address outside the usual home ranges</source>
         <translation>%1はこのWi-Fiに接続しており、アドレスが通常の家庭内範囲外になっています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="372"/>
+        <location filename="rust_strings.h" line="376"/>
         <source>%1 is on this Wi-Fi, but the router blocks direct connections (AP isolation)</source>
         <translation>%1はこのWi-Fiに接続されていますが、ルーターが直接接続をブロックしています（AP分離）</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="373"/>
+        <location filename="rust_strings.h" line="377"/>
         <source>%1 is set as a public network</source>
         <translation>%1はパブリック ネットワークとして設定されています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="374"/>
+        <location filename="rust_strings.h" line="378"/>
         <source>%1 is turning this PC away</source>
         <translation>%1 がこの PC を拒否しています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="375"/>
+        <location filename="rust_strings.h" line="379"/>
         <source>%1 isn&apos;t connected</source>
         <translation>%1 は接続されていません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="376"/>
+        <location filename="rust_strings.h" line="380"/>
         <source>%1 minutes ago</source>
         <translation>%1分前</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="377"/>
+        <location filename="rust_strings.h" line="381"/>
         <source>%1 of %2 pings lost</source>
         <translation>%2 回中 %1 回の ping が失われました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="378"/>
+        <location filename="rust_strings.h" line="382"/>
         <source>%1 · %2 ms</source>
         <translation>%1 · %2 ms</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="379"/>
+        <location filename="rust_strings.h" line="383"/>
         <source>%1 · round trip %2 ms</source>
         <translation>%1 · 往復 %2 ms</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="380"/>
+        <location filename="rust_strings.h" line="384"/>
         <source>A USB cable needs adb</source>
         <translation>USBケーブルにはadbが必要です</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="382"/>
+        <location filename="rust_strings.h" line="386"/>
         <source>A firewall rule blocks incoming NectarLink connections. Allow it, and your phone can connect.</source>
         <translation>ファイアウォールのルールがNectarLinkからの接続をブロックしています。これを許可すると、スマートフォンが接続できるようになります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="383"/>
+        <location filename="rust_strings.h" line="387"/>
         <source>Calls and alerts can&apos;t play sound yet</source>
         <translation>通話や通知の音はまだ出ません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="384"/>
+        <location filename="rust_strings.h" line="388"/>
         <source>Connect it to the same Wi-Fi or wired network as your phone.</source>
         <translation>スマートフォンと同じWi-Fiまたは有線ネットワークに接続してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="385"/>
+        <location filename="rust_strings.h" line="389"/>
         <source>Connect your phone, then test again.</source>
         <translation>スマートフォンを接続してから、もう一度テストしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="386"/>
+        <location filename="rust_strings.h" line="390"/>
         <source>Connected to %1</source>
         <translation>%1に接続済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="387"/>
+        <location filename="rust_strings.h" line="391"/>
         <source>Connected to a network</source>
         <translation>ネットワークに接続済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="388"/>
+        <location filename="rust_strings.h" line="392"/>
         <source>Connecting to %1…</source>
         <translation>%1に接続中…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="389"/>
+        <location filename="rust_strings.h" line="393"/>
         <source>Disconnect or Stop reconnecting was used for %1, so this PC doesn&apos;t connect to it and turns it away when it tries. Select Reconnect on Home to connect again.</source>
         <translation>%1 に対して「切断」または「再接続を停止する」が使われたため、この PC からは接続せず、相手からの接続も断ります。もう一度つなぐには、ホームで「再接続」を選んでください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="390"/>
+        <location filename="rust_strings.h" line="394"/>
         <source>GNOME shows app icons there only with the AppIndicator extension. Install it (gnome-shell-extension-appindicator) and turn it on in Extensions.</source>
         <translation>GNOMEでは、AppIndicator拡張機能を使用しないとアプリアイコンが表示されません。この拡張機能（gnome-shell-extension-appindicator）をインストールし、「拡張機能」で有効にしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="392"/>
+        <location filename="rust_strings.h" line="396"/>
         <source>Install fuse3 to browse your phone&apos;s files in your file manager.</source>
         <translation>ファイルマネージャーでスマートフォンのファイルを閲覧するには、fuse3をインストールしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="393"/>
+        <location filename="rust_strings.h" line="397"/>
         <source>Install gstreamer1.0-pipewire and gstreamer1.0-tools, and the desktop portal (xdg-desktop-portal) if it&apos;s missing.</source>
         <translation>gstreamer1.0-pipewire と gstreamer1.0-tools、および（未導入の場合は）デスクトップポータル (xdg-desktop-portal) をインストールしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="394"/>
+        <location filename="rust_strings.h" line="398"/>
         <source>Install pipewire-pulse (or pulseaudio-utils) for call audio and Find my PC.</source>
         <translation>通話音声と「PCを探す」を利用するには、pipewire-pulse（またはpulseaudio-utils）をインストールしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="395"/>
+        <location filename="rust_strings.h" line="399"/>
         <source>Install v4l2loopback-dkms, then restart, so apps can use your phone as a camera.</source>
         <translation>v4l2loopback-dkmsをインストールして再起動すると、アプリでスマートフォンをカメラとして利用できるようになります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="396"/>
+        <location filename="rust_strings.h" line="400"/>
         <source>It hasn&apos;t connected yet.</source>
         <translation>まだ接続されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="397"/>
+        <location filename="rust_strings.h" line="401"/>
         <source>Keep %1 reachable in the background (%2)</source>
         <translation>%1 をバックグラウンドで接続可能な状態に保つ (%2)</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="398"/>
+        <location filename="rust_strings.h" line="402"/>
         <source>Last seen %1.</source>
         <translation>最終確認時刻 %1。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="399"/>
+        <location filename="rust_strings.h" line="403"/>
         <source>NectarLink can&apos;t show its icon in the top bar</source>
         <translation>NectarLinkのアイコンが上部バーに表示されません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="400"/>
+        <location filename="rust_strings.h" line="404"/>
         <source>NectarLink is in the top bar</source>
         <translation>NectarLinkは上部バーにあります</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="401"/>
+        <location filename="rust_strings.h" line="405"/>
         <source>NectarLink isn&apos;t allowed through Windows Firewall</source>
         <translation>NectarLinkはWindows ファイアウォールで許可されていません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="402"/>
+        <location filename="rust_strings.h" line="406"/>
         <source>NectarLink isn&apos;t allowed through the firewall</source>
         <translation>NectarLinkはファイアウォールで許可されていません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="403"/>
+        <location filename="rust_strings.h" line="407"/>
         <source>No answer. The connection may have just dropped.</source>
         <translation>応答がありません。接続が切れたばかりかもしれません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="404"/>
+        <location filename="rust_strings.h" line="408"/>
         <source>No phone is connected</source>
         <translation>スマートフォンが接続されていません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="405"/>
+        <location filename="rust_strings.h" line="409"/>
         <source>Not connected right now.</source>
         <translation>現在接続されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="406"/>
+        <location filename="rust_strings.h" line="410"/>
         <source>Not reconnecting to %1</source>
         <translation>%1 に再接続しない</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="407"/>
+        <location filename="rust_strings.h" line="411"/>
         <source>On Huawei / Honor: open Settings → Battery → App launch, turn off Manage automatically for NectarLink, and keep Auto-launch, Secondary launch, and Run in background on.</source>
         <translation>Huawei / Honorの場合：設定 → バッテリー → アプリの起動を開き、NectarLinkの「自動的に管理」をオフにし、「自動起動」「セカンダリ起動」「バックグラウンドで実行」はオンのままにします。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="408"/>
+        <location filename="rust_strings.h" line="412"/>
         <source>On OnePlus / OxygenOS: open Settings → Apps → App management → NectarLink → Battery usage and turn on Allow background activity and Allow auto-launch.</source>
         <translation>OnePlus / OxygenOSの場合：設定 → アプリ → アプリ管理 → NectarLink → バッテリー使用量を開き、「バックグラウンド動作を許可」と「自動起動を許可」をオンにします。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="409"/>
+        <location filename="rust_strings.h" line="413"/>
         <source>On Oppo / Realme: open Settings → Apps → App management → NectarLink → Battery usage and turn on Allow background activity and Allow auto-launch.</source>
         <translation>Oppo / Realmeの場合：設定 → アプリ → アプリ管理 → NectarLink → バッテリー使用量を開き、「バックグラウンド動作を許可」と「自動起動を許可」をオンにします。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="410"/>
+        <location filename="rust_strings.h" line="414"/>
         <source>On Pixel: open Settings → Apps → See all apps → NectarLink → App battery usage, tap Allow background usage, and choose Unrestricted.</source>
         <translation>Pixelの場合：「設定」→「アプリ」→「すべてのアプリを表示」→「NectarLink」→「アプリのバッテリー使用量」を開き、「バックグラウンドでの使用を許可」をタップして、「制限なし」を選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="411"/>
+        <location filename="rust_strings.h" line="415"/>
         <source>On Samsung: open Settings → Apps → NectarLink → Battery and choose Unrestricted, then in Device care → Battery → Background usage limits make sure NectarLink is never put to sleep.</source>
         <translation>Samsung端末の場合：「設定」→「アプリ」→「NectarLink」→「バッテリー」の順に開き、「制限なし」を選択してください。次に、「デバイスケア」→「バッテリー」→「バックグラウンド使用制限」で、NectarLinkがスリープ状態にならないように設定してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="412"/>
+        <location filename="rust_strings.h" line="416"/>
         <source>On USB</source>
         <translation>USB接続時</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="413"/>
+        <location filename="rust_strings.h" line="417"/>
         <source>On Vivo / OriginOS / Funtouch: open Settings → Battery → Background power consumption management → NectarLink and choose Unrestricted, and allow Autostart.</source>
         <translation>Vivo / OriginOS / Funtouch の場合：「設定」→「バッテリー」→「バックグラウンド消費電力管理」→「NectarLink」の順に開き、「制限なし」を選択して「自動起動」を許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="414"/>
+        <location filename="rust_strings.h" line="418"/>
         <source>On Xiaomi / HyperOS / MIUI: open Settings → Apps → Manage apps → NectarLink, turn on Autostart, and set Battery saver to No restrictions.</source>
         <translation>Xiaomi / HyperOS / MIUIの場合：設定 → アプリ → アプリの管理 → NectarLinkを開き、自動起動をオンにし、バッテリー セーバーを「制限なし」に設定してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="415"/>
+        <location filename="rust_strings.h" line="419"/>
         <source>On a USB network</source>
         <translation>USBネットワーク接続時</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="416"/>
+        <location filename="rust_strings.h" line="420"/>
         <source>On public networks Windows keeps other devices from finding this PC. If it&apos;s your home or work network, set it to Private.</source>
         <translation>パブリック ネットワークでは、Windows は他のデバイスからこの PC を検出できないようにします。自宅や職場のネットワークの場合は、「プライベート」に設定してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="417"/>
+        <location filename="rust_strings.h" line="421"/>
         <source>On public networks the firewall keeps other devices from finding this PC. If it&apos;s your home or work network, open network settings and set its firewall zone to Home or Trusted.</source>
         <translation>パブリック ネットワークでは、ファイアウォールによって他のデバイスからこのPCが検出されないようになっています。自宅や職場のネットワークの場合は、ネットワーク設定を開き、ファイアウォールゾーンを「ホーム」または「信頼済み」に設定してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="418"/>
+        <location filename="rust_strings.h" line="422"/>
         <source>On this network</source>
         <translation>このネットワーク上</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="421"/>
+        <location filename="rust_strings.h" line="425"/>
         <source>Phone as webcam is ready</source>
         <translation>ウェブカメラとしてスマートフォンを利用可能です</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="422"/>
+        <location filename="rust_strings.h" line="426"/>
         <source>Phone as webcam needs one more step</source>
         <translation>スマートフォンをウェブカメラとして使うには、もう一手間必要です</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="423"/>
+        <location filename="rust_strings.h" line="427"/>
         <source>Phone storage can open in your file manager</source>
         <translation>スマートフォンのストレージは、ファイルマネージャーで開くことができます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="424"/>
+        <location filename="rust_strings.h" line="428"/>
         <source>Phone storage needs one more step</source>
         <translation>スマートフォンのストレージにはあと一手間必要です</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="425"/>
+        <location filename="rust_strings.h" line="429"/>
         <source>Phones on a USB cable connect through adb. NectarLink starts it every minute or so; start it now if a phone on a cable isn&apos;t showing up.</source>
         <translation>USBケーブル接続のスマートフォンはadb経由で接続されます。NectarLinkは約1分ごとにこれを起動します。ケーブル接続のスマートフォンが表示されない場合は、今すぐ起動してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="426"/>
+        <location filename="rust_strings.h" line="430"/>
         <source>Ready for a USB cable</source>
         <translation>USBケーブルの準備完了</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="427"/>
+        <location filename="rust_strings.h" line="431"/>
         <source>Showing this PC&apos;s screen needs one more step</source>
         <translation>このPCの画面を表示するには、もう一手間必要です</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="428"/>
+        <location filename="rust_strings.h" line="432"/>
         <source>Someone chose not to allow it when Windows asked. Allow it, and your phone can connect.</source>
         <translation>Windowsが許可を求めてきた際、拒否した人がいます。許可すれば、スマートフォンを接続できます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="429"/>
+        <location filename="rust_strings.h" line="433"/>
         <source>Sound is ready</source>
         <translation>サウンドの準備ができました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="430"/>
+        <location filename="rust_strings.h" line="434"/>
         <source>Speed not tested over Bluetooth</source>
         <translation>Bluetooth 経由では速度をテストしません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="431"/>
+        <location filename="rust_strings.h" line="435"/>
         <source>Speed not tested: a test is already running</source>
         <translation>速度はテストしていません: すでにテストを実行中です</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="432"/>
+        <location filename="rust_strings.h" line="436"/>
         <source>Speed not tested: the connection goes through a relay, which can use mobile data</source>
         <translation>速度はテストしていません: 接続はリレー経由で、モバイルデータを使う場合があります</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="433"/>
+        <location filename="rust_strings.h" line="437"/>
         <source>Testing the speed needs a newer NectarLink on %1</source>
         <translation>速度をテストするには、%1 に新しいバージョンの NectarLink が必要です</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="434"/>
+        <location filename="rust_strings.h" line="438"/>
         <source>The firewall blocks NectarLink</source>
         <translation>ファイアウォールがNectarLinkをブロックしています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="435"/>
+        <location filename="rust_strings.h" line="439"/>
         <source>The firewall is off for this network</source>
         <translation>このネットワークのファイアウォールはオフになっています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="436"/>
+        <location filename="rust_strings.h" line="440"/>
         <source>The firewall lets your phone connect</source>
         <translation>ファイアウォールでスマートフォンが接続できます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="437"/>
+        <location filename="rust_strings.h" line="441"/>
         <source>The speed test broke off. Try again.</source>
         <translation>速度テストが中断されました。もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="438"/>
+        <location filename="rust_strings.h" line="442"/>
         <source>The test couldn&apos;t run. Try again.</source>
         <translation>テストを実行できませんでした。もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="439"/>
+        <location filename="rust_strings.h" line="443"/>
         <source>The touchpad and keyboard on your phone need the desktop portal (xdg-desktop-portal) or access to /dev/uinput.</source>
         <translation>スマートフォンのタッチパッドとキーボードには、デスクトップポータル（xdg-desktop-portal）または /dev/uinput へのアクセスが必要です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="440"/>
+        <location filename="rust_strings.h" line="444"/>
         <source>This PC can see %1 announce itself on the network, but the router is blocking devices from talking directly to each other (often called AP Isolation, Client Isolation, or Guest Wi-Fi). Move both devices off any Guest Wi-Fi network, turn off AP / Client Isolation in your router&apos;s Wi-Fi settings, or connect with a USB cable.</source>
         <translation>このPCはネットワーク上で%1が自身を認識できますが、ルーターがデバイス同士の直接通信をブロックしています（一般的にAP隔離、クライアント隔離、またはゲストWi-Fiと呼ばれます）。両方のデバイスをゲストWi-Fiネットワークから外すか、ルーターのWi-Fi設定でAP/クライアント隔離機能をオフにするか、USBケーブルで接続してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="441"/>
+        <location filename="rust_strings.h" line="445"/>
         <source>This PC isn&apos;t on a network</source>
         <translation>このPCはネットワークに接続されていません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="442"/>
+        <location filename="rust_strings.h" line="446"/>
         <source>This PC reaches %1, but reconnecting to this PC is off on it. On the phone, open NectarLink and tap Reconnect for this PC.</source>
         <translation>この PC から %1 には届いていますが、%1 側でこの PC への再接続がオフになっています。スマホで NectarLink を開き、この PC の「再接続」をタップしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="443"/>
+        <location filename="rust_strings.h" line="447"/>
         <source>This network</source>
         <translation>このネットワーク</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="444"/>
+        <location filename="rust_strings.h" line="448"/>
         <source>This usually takes a few seconds.</source>
         <translation>通常、数秒かかります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="445"/>
+        <location filename="rust_strings.h" line="449"/>
         <source>To connect over a cable, NectarLink can get Android&apos;s USB tools from Google for you, and the phone needs USB debugging on. Wi-Fi works without them.</source>
         <translation>ケーブルで接続する場合、NectarLinkがGoogleからAndroidのUSBツールを取得できます。なお、スマートフォン側でUSB デバッグを有効にしておく必要があります。Wi-Fiの場合はこれらの設定は不要です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="446"/>
+        <location filename="rust_strings.h" line="450"/>
         <source>VPNs often keep devices on your network from reaching this PC. If your phone can&apos;t connect, try turning it off.</source>
         <translation>VPNでは、ネットワーク上のデバイスからこのPCへのアクセスが制限されることがよくあります。スマートフォンで接続できない場合は、VPNをオフにしてみてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="447"/>
+        <location filename="rust_strings.h" line="451"/>
         <source>While away</source>
         <translation>外出先</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="448"/>
+        <location filename="rust_strings.h" line="452"/>
         <source>Windows Firewall blocks NectarLink</source>
         <translation>Windows ファイアウォールがNectarLinkをブロックしています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="449"/>
+        <location filename="rust_strings.h" line="453"/>
         <source>Windows Firewall is off for this network</source>
         <translation>このネットワークの Windows ファイアウォールはオフになっています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="450"/>
+        <location filename="rust_strings.h" line="454"/>
         <source>Windows Firewall lets your phone connect</source>
         <translation>Windows ファイアウォールでスマートフォンを接続できます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="451"/>
+        <location filename="rust_strings.h" line="455"/>
         <source>Your phone can control this PC</source>
         <translation>お使いのスマートフォンでこのPCを操作できます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="452"/>
+        <location filename="rust_strings.h" line="456"/>
         <source>Your phone can show this PC&apos;s screen</source>
         <translation>お使いのスマートフォンでこのPCの画面を表示できます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="453"/>
+        <location filename="rust_strings.h" line="457"/>
         <source>Your phone can&apos;t control this PC yet</source>
         <translation>お使いのスマートフォンはまだこのPCを操作できません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="454"/>
+        <location filename="rust_strings.h" line="458"/>
         <source>Your phone may not be able to connect. Allow it once here.</source>
         <translation>お使いのスマートフォンが接続できない場合があります。ここで一度許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="455"/>
+        <location filename="rust_strings.h" line="459"/>
         <source>a minute ago</source>
         <translation>1分前</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="456"/>
+        <location filename="rust_strings.h" line="460"/>
         <source>adb is running, so a phone with USB debugging on connects over a cable.</source>
         <translation>adbが動作しているため、USB デバッグを有効にしたスマートフォンがケーブルで接続されます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="457"/>
+        <location filename="rust_strings.h" line="461"/>
         <source>adb isn&apos;t running</source>
         <translation>adbが動作していません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="458"/>
+        <location filename="rust_strings.h" line="462"/>
         <source>an hour ago</source>
         <translation>1時間前</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="459"/>
+        <location filename="rust_strings.h" line="463"/>
         <source>just now</source>
         <translation>たった今</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="420"/>
+        <location filename="rust_strings.h" line="424"/>
         <source>Over Bluetooth</source>
         <translation>Bluetooth 経由</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="365"/>
+        <location filename="rust_strings.h" line="369"/>
         <source>%1 Mbit/s up, %2 Mbit/s down</source>
         <translation>上り %1 Mbit/s、下り %2 Mbit/s</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="381"/>
+        <location filename="rust_strings.h" line="385"/>
         <source>A VPN is on: %1</source>
         <translation>VPNがオンになっています：%1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="391"/>
+        <location filename="rust_strings.h" line="395"/>
         <source>Install %1 with your package manager for background clipboard sync and opening files or links.</source>
         <translation>バックグラウンドでのクリップボード同期と、ファイルやリンクを開くために、パッケージマネージャーで %1 をインストールしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="419"/>
+        <location filename="rust_strings.h" line="423"/>
         <source>Optional helper tools not found: %1</source>
         <translation>オプションの補助ツールが見つかりません: %1</translation>
     </message>
@@ -5101,37 +5152,37 @@
 <context>
     <name>Errors</name>
     <message>
-        <location filename="rust_strings.h" line="460"/>
+        <location filename="rust_strings.h" line="464"/>
         <source>Something went wrong: %1</source>
         <translation>問題が発生しました: %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="461"/>
+        <location filename="rust_strings.h" line="465"/>
         <source>That device isn&apos;t paired anymore.</source>
         <translation>そのデバイスはもうペアリングされていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="462"/>
+        <location filename="rust_strings.h" line="466"/>
         <source>The device declined.</source>
         <translation>デバイスが拒否しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="463"/>
+        <location filename="rust_strings.h" line="467"/>
         <source>The device didn&apos;t answer in time.</source>
         <translation>デバイスが時間内に応答しませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="464"/>
+        <location filename="rust_strings.h" line="468"/>
         <source>The device isn&apos;t connected right now.</source>
         <translation>現在、デバイスは接続されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="465"/>
+        <location filename="rust_strings.h" line="469"/>
         <source>The device&apos;s app doesn&apos;t support that yet.</source>
         <translation>デバイスのアプリはまだそれに対応していません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="466"/>
+        <location filename="rust_strings.h" line="470"/>
         <source>The phone is away from this PC. Bring it closer and try again.</source>
         <translation>スマートフォンがこのPCから離れています。近づけてもう一度お試しください。</translation>
     </message>
@@ -5996,42 +6047,42 @@
 <context>
     <name>FolderSync</name>
     <message>
-        <location filename="rust_strings.h" line="467"/>
+        <location filename="rust_strings.h" line="471"/>
         <source>%1 of %2 files</source>
         <translation>%2 個中 %1 個のファイル</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="468"/>
+        <location filename="rust_strings.h" line="472"/>
         <source>Couldn&apos;t copy %1 of %2 file(s).</source>
         <translation>%2 個中 %1 個のファイルをコピーできませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="469"/>
+        <location filename="rust_strings.h" line="473"/>
         <source>Couldn&apos;t read the folder on the phone. Check that it&apos;s connected.</source>
         <translation>スマートフォンでフォルダーを読み込めませんでした。接続されているか確認してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="470"/>
+        <location filename="rust_strings.h" line="474"/>
         <source>Folders are up to date.</source>
         <translation>フォルダーは最新の状態です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="471"/>
+        <location filename="rust_strings.h" line="475"/>
         <source>Synced %1 file(s).</source>
         <translation>%1 個のファイルを同期しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="472"/>
+        <location filename="rust_strings.h" line="476"/>
         <source>Syncing with %1</source>
         <translation>%1 と同期中</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="473"/>
+        <location filename="rust_strings.h" line="477"/>
         <source>The phone hasn&apos;t let this PC into its files yet. Allow it on the phone.</source>
         <translation>スマートフォンがまだこのPCのファイルへのアクセスを許可していません。スマートフォンで許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="474"/>
+        <location filename="rust_strings.h" line="478"/>
         <source>Waiting for Wi-Fi. Sync on Wi-Fi only is on, and the phone is away.</source>
         <translation>Wi-Fiを待機中。Wi-Fi接続時のみ同期がオンで、スマートフォンが離れています。</translation>
     </message>
@@ -6039,7 +6090,7 @@
 <context>
     <name>Guide</name>
     <message>
-        <location filename="rust_strings.h" line="475"/>
+        <location filename="rust_strings.h" line="479"/>
         <source>1. Install NectarLink on your PC (Windows, Mac or Linux) and your Android phone (Android 8.0 or newer).
 2. Connect both devices to the same Wi-Fi network, or plug your phone into your PC with a USB cable.
 3. Open the Pair step in the setup walkthrough, or click + (Pair a new device) at the bottom of the left rail.
@@ -6052,72 +6103,72 @@
 5. そのスマートフォンで共有する機能を選択し、使用したいAndroidの権限のみを許可します。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="476"/>
+        <location filename="rust_strings.h" line="480"/>
         <source>Android permissions and why each is optional</source>
         <translation>Androidの権限と、それぞれが任意である理由</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="477"/>
+        <location filename="rust_strings.h" line="481"/>
         <source>Automations</source>
         <translation>自動化</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="478"/>
+        <location filename="rust_strings.h" line="482"/>
         <source>Calls</source>
         <translation>通話</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="479"/>
+        <location filename="rust_strings.h" line="483"/>
         <source>Clipboard</source>
         <translation>クリップボード</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="480"/>
+        <location filename="rust_strings.h" line="484"/>
         <source>Command palette</source>
         <translation>コマンドパレット</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="481"/>
+        <location filename="rust_strings.h" line="485"/>
         <source>Connection Doctor</source>
         <translation>接続診断</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="482"/>
+        <location filename="rust_strings.h" line="486"/>
         <source>Continuity camera</source>
         <translation>連係カメラ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="483"/>
+        <location filename="rust_strings.h" line="487"/>
         <source>Deck</source>
         <translation>Deck</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="484"/>
+        <location filename="rust_strings.h" line="488"/>
         <source>Drop shelf</source>
         <translation>Shelf</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="485"/>
+        <location filename="rust_strings.h" line="489"/>
         <source>Elevated and Assist modes</source>
         <translation>Elevated モードと Assist モード</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="486"/>
+        <location filename="rust_strings.h" line="490"/>
         <source>Features guide</source>
         <translation>機能ガイド</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="487"/>
+        <location filename="rust_strings.h" line="491"/>
         <source>Features reference</source>
         <translation>機能リファレンス</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="488"/>
+        <location filename="rust_strings.h" line="492"/>
         <source>Handoff</source>
         <translation>ハンドオフ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="489"/>
+        <location filename="rust_strings.h" line="493"/>
         <source>If your phone and PC do not see each other:
 
 1. Open Connection Doctor from Settings › Connection &amp; About or the Command Palette.
@@ -6132,17 +6183,17 @@
 4. USB デバッグを有効にした状態でUSBケーブル経由で接続することも可能です。この場合、NectarLinkが自動的にローカルトンネルを構築します。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="490"/>
+        <location filename="rust_strings.h" line="494"/>
         <source>Install and first-time setup</source>
         <translation>インストールと初回設定</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="491"/>
+        <location filename="rust_strings.h" line="495"/>
         <source>Local HTTP API</source>
         <translation>ローカルHTTP API</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="492"/>
+        <location filename="rust_strings.h" line="496"/>
         <source>Local by default
 Your phone and PC talk directly over your local network or USB cable. When Connect over mobile data is on, encrypted traffic can use a relay when away from home. Automatic update checks contact GitHub Releases and can be turned off in Settings › Updates › Check for updates.
 
@@ -6161,17 +6212,17 @@ Sensitive capabilities such as Share PC folders, Remote input, and Reverse PC sc
 「PCのフォルダーを共有」、「リモート入力」、「PC画面をスマートフォンに表示」などの機密性の高い機能は、オンにするまで、ペアリングされた各デバイスでデフォルトではオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="493"/>
+        <location filename="rust_strings.h" line="497"/>
         <source>LocalSend</source>
         <translation>LocalSend</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="494"/>
+        <location filename="rust_strings.h" line="498"/>
         <source>Messages</source>
         <translation>メッセージ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="495"/>
+        <location filename="rust_strings.h" line="499"/>
         <source>Most NectarLink features work in Standard mode with regular Android permissions. Two optional modes unlock deeper system integration:
 
 Elevated mode (Wireless debugging or root)
@@ -6194,12 +6245,12 @@ Assist モード（Androidユーザー補助サービス）
 - NectarLinkがユーザー補助サービスを通じて画面テキストを読み取ったり、キー入力を記録したりすることはありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="496"/>
+        <location filename="rust_strings.h" line="500"/>
         <source>Nectar Island</source>
         <translation>Nectar Island</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="497"/>
+        <location filename="rust_strings.h" line="501"/>
         <source>NectarLink links your Android phone and your PC directly on your local network or over a USB cable.
 
 How it works
@@ -6224,7 +6275,7 @@ Androidでの機能ティア
 - Assist モード（オプション）：「リモート入力」を有効にした場合にのみAndroidユーザー補助サービスを利用し、PCのマウスとキーボードでスマートフォンを操作できます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="498"/>
+        <location filename="rust_strings.h" line="502"/>
         <source>NectarLink never asks for every permission up front. Each feature works independently:
 
 - Notification Access: Required only if you want phone notifications, inline replies, and notification-backed chat threads on your PC.
@@ -6241,97 +6292,97 @@ Androidでの機能ティア
 - カメラおよびマイク：スマートフォンをウェブカメラとしてストリーミングする場合、連係カメラで撮影する場合、または音声メモを録音する場合にのみ必要です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="499"/>
+        <location filename="rust_strings.h" line="503"/>
         <source>NectarLink overview</source>
         <translation>NectarLinkの概要</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="500"/>
+        <location filename="rust_strings.h" line="504"/>
         <source>Notifications</source>
         <translation>通知</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="501"/>
+        <location filename="rust_strings.h" line="505"/>
         <source>Phone as speaker</source>
         <translation>スマートフォンをスピーカーとして使用</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="502"/>
+        <location filename="rust_strings.h" line="506"/>
         <source>Phone as webcam</source>
         <translation>スマートフォンをウェブカメラとして使用</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="503"/>
+        <location filename="rust_strings.h" line="507"/>
         <source>Phone controls</source>
         <translation>スマートフォンの操作</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="504"/>
+        <location filename="rust_strings.h" line="508"/>
         <source>Photos</source>
         <translation>写真</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="505"/>
+        <location filename="rust_strings.h" line="509"/>
         <source>Privacy and security</source>
         <translation>プライバシーとセキュリティ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="506"/>
+        <location filename="rust_strings.h" line="510"/>
         <source>Remote input</source>
         <translation>リモート入力</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="507"/>
+        <location filename="rust_strings.h" line="511"/>
         <source>Screen mirroring</source>
         <translation>画面ミラーリング</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="508"/>
+        <location filename="rust_strings.h" line="512"/>
         <source>Select any feature card in the Features guide to inspect its live status, jump directly to its control with Show me, or read how it works and what permissions it uses.</source>
         <translation>機能ガイド内の任意の機能カードを選択すると、現在のステータスを確認したり、「表示する」でその操作画面へ直接移動したりできるほか、仕組みや必要な権限について読むことができます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="509"/>
+        <location filename="rust_strings.h" line="513"/>
         <source>Send files</source>
         <translation>ファイルを送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="510"/>
+        <location filename="rust_strings.h" line="514"/>
         <source>Share PC folders</source>
         <translation>PCのフォルダーを共有</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="511"/>
+        <location filename="rust_strings.h" line="515"/>
         <source>Share PC screen</source>
         <translation>PC画面を共有</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="512"/>
+        <location filename="rust_strings.h" line="516"/>
         <source>Timeline</source>
         <translation>Timeline</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="513"/>
+        <location filename="rust_strings.h" line="517"/>
         <source>Troubleshooting and Connection Doctor</source>
         <translation>トラブルシューティングと接続診断</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="514"/>
+        <location filename="rust_strings.h" line="518"/>
         <source>Type on phone</source>
         <translation>スマートフォンで入力</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="515"/>
+        <location filename="rust_strings.h" line="519"/>
         <source>Voice recorder</source>
         <translation>ボイスレコーダー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="516"/>
+        <location filename="rust_strings.h" line="520"/>
         <source>Wake PC</source>
         <translation>PCを起動</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="517"/>
+        <location filename="rust_strings.h" line="521"/>
         <source>What it does
 Browses recent photos, camera shots, and screenshots on your phone without copying your entire library first. You can view full-resolution images, copy them to the clipboard, save them to disk, or drag them directly into other Windows apps.
 
@@ -6352,7 +6403,7 @@ What it needs
 - Android スマートフォンで「写真とメディア」の権限が付与されていること。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="518"/>
+        <location filename="rust_strings.h" line="522"/>
         <source>What it does
 Controls your phone&apos;s Do Not Disturb mode, ringer mode (Sound, Vibrate, Silent), flashlight, media volume, screen brightness, Wi-Fi, Bluetooth, and Find My Phone ring from your PC.
 
@@ -6373,7 +6424,7 @@ PCからスマートフォンのサイレント モード、着信音モード�
 - 音量、ライト、「スマートフォンを探す」は標準モードで動作します。サイレント モードには通知ポリシーへのアクセス権限が必要です。Wi-FiおよびBluetoothの切り替えには、新しいAndroidバージョンでは Elevated モードを使用します。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="519"/>
+        <location filename="rust_strings.h" line="523"/>
         <source>What it does
 Discovers and exchanges files with nearby devices running LocalSend v2 on your local network without requiring pairing.
 
@@ -6394,7 +6445,7 @@ What it needs
 - 「設定」›「ファイルと同期」でローカルネットワーク上のLocalSendがオンになっており、両方のデバイスが同じローカルネットワークに接続されていること。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="520"/>
+        <location filename="rust_strings.h" line="524"/>
         <source>What it does
 Displays a compact pill at the top center of your primary monitor for incoming calls, live file transfer progress, media playback, and optional notification previews.
 
@@ -6413,7 +6464,7 @@ What it needs
 - 「設定」›「一般」でNectar Islandをオンにし、表示するイベントを選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="521"/>
+        <location filename="rust_strings.h" line="525"/>
         <source>What it does
 Exposes an opt-in localhost HTTP/JSON and Server-Sent Events API on 127.0.0.1 (default port 53320) protected by a bearer token so scripts, CLI tools, and Stream Deck plugins can trigger NectarLink actions.
 
@@ -6432,7 +6483,7 @@ What it needs
 - 「設定」›「接続と情報」で「ローカル自動化 API」をオンにし、api-token.json からベアラートークンを読み取ってください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="522"/>
+        <location filename="rust_strings.h" line="526"/>
         <source>What it does
 Forwards keystrokes and pasted text from your PC keyboard directly to your phone without needing to mirror the phone screen.
 
@@ -6453,7 +6504,7 @@ What it needs
 - スマートフォンの Assist モード（ユーザー補助サービス）、NectarLink入力メソッド、または Elevated モード。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="523"/>
+        <location filename="rust_strings.h" line="527"/>
         <source>What it does
 Inspects Windows Firewall rules, network profile type (Private vs Public), UDP discovery sockets, and paired phone reachability, and offers one-click fixes.
 
@@ -6474,7 +6525,7 @@ Windows ファイアウォールのルール、ネットワーク プロファ�
 - PC で常に利用可能であること。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="524"/>
+        <location filename="rust_strings.h" line="528"/>
         <source>What it does
 Keeps selected folders on your phone (such as DCIM/Camera or Download) and folders on your PC in sync in one-way or two-way mode, and lets your phone browse shared PC folders.
 
@@ -6495,7 +6546,7 @@ What it needs
 - スマートフォン上でのファイルおよびメディアへのアクセス権限と、「設定」で構成済みの少なくとも1つのフォルダー同期ルール。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="525"/>
+        <location filename="rust_strings.h" line="529"/>
         <source>What it does
 Lets you read and send SMS and MMS conversations, plus reply to notification-backed chat threads from messaging apps such as WhatsApp, Signal, and Telegram.
 
@@ -6518,7 +6569,7 @@ SMSおよびMMSのやり取りの閲覧・送信ができるほか、WhatsApp、
 - メッセージングアプリのやり取りを利用するための、スマートフォンの通知へのアクセス権限。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="526"/>
+        <location filename="rust_strings.h" line="530"/>
         <source>What it does
 Lets your paired phone wake this PC from sleep or soft power-off over your local network using a Wake-on-LAN packet.
 
@@ -6539,7 +6590,7 @@ What it needs
 - Windowsのデバイス マネージャーおよびBIOS/UEFIでWake-on-LANが有効になっているネットワーク アダプター（有線イーサネットが最も確実です）。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="527"/>
+        <location filename="rust_strings.h" line="531"/>
         <source>What it does
 Lets your phone act as a wireless trackpad, keyboard, presentation clicker, and on-screen laser pointer for your PC.
 
@@ -6560,7 +6611,7 @@ What it needs
 - PC側でデバイスごとの「リモートマウス、キーボード＆Deck」スイッチがオンになっていること（または、スマートフォンから操作リクエストがあった際の初回プロンプトで承認されていること）。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="528"/>
+        <location filename="rust_strings.h" line="532"/>
         <source>What it does
 Mirrors your phone notifications to the Home feed and Windows notification pop-ups. You can reply inline to messages, click action buttons, dismiss individual notifications or groups, and undo a recent dismissal.
 
@@ -6585,7 +6636,7 @@ What it needs
 - PCで、デバイスごとの通知トグルが有効になっていること。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="529"/>
+        <location filename="rust_strings.h" line="533"/>
         <source>What it does
 Opens a keyboard-first search bar over actions, contacts, message threads, mirrorable apps, phone quick toggles, clipboard history, and navigation pages.
 
@@ -6606,7 +6657,7 @@ What it needs
 - 閉じた状態でバックグラウンドメモリを一切消費せず、いつでも動作すること。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="530"/>
+        <location filename="rust_strings.h" line="534"/>
         <source>What it does
 Opens a lightweight slide-out panel at the edge of your monitor showing your phone&apos;s latest photo, latest screenshot, recent clipboard items, and recent received files. Drag items out into any app, or drop files onto the Shelf to send them to your phone.
 
@@ -6629,7 +6680,7 @@ What it needs
 - ペアリング済みのスマートフォン。最新の写真およびスクリーンショットタイルを表示するため、スマートフォン側で写真へのアクセス権限が必要です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="531"/>
+        <location filename="rust_strings.h" line="535"/>
         <source>What it does
 Provides a unified, searchable chronological feed of files, photos, clipboard items, calls, messages, and voice recordings shared between your phone and PC.
 
@@ -6650,7 +6701,7 @@ What it needs
 - ペアリング済みのすべてのデバイスで自動的に動作します。保存期間は [設定] › [ストレージとプライバシー] で調整可能です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="532"/>
+        <location filename="rust_strings.h" line="536"/>
         <source>What it does
 Receives voice notes recorded on your phone and saves them to your PC in your chosen audio format (M4A, MP3, WAV, or FLAC).
 
@@ -6671,7 +6722,7 @@ What it needs
 - ボイスメモの録音時における、スマートフォンのマイク使用権限。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="533"/>
+        <location filename="rust_strings.h" line="537"/>
         <source>What it does
 Runs automatic trigger-action rules such as locking your PC when your phone disconnects, pausing media when a call arrives, or running a command when your phone connects.
 
@@ -6690,7 +6741,7 @@ What it needs
 - そこで1つ以上のルールを追加し、有効にします。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="534"/>
+        <location filename="rust_strings.h" line="538"/>
         <source>What it does
 Sends files, folders, links, and text between your phone and PC at local network speed. If your phone is offline when you send, NectarLink places the item in the Waiting to send queue and delivers it automatically as soon as your phone reconnects.
 
@@ -6711,7 +6762,7 @@ What it needs
 - ペアリング済みのスマートフォンと、デバイスごとの「ファイル」トグルが有効な状態であること。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="535"/>
+        <location filename="rust_strings.h" line="539"/>
         <source>What it does
 Sends web links, video links with their current playback timestamp, map coordinates or street addresses, and documents to your phone so they open immediately in the right app.
 
@@ -6730,7 +6781,7 @@ What it needs
 - ペアリング済みのスマートフォン。オンライン状態で動作するほか、オフライン時には自動的にキューに追加されます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="536"/>
+        <location filename="rust_strings.h" line="540"/>
         <source>What it does
 Shares copied text, rich HTML/RTF text, images, and small copied file sets between your PC and phone. Keeps an encrypted local history of up to 50 items with pinning and smart context chips for links, phone numbers, addresses, and tracking codes.
 
@@ -6753,7 +6804,7 @@ What it needs
 - Android 10以降におけるスマートフォンからPCへのバックグラウンドのクリップボード同期には、通知、NectarLinkのクイック設定タイル、または Elevated モードが使用されます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="537"/>
+        <location filename="rust_strings.h" line="541"/>
         <source>What it does
 Shows incoming and active phone calls on your PC with Answer, Decline, and Reject with SMS actions, plus browsable call history, contacts, and a dialpad.
 
@@ -6776,7 +6827,7 @@ PC上で着信中および通話中の電話を表示し、「応答」「拒否
 - 通話音声はスマートフォン（またはペアリング済みのヘッドセット）で再生されます。Android 12以降の Elevated モードでは、ミュート、スピーカーフォン、保留、およびキーパッド操作が可能になります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="538"/>
+        <location filename="rust_strings.h" line="542"/>
         <source>What it does
 Streams your PC system audio to your connected phone in real time over the encrypted connection so you can listen through your phone speakers or headphones.
 
@@ -6797,7 +6848,7 @@ What it needs
 - ローカルWi-FiまたはUSBでペアリングされたスマートフォン</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="539"/>
+        <location filename="rust_strings.h" line="543"/>
         <source>What it does
 Streams your PC&apos;s screen to your phone so you can view your desktop from across the room and use your phone as a trackpad or laser pointer.
 
@@ -6818,7 +6869,7 @@ PCの画面をスマートフォンにストリーミングし、部屋の離れ
 - PC側でデバイスごとの「PC画面をスマートフォンに共有」スイッチがオンになっていること、またはスマートフォンが画面表示をリクエストした際に一度だけ承認すること。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="540"/>
+        <location filename="rust_strings.h" line="544"/>
         <source>What it does
 Streams your phone camera into the NectarLink Virtual Camera on Windows so Zoom, Teams, Meet, Discord, and OBS can use your phone&apos;s rear or front camera at up to 4K.
 
@@ -6841,7 +6892,7 @@ What it needs
 - 他のアプリで認識させるには：設定 › カメラとオーディオの仮想カメラアドオン。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="541"/>
+        <location filename="rust_strings.h" line="545"/>
         <source>What it does
 Streams your phone screen into a low-latency desktop window with hardware-accelerated decoding, or opens individual Android apps in their own windows on your PC.
 
@@ -6866,7 +6917,7 @@ What it needs
 - Assist モードまたは Elevated モードでは、ミラーリングされたウィンドウ内でクリック、スクロール、入力が可能です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="542"/>
+        <location filename="rust_strings.h" line="546"/>
         <source>What it does
 Syncs media playback between your phone and PC, switches Windows audio output and microphone devices, and turns your phone into a customizable grid of shortcut tiles, macros, and volume sliders.
 
@@ -6885,7 +6936,7 @@ What it needs
 - 有効な接続でペアリング済みのスマートフォン。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="543"/>
+        <location filename="rust_strings.h" line="547"/>
         <source>What it does
 Triggers your phone camera from any Windows app to snap a photo or scan a document, then copies the result to the Windows clipboard and pastes it into the active window.
 
@@ -7763,7 +7814,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     </message>
     <message>
         <location filename="../qml/pages/HomePage.qml" line="254"/>
-        <location filename="../qml/pages/HomePage.qml" line="1044"/>
+        <location filename="../qml/pages/HomePage.qml" line="1046"/>
         <source>Dismiss</source>
         <translation>閉じる</translation>
     </message>
@@ -7819,13 +7870,13 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     </message>
     <message>
         <location filename="../qml/pages/HomePage.qml" line="475"/>
-        <location filename="../qml/pages/HomePage.qml" line="3277"/>
+        <location filename="../qml/pages/HomePage.qml" line="3282"/>
         <source>Transfers</source>
         <translation>転送</translation>
     </message>
     <message>
         <location filename="../qml/pages/HomePage.qml" line="484"/>
-        <location filename="../qml/pages/HomePage.qml" line="3294"/>
+        <location filename="../qml/pages/HomePage.qml" line="3299"/>
         <source>Clear finished</source>
         <translation>完了済みをクリア</translation>
     </message>
@@ -7840,111 +7891,109 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>Shiftキーを押しながらドキュメントをドロップすると、到着時に開きます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="673"/>
+        <location filename="../qml/pages/HomePage.qml" line="675"/>
         <source>%1% · %2</source>
         <translation>%1% · %2</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1188"/>
         <source>Charging</source>
-        <translation>充電中</translation>
+        <translation type="vanished">充電中</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1191"/>
         <source>Low</source>
-        <translation>低下</translation>
+        <translation type="vanished">低下</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1234"/>
+        <location filename="../qml/pages/HomePage.qml" line="1239"/>
         <source>Android %1</source>
         <translation>Android %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="651"/>
-        <location filename="../qml/pages/HomePage.qml" line="3171"/>
+        <location filename="../qml/pages/HomePage.qml" line="653"/>
+        <location filename="../qml/pages/HomePage.qml" line="3176"/>
         <source>Away · %1 ms</source>
         <translation>外出先 · %1 ms</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="651"/>
-        <location filename="../qml/pages/HomePage.qml" line="3171"/>
+        <location filename="../qml/pages/HomePage.qml" line="653"/>
+        <location filename="../qml/pages/HomePage.qml" line="3176"/>
         <source>Away</source>
         <translation>外出先</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="656"/>
+        <location filename="../qml/pages/HomePage.qml" line="658"/>
         <source>USB · %1 ms</source>
         <translation>USB · %1 ms</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="656"/>
+        <location filename="../qml/pages/HomePage.qml" line="658"/>
         <source>USB</source>
         <translation>USB</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="658"/>
-        <location filename="../qml/pages/HomePage.qml" line="662"/>
+        <location filename="../qml/pages/HomePage.qml" line="660"/>
+        <location filename="../qml/pages/HomePage.qml" line="664"/>
         <source>Wi‑Fi · %1 ms</source>
         <translation>Wi-Fi · %1 ms</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="658"/>
-        <location filename="../qml/pages/HomePage.qml" line="662"/>
-        <location filename="../qml/pages/HomePage.qml" line="1425"/>
-        <location filename="../qml/pages/HomePage.qml" line="1431"/>
+        <location filename="../qml/pages/HomePage.qml" line="660"/>
+        <location filename="../qml/pages/HomePage.qml" line="664"/>
+        <location filename="../qml/pages/HomePage.qml" line="1430"/>
+        <location filename="../qml/pages/HomePage.qml" line="1436"/>
         <source>Wi‑Fi</source>
         <translation>Wi-Fi</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="660"/>
-        <location filename="../qml/pages/HomePage.qml" line="1279"/>
+        <location filename="../qml/pages/HomePage.qml" line="662"/>
+        <location filename="../qml/pages/HomePage.qml" line="1284"/>
         <source>Cellular</source>
         <translation>モバイル通信</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="661"/>
+        <location filename="../qml/pages/HomePage.qml" line="663"/>
         <source> · %1 ms</source>
         <translation>· %1 ms</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="663"/>
-        <location filename="../qml/pages/HomePage.qml" line="3173"/>
+        <location filename="../qml/pages/HomePage.qml" line="665"/>
+        <location filename="../qml/pages/HomePage.qml" line="3178"/>
         <source>Not reconnecting</source>
         <translation>再接続しない</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="664"/>
-        <location filename="../qml/pages/HomePage.qml" line="3174"/>
+        <location filename="../qml/pages/HomePage.qml" line="666"/>
+        <location filename="../qml/pages/HomePage.qml" line="3179"/>
         <source>Offline · %1</source>
         <translation>オフライン · %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="665"/>
-        <location filename="../qml/pages/HomePage.qml" line="3175"/>
+        <location filename="../qml/pages/HomePage.qml" line="667"/>
+        <location filename="../qml/pages/HomePage.qml" line="3180"/>
         <source>Offline</source>
         <translation>オフライン</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1139"/>
-        <location filename="../qml/pages/HomePage.qml" line="1259"/>
+        <location filename="../qml/pages/HomePage.qml" line="1141"/>
+        <location filename="../qml/pages/HomePage.qml" line="1264"/>
         <source>Troubleshoot</source>
         <translation>トラブルシューティング</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1131"/>
-        <location filename="../qml/pages/HomePage.qml" line="1251"/>
+        <location filename="../qml/pages/HomePage.qml" line="1133"/>
+        <location filename="../qml/pages/HomePage.qml" line="1256"/>
         <source>Stop reconnecting</source>
         <translation>再接続を停止する</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1131"/>
-        <location filename="../qml/pages/HomePage.qml" line="1251"/>
+        <location filename="../qml/pages/HomePage.qml" line="1133"/>
+        <location filename="../qml/pages/HomePage.qml" line="1256"/>
         <source>Disconnect</source>
         <translation>切断</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1139"/>
-        <location filename="../qml/pages/HomePage.qml" line="1259"/>
+        <location filename="../qml/pages/HomePage.qml" line="1141"/>
+        <location filename="../qml/pages/HomePage.qml" line="1264"/>
         <source>Reconnect</source>
         <translation>再接続</translation>
     </message>
@@ -7959,175 +8008,175 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>再生なし</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1726"/>
+        <location filename="../qml/pages/HomePage.qml" line="1731"/>
         <source>Mirror screen</source>
         <translation>画面をミラーリング</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1732"/>
-        <location filename="../qml/pages/HomePage.qml" line="1807"/>
+        <location filename="../qml/pages/HomePage.qml" line="1737"/>
+        <location filename="../qml/pages/HomePage.qml" line="1812"/>
         <source>Open an app</source>
         <translation>アプリを開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1727"/>
-        <location filename="../qml/pages/HomePage.qml" line="3197"/>
-        <location filename="../qml/pages/HomePage.qml" line="3725"/>
+        <location filename="../qml/pages/HomePage.qml" line="1732"/>
+        <location filename="../qml/pages/HomePage.qml" line="3202"/>
+        <location filename="../qml/pages/HomePage.qml" line="3730"/>
         <source>Send files</source>
         <translation>ファイルを送信</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1733"/>
-        <location filename="../qml/pages/HomePage.qml" line="1808"/>
-        <location filename="../qml/pages/HomePage.qml" line="3203"/>
+        <location filename="../qml/pages/HomePage.qml" line="1738"/>
+        <location filename="../qml/pages/HomePage.qml" line="1813"/>
+        <location filename="../qml/pages/HomePage.qml" line="3208"/>
         <source>Send a folder</source>
         <translation>フォルダーを送信</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1728"/>
-        <location filename="../qml/pages/HomePage.qml" line="3209"/>
+        <location filename="../qml/pages/HomePage.qml" line="1733"/>
+        <location filename="../qml/pages/HomePage.qml" line="3214"/>
         <source>Send clipboard</source>
         <translation>クリップボードを送信</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1809"/>
-        <location filename="../qml/pages/HomePage.qml" line="2861"/>
+        <location filename="../qml/pages/HomePage.qml" line="1814"/>
+        <location filename="../qml/pages/HomePage.qml" line="2866"/>
         <source>Clipboard history</source>
         <translation>クリップボード履歴</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1729"/>
-        <location filename="../qml/pages/HomePage.qml" line="3228"/>
+        <location filename="../qml/pages/HomePage.qml" line="1734"/>
+        <location filename="../qml/pages/HomePage.qml" line="3233"/>
         <source>Stop ringing</source>
         <translation>鳴り止ませる</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1729"/>
+        <location filename="../qml/pages/HomePage.qml" line="1734"/>
         <source>Find phone</source>
         <translation>スマートフォンを探す</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="696"/>
-        <location filename="../qml/pages/HomePage.qml" line="3252"/>
+        <location filename="../qml/pages/HomePage.qml" line="698"/>
+        <location filename="../qml/pages/HomePage.qml" line="3257"/>
         <source>Send to %1</source>
         <translation>%1 に送信</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="702"/>
+        <location filename="../qml/pages/HomePage.qml" line="704"/>
         <source>Hand off &amp; open on %1</source>
         <translation>%1 に引き継いで開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="718"/>
-        <location filename="../qml/pages/HomePage.qml" line="3258"/>
+        <location filename="../qml/pages/HomePage.qml" line="720"/>
+        <location filename="../qml/pages/HomePage.qml" line="3263"/>
         <source>Send a folder to %1</source>
         <translation>%1 にフォルダーを送信</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="890"/>
+        <location filename="../qml/pages/HomePage.qml" line="892"/>
         <source>Waiting to send · %1</source>
         <translation>送信待ち · %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="891"/>
+        <location filename="../qml/pages/HomePage.qml" line="893"/>
         <source>Waiting to send</source>
         <translation>送信待ち</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="902"/>
+        <location filename="../qml/pages/HomePage.qml" line="904"/>
         <source>Clear</source>
         <translation>クリア</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="909"/>
+        <location filename="../qml/pages/HomePage.qml" line="911"/>
         <source>Cancel all</source>
         <translation>すべてキャンセル</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1011"/>
+        <location filename="../qml/pages/HomePage.qml" line="1013"/>
         <source>Sending to %1 · %2%</source>
         <translation>%1 へ送信中 · %2%</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1013"/>
+        <location filename="../qml/pages/HomePage.qml" line="1015"/>
         <source>Sending to %1…</source>
         <translation>%1へ送信中…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1018"/>
+        <location filename="../qml/pages/HomePage.qml" line="1020"/>
         <source>Failed · %1</source>
         <translation>失敗 · %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1019"/>
+        <location filename="../qml/pages/HomePage.qml" line="1021"/>
         <source>Failed</source>
         <translation>失敗</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1023"/>
+        <location filename="../qml/pages/HomePage.qml" line="1025"/>
         <source>Expired</source>
         <translation>期限切れ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1026"/>
+        <location filename="../qml/pages/HomePage.qml" line="1028"/>
         <source>Waiting for %1 · %2</source>
         <translation>%1 を待機中 · %2</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1027"/>
+        <location filename="../qml/pages/HomePage.qml" line="1029"/>
         <source>Waiting for %1</source>
         <translation>%1 を待機中</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1039"/>
+        <location filename="../qml/pages/HomePage.qml" line="1041"/>
         <source>Retry</source>
         <translation>再試行</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1044"/>
-        <location filename="../qml/pages/HomePage.qml" line="1619"/>
-        <location filename="../qml/pages/HomePage.qml" line="1810"/>
-        <location filename="../qml/pages/HomePage.qml" line="2702"/>
+        <location filename="../qml/pages/HomePage.qml" line="1046"/>
+        <location filename="../qml/pages/HomePage.qml" line="1624"/>
+        <location filename="../qml/pages/HomePage.qml" line="1815"/>
+        <location filename="../qml/pages/HomePage.qml" line="2707"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3286"/>
+        <location filename="../qml/pages/HomePage.qml" line="3291"/>
         <source>Timeline</source>
         <translation>Timeline</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2153"/>
+        <location filename="../qml/pages/HomePage.qml" line="2158"/>
         <source>Notifications · %1</source>
         <translation>通知 · %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2153"/>
+        <location filename="../qml/pages/HomePage.qml" line="2158"/>
         <source>Notifications</source>
         <translation>通知</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2160"/>
+        <location filename="../qml/pages/HomePage.qml" line="2165"/>
         <source>Resume pop-ups</source>
         <translation>ポップアップを再開</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2160"/>
+        <location filename="../qml/pages/HomePage.qml" line="2165"/>
         <source>Pause pop-ups</source>
         <translation>ポップアップを一時停止</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2168"/>
+        <location filename="../qml/pages/HomePage.qml" line="2173"/>
         <source>History</source>
         <translation>履歴</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2169"/>
+        <location filename="../qml/pages/HomePage.qml" line="2174"/>
         <source>Notification history (last 24 hours)</source>
         <translation>通知履歴（過去24時間）</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2182"/>
+        <location filename="../qml/pages/HomePage.qml" line="2187"/>
         <source>Clear all</source>
         <translation>すべてクリア</translation>
     </message>
@@ -8137,63 +8186,63 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>元に戻す</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2300"/>
+        <location filename="../qml/pages/HomePage.qml" line="2305"/>
         <source>No notifications</source>
         <translation>通知なし</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2302"/>
+        <location filename="../qml/pages/HomePage.qml" line="2307"/>
         <source>Notifications unavailable</source>
         <translation>通知を利用できません</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2303"/>
+        <location filename="../qml/pages/HomePage.qml" line="2308"/>
         <source>Connect %1 to view notifications</source>
         <translation>%1 に接続して通知を表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2330"/>
+        <location filename="../qml/pages/HomePage.qml" line="2335"/>
         <source>Desktop notifications are off. Turn them on in your system&apos;s notification settings.</source>
         <translation>デスクトップ通知はオフになっています。システムの通知設定でオンにしてください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2329"/>
+        <location filename="../qml/pages/HomePage.qml" line="2334"/>
         <source>Windows notifications are off.</source>
         <translation>Windowsの通知はオフになっています。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2337"/>
+        <location filename="../qml/pages/HomePage.qml" line="2342"/>
         <source>Turn on</source>
         <translation>オンにする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="784"/>
+        <location filename="../qml/pages/HomePage.qml" line="786"/>
         <source>Webcam</source>
         <translation>ウェブカメラ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="795"/>
+        <location filename="../qml/pages/HomePage.qml" line="797"/>
         <source>Streaming from %1</source>
         <translation>%1からストリーミング中</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="816"/>
-        <location filename="../qml/pages/HomePage.qml" line="1981"/>
+        <location filename="../qml/pages/HomePage.qml" line="818"/>
+        <location filename="../qml/pages/HomePage.qml" line="1986"/>
         <source>Stop</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="838"/>
+        <location filename="../qml/pages/HomePage.qml" line="840"/>
         <source>Back</source>
         <translation>背面</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="839"/>
+        <location filename="../qml/pages/HomePage.qml" line="841"/>
         <source>Front</source>
         <translation>前面</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="857"/>
+        <location filename="../qml/pages/HomePage.qml" line="859"/>
         <source>Mirror</source>
         <translation>ミラー</translation>
     </message>
@@ -8202,58 +8251,58 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">スマートフォンの操作</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1353"/>
+        <location filename="../qml/pages/HomePage.qml" line="1358"/>
         <source>Less</source>
         <translation>折りたたむ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1353"/>
+        <location filename="../qml/pages/HomePage.qml" line="1358"/>
         <source>Sound &amp; display</source>
         <translation>サウンドとディスプレイ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1425"/>
+        <location filename="../qml/pages/HomePage.qml" line="1430"/>
         <source>DND</source>
         <translation>サイレント</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1431"/>
+        <location filename="../qml/pages/HomePage.qml" line="1436"/>
         <source>Do Not Disturb</source>
         <translation>サイレント モード</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1425"/>
+        <location filename="../qml/pages/HomePage.qml" line="1430"/>
         <source>Torch</source>
         <translation>ライト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1431"/>
+        <location filename="../qml/pages/HomePage.qml" line="1436"/>
         <source>Flashlight</source>
         <translation>ライト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1426"/>
+        <location filename="../qml/pages/HomePage.qml" line="1431"/>
         <source>BT</source>
         <translation>BT</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1426"/>
-        <location filename="../qml/pages/HomePage.qml" line="1432"/>
+        <location filename="../qml/pages/HomePage.qml" line="1431"/>
+        <location filename="../qml/pages/HomePage.qml" line="1437"/>
         <source>Location</source>
         <translation>位置情報</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1432"/>
+        <location filename="../qml/pages/HomePage.qml" line="1437"/>
         <source>Bluetooth</source>
         <translation>Bluetooth</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1426"/>
+        <location filename="../qml/pages/HomePage.qml" line="1431"/>
         <source>Hotspot</source>
         <translation>テザリング</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1432"/>
+        <location filename="../qml/pages/HomePage.qml" line="1437"/>
         <source>Instant Hotspot</source>
         <translation>インスタントテザリング</translation>
     </message>
@@ -8294,121 +8343,121 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">%1 で許可する</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1560"/>
-        <location filename="../qml/pages/HomePage.qml" line="1575"/>
+        <location filename="../qml/pages/HomePage.qml" line="1565"/>
+        <location filename="../qml/pages/HomePage.qml" line="1580"/>
         <source>Phone sound volume</source>
         <translation>スマートフォンの音量</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1610"/>
+        <location filename="../qml/pages/HomePage.qml" line="1615"/>
         <source>Turning off Wi‑Fi may disconnect %1.</source>
         <translation>Wi-Fiをオフにすると、%1の接続が切断される場合があります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1625"/>
+        <location filename="../qml/pages/HomePage.qml" line="1630"/>
         <source>Turn off</source>
         <translation>オフにする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1650"/>
+        <location filename="../qml/pages/HomePage.qml" line="1655"/>
         <source>Ring</source>
         <translation>着信音</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1651"/>
+        <location filename="../qml/pages/HomePage.qml" line="1656"/>
         <source>Vibrate</source>
         <translation>バイブレーション</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1652"/>
+        <location filename="../qml/pages/HomePage.qml" line="1657"/>
         <source>Silent</source>
         <translation>サイレント</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1669"/>
+        <location filename="../qml/pages/HomePage.qml" line="1674"/>
         <source>Volume</source>
         <translation>音量</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1680"/>
+        <location filename="../qml/pages/HomePage.qml" line="1685"/>
         <source>Brightness</source>
         <translation>明るさ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1730"/>
+        <location filename="../qml/pages/HomePage.qml" line="1735"/>
         <source>Continuity Camera</source>
         <translation>連係カメラ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1810"/>
+        <location filename="../qml/pages/HomePage.qml" line="1815"/>
         <source>Scan document</source>
         <translation>ドキュメントをスキャン</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1731"/>
+        <location filename="../qml/pages/HomePage.qml" line="1736"/>
         <source>Phone as webcam</source>
         <translation>ウェブカメラとして使用</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1767"/>
+        <location filename="../qml/pages/HomePage.qml" line="1772"/>
         <source>Streaming</source>
         <translation>ストリーミング</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2037"/>
+        <location filename="../qml/pages/HomePage.qml" line="2042"/>
         <source>Type on phone</source>
         <translation>スマートフォンで入力</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2006"/>
+        <location filename="../qml/pages/HomePage.qml" line="2011"/>
         <source>Sent: %1</source>
         <translation>送信済み: %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1482"/>
-        <location filename="../qml/pages/HomePage.qml" line="2008"/>
-        <location filename="../qml/pages/HomePage.qml" line="3411"/>
+        <location filename="../qml/pages/HomePage.qml" line="1487"/>
+        <location filename="../qml/pages/HomePage.qml" line="2013"/>
+        <location filename="../qml/pages/HomePage.qml" line="3416"/>
         <source>When connected</source>
         <translation>接続時</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1981"/>
+        <location filename="../qml/pages/HomePage.qml" line="1986"/>
         <source>Start</source>
         <translation>開始</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2052"/>
-        <location filename="../qml/pages/HomePage.qml" line="2132"/>
+        <location filename="../qml/pages/HomePage.qml" line="2057"/>
+        <location filename="../qml/pages/HomePage.qml" line="2137"/>
         <source>Clipboard</source>
         <translation>クリップボード</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2112"/>
+        <location filename="../qml/pages/HomePage.qml" line="2117"/>
         <source>Type here: keys go to %1</source>
         <translation>ここに入力：キーは %1 に送信されます</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2113"/>
+        <location filename="../qml/pages/HomePage.qml" line="2118"/>
         <source>Click to focus keyboard</source>
         <translation>クリックしてキーボードにフォーカス</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2120"/>
+        <location filename="../qml/pages/HomePage.qml" line="2125"/>
         <source>Ctrl+V pastes · Esc stops</source>
         <translation>Ctrl+Vで貼り付け · Escで停止</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2129"/>
+        <location filename="../qml/pages/HomePage.qml" line="2134"/>
         <source>Paste</source>
         <translation>貼り付け</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2481"/>
+        <location filename="../qml/pages/HomePage.qml" line="2486"/>
         <source>View all</source>
         <translation>すべて表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2495"/>
+        <location filename="../qml/pages/HomePage.qml" line="2500"/>
         <source>No recent activity</source>
         <translation>最近のアクティビティはありません</translation>
     </message>
@@ -8417,28 +8466,28 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">チャット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2376"/>
+        <location filename="../qml/pages/HomePage.qml" line="2381"/>
         <source>Open</source>
         <translation>開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2377"/>
+        <location filename="../qml/pages/HomePage.qml" line="2382"/>
         <source>Chat with %1</source>
         <translation>%1 とのチャット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2441"/>
+        <location filename="../qml/pages/HomePage.qml" line="2446"/>
         <source>Write a note to %1</source>
         <translation>%1 にメモを書く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2452"/>
+        <location filename="../qml/pages/HomePage.qml" line="2457"/>
         <source>From %1 · %2</source>
         <translation>%1から · %2</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2439"/>
-        <location filename="../qml/pages/HomePage.qml" line="2453"/>
+        <location filename="../qml/pages/HomePage.qml" line="2444"/>
+        <location filename="../qml/pages/HomePage.qml" line="2458"/>
         <source>You · %1</source>
         <translation>あなた · %1</translation>
     </message>
@@ -8479,7 +8528,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">フィードやデスクトップのポップアップに表示されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3245"/>
+        <location filename="../qml/pages/HomePage.qml" line="3250"/>
         <source>Sync clipboard is off in Settings, so copies only go over with Send clipboard.</source>
         <translation>設定で「クリップボードを同期」がオフになっているため、コピー内容は「クリップボードを送信」を使ったときのみ送信されます。</translation>
     </message>
@@ -8488,287 +8537,287 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">フィードやWindowsのポップアップに表示されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2838"/>
-        <location filename="../qml/pages/HomePage.qml" line="3084"/>
+        <location filename="../qml/pages/HomePage.qml" line="2843"/>
+        <location filename="../qml/pages/HomePage.qml" line="3089"/>
         <source>Done</source>
         <translation>完了</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2707"/>
+        <location filename="../qml/pages/HomePage.qml" line="2712"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="654"/>
+        <location filename="../qml/pages/HomePage.qml" line="656"/>
         <source>USB network · %1 ms</source>
         <translation>USB ネットワーク · %1 ms</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="654"/>
+        <location filename="../qml/pages/HomePage.qml" line="656"/>
         <source>USB network</source>
         <translation>USB ネットワーク</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="806"/>
-        <location filename="../qml/pages/HomePage.qml" line="1811"/>
+        <location filename="../qml/pages/HomePage.qml" line="808"/>
+        <location filename="../qml/pages/HomePage.qml" line="1816"/>
         <source>Open in a window</source>
         <translation>ウィンドウで開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1245"/>
+        <location filename="../qml/pages/HomePage.qml" line="1250"/>
         <source>Connected through the phone&apos;s USB tethering</source>
         <translation>スマートフォンの USB テザリング経由で接続中</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1276"/>
+        <location filename="../qml/pages/HomePage.qml" line="1281"/>
         <source>Battery</source>
         <translation>バッテリー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1278"/>
+        <location filename="../qml/pages/HomePage.qml" line="1283"/>
         <source>Mobile signal</source>
         <translation>モバイル通信の電波</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1279"/>
+        <location filename="../qml/pages/HomePage.qml" line="1284"/>
         <source>%1 · %2 of 4 bars</source>
         <translation>%1 · 4 本中 %2 本</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1281"/>
+        <location filename="../qml/pages/HomePage.qml" line="1286"/>
         <source>Wi‑Fi signal</source>
         <translation>Wi-Fiの電波</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1281"/>
+        <location filename="../qml/pages/HomePage.qml" line="1286"/>
         <source>%1 of 4 bars</source>
         <translation>4 本中 %1 本</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1283"/>
+        <location filename="../qml/pages/HomePage.qml" line="1288"/>
         <source>Paired</source>
         <translation>ペアリング済み</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1696"/>
+        <location filename="../qml/pages/HomePage.qml" line="1701"/>
         <source>Shows when something plays</source>
         <translation>何かを再生しているときに表示されます</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1921"/>
+        <location filename="../qml/pages/HomePage.qml" line="1926"/>
         <source>Shows while a LocalSend device is near</source>
         <translation>LocalSend デバイスが近くにあるときに表示されます</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2009"/>
+        <location filename="../qml/pages/HomePage.qml" line="2014"/>
         <source>Keys you type here go to %1</source>
         <translation>ここで入力したキーは %1 に送信されます</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2438"/>
+        <location filename="../qml/pages/HomePage.qml" line="2443"/>
         <source>%1 · %2</source>
         <translation>%1 · %2</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2608"/>
+        <location filename="../qml/pages/HomePage.qml" line="2613"/>
         <source>Nothing on Home yet</source>
         <translation>ホームにはまだ何もありません</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2616"/>
+        <location filename="../qml/pages/HomePage.qml" line="2621"/>
         <source>Add cards, or reset to the default layout.</source>
         <translation>カードを追加するか、デフォルトのレイアウトにリセットしてください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2624"/>
+        <location filename="../qml/pages/HomePage.qml" line="2629"/>
         <source>Reset</source>
         <translation>リセット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2629"/>
+        <location filename="../qml/pages/HomePage.qml" line="2634"/>
         <source>Add cards</source>
         <translation>カードを追加</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2728"/>
+        <location filename="../qml/pages/HomePage.qml" line="2733"/>
         <source>Notification history</source>
         <translation>通知履歴</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2736"/>
-        <location filename="../qml/pages/HomePage.qml" line="2869"/>
+        <location filename="../qml/pages/HomePage.qml" line="2741"/>
+        <location filename="../qml/pages/HomePage.qml" line="2874"/>
         <source>Clear history</source>
         <translation>履歴をクリア</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2746"/>
+        <location filename="../qml/pages/HomePage.qml" line="2751"/>
         <source>Dismissed notifications from the last 24 hours.</source>
         <translation>過去24時間に消去した通知。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2747"/>
+        <location filename="../qml/pages/HomePage.qml" line="2752"/>
         <source>No recent notifications.</source>
         <translation>最近の通知はありません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2791"/>
-        <location filename="../qml/pages/HomePage.qml" line="2797"/>
+        <location filename="../qml/pages/HomePage.qml" line="2796"/>
+        <location filename="../qml/pages/HomePage.qml" line="2802"/>
         <source>Search notification history</source>
         <translation>通知履歴を検索</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2834"/>
-        <location filename="../qml/pages/HomePage.qml" line="3080"/>
+        <location filename="../qml/pages/HomePage.qml" line="2839"/>
+        <location filename="../qml/pages/HomePage.qml" line="3085"/>
         <source>Nothing matches “%1”.</source>
         <translation>「%1」に一致するものはありません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2879"/>
+        <location filename="../qml/pages/HomePage.qml" line="2884"/>
         <source>Last 50 shared clips.</source>
         <translation>直近50件の共有クリップ。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2880"/>
+        <location filename="../qml/pages/HomePage.qml" line="2885"/>
         <source>No shared clips yet.</source>
         <translation>共有クリップはまだありません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2922"/>
-        <location filename="../qml/pages/HomePage.qml" line="2928"/>
+        <location filename="../qml/pages/HomePage.qml" line="2927"/>
+        <location filename="../qml/pages/HomePage.qml" line="2933"/>
         <source>Search clipboard history</source>
         <translation>クリップボード履歴を検索</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2948"/>
+        <location filename="../qml/pages/HomePage.qml" line="2953"/>
         <source>From %1</source>
         <translation>%1から</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2948"/>
+        <location filename="../qml/pages/HomePage.qml" line="2953"/>
         <source>From phone</source>
         <translation>スマートフォンから</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2949"/>
+        <location filename="../qml/pages/HomePage.qml" line="2954"/>
         <source>Sent to %1</source>
         <translation>%1 に送信済み</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2949"/>
+        <location filename="../qml/pages/HomePage.qml" line="2954"/>
         <source>From this PC</source>
         <translation>このPCから</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2955"/>
+        <location filename="../qml/pages/HomePage.qml" line="2960"/>
         <source>Image</source>
         <translation>画像</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2993"/>
+        <location filename="../qml/pages/HomePage.qml" line="2998"/>
         <source>Pinned</source>
         <translation>ピン留め済み</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3038"/>
+        <location filename="../qml/pages/HomePage.qml" line="3043"/>
         <source>Open on phone</source>
         <translation>スマートフォンで開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3047"/>
+        <location filename="../qml/pages/HomePage.qml" line="3052"/>
         <source>Send to phone</source>
         <translation>スマートフォンに送信</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3055"/>
+        <location filename="../qml/pages/HomePage.qml" line="3060"/>
         <source>Copy</source>
         <translation>コピー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3061"/>
+        <location filename="../qml/pages/HomePage.qml" line="3066"/>
         <source>Unpin</source>
         <translation>ピン留め解除</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3061"/>
+        <location filename="../qml/pages/HomePage.qml" line="3066"/>
         <source>Pin</source>
         <translation>ピン留め</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3066"/>
+        <location filename="../qml/pages/HomePage.qml" line="3071"/>
         <source>Delete</source>
         <translation>削除</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3172"/>
+        <location filename="../qml/pages/HomePage.qml" line="3177"/>
         <source>Connected · %1 ms</source>
         <translation>接続済み · %1 ms</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3172"/>
+        <location filename="../qml/pages/HomePage.qml" line="3177"/>
         <source>Connected</source>
         <translation>接続済み</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="673"/>
-        <location filename="../qml/pages/HomePage.qml" line="3177"/>
+        <location filename="../qml/pages/HomePage.qml" line="675"/>
+        <location filename="../qml/pages/HomePage.qml" line="3182"/>
         <source>%1% · charging</source>
         <translation>%1% · 充電中</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="671"/>
-        <location filename="../qml/pages/HomePage.qml" line="1568"/>
-        <location filename="../qml/pages/HomePage.qml" line="1576"/>
-        <location filename="../qml/pages/HomePage.qml" line="3178"/>
-        <location filename="../qml/pages/HomePage.qml" line="3487"/>
-        <location filename="../qml/pages/HomePage.qml" line="3498"/>
+        <location filename="../qml/pages/HomePage.qml" line="673"/>
+        <location filename="../qml/pages/HomePage.qml" line="1573"/>
+        <location filename="../qml/pages/HomePage.qml" line="1581"/>
+        <location filename="../qml/pages/HomePage.qml" line="3183"/>
+        <location filename="../qml/pages/HomePage.qml" line="3492"/>
+        <location filename="../qml/pages/HomePage.qml" line="3503"/>
         <source>%1%</source>
         <translation>%1%</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3219"/>
+        <location filename="../qml/pages/HomePage.qml" line="3224"/>
         <source>Open a link</source>
         <translation>リンクを開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3228"/>
+        <location filename="../qml/pages/HomePage.qml" line="3233"/>
         <source>Ring PC</source>
         <translation>PCを鳴らす</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3244"/>
+        <location filename="../qml/pages/HomePage.qml" line="3249"/>
         <source>What you copy here also goes to %1, and what you copy there comes here.</source>
         <translation>ここでコピーした内容は %1 にも送られ、相手側でコピーした内容もここに届きます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1923"/>
-        <location filename="../qml/pages/HomePage.qml" line="3639"/>
+        <location filename="../qml/pages/HomePage.qml" line="1928"/>
+        <location filename="../qml/pages/HomePage.qml" line="3644"/>
         <source>LocalSend nearby · %1</source>
         <translation>近くのLocalSend · %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1924"/>
-        <location filename="../qml/pages/HomePage.qml" line="3640"/>
+        <location filename="../qml/pages/HomePage.qml" line="1929"/>
+        <location filename="../qml/pages/HomePage.qml" line="3645"/>
         <source>LocalSend nearby</source>
         <translation>近くのLocalSend</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1930"/>
-        <location filename="../qml/pages/HomePage.qml" line="3649"/>
+        <location filename="../qml/pages/HomePage.qml" line="1935"/>
+        <location filename="../qml/pages/HomePage.qml" line="3654"/>
         <source>Refresh</source>
         <translation>更新</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3667"/>
+        <location filename="../qml/pages/HomePage.qml" line="3672"/>
         <source>Listening for LocalSend devices on your Wi‑Fi network.</source>
         <translation>Wi-Fiネットワーク上のLocalSendデバイスを検出しています。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3668"/>
+        <location filename="../qml/pages/HomePage.qml" line="3673"/>
         <source>LocalSend port 53317 is busy on this PC (another LocalSend app may be running).</source>
         <translation>このPCではLocalSendポート53317が使用中です（別のLocalSendアプリが動作している可能性があります）。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="3707"/>
+        <location filename="../qml/pages/HomePage.qml" line="3712"/>
         <source>Nearby device</source>
         <translation>近くのデバイス</translation>
     </message>
@@ -8785,67 +8834,67 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">外部で開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1222"/>
+        <location filename="../qml/pages/HomePage.qml" line="1227"/>
         <source>Set nickname</source>
         <translation>ニックネームを設定</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="1222"/>
+        <location filename="../qml/pages/HomePage.qml" line="1227"/>
         <source>Change nickname</source>
         <translation>ニックネーム変更</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2007"/>
+        <location filename="../qml/pages/HomePage.qml" line="2012"/>
         <source>Tap a text box on the phone, then type</source>
         <translation>スマートフォンのテキストボックスをタップし、入力してください</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2666"/>
+        <location filename="../qml/pages/HomePage.qml" line="2671"/>
         <source>Phone nickname</source>
         <translation>スマートフォンのニックネーム</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2674"/>
+        <location filename="../qml/pages/HomePage.qml" line="2679"/>
         <source>Set a custom name for this phone on your PC. Leave blank to use &quot;%1&quot;.</source>
         <translation>PC上でこのスマートフォンにカスタム名を設定します。空欄のままにすると「%1」が使用されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="652"/>
+        <location filename="../qml/pages/HomePage.qml" line="654"/>
         <source>Bluetooth: notifications, texts and calls</source>
         <translation>Bluetooth: 通知、メッセージ、通話</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2288"/>
+        <location filename="../qml/pages/HomePage.qml" line="2293"/>
         <source>See all</source>
         <translation>すべて表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2289"/>
+        <location filename="../qml/pages/HomePage.qml" line="2294"/>
         <source>See all notifications</source>
         <translation>すべての通知を表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2219"/>
+        <location filename="../qml/pages/HomePage.qml" line="2224"/>
         <source>Notifications held while %1 is away</source>
         <translation>%1 が離れている間、通知を保留中</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2228"/>
+        <location filename="../qml/pages/HomePage.qml" line="2233"/>
         <source>Can&apos;t tell: Bluetooth is off on %1</source>
         <translation>判定できません: %1 の Bluetooth がオフです</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2229"/>
+        <location filename="../qml/pages/HomePage.qml" line="2234"/>
         <source>Can&apos;t tell: %1 isn&apos;t allowed to find nearby devices</source>
         <translation>判定できません: %1 に付近のデバイスを探す権限がありません</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2230"/>
+        <location filename="../qml/pages/HomePage.qml" line="2235"/>
         <source>Can&apos;t tell: this PC isn&apos;t sending its Bluetooth signal</source>
         <translation>判定できません: このPCが Bluetooth 信号を送っていません</translation>
     </message>
     <message>
-        <location filename="../qml/pages/HomePage.qml" line="2231"/>
+        <location filename="../qml/pages/HomePage.qml" line="2236"/>
         <source>Can&apos;t tell if %1 is near</source>
         <translation>%1 が近くにあるか判定できません</translation>
     </message>
@@ -8853,17 +8902,17 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Hotspot</name>
     <message>
-        <location filename="rust_strings.h" line="544"/>
+        <location filename="rust_strings.h" line="548"/>
         <source>%1&apos;s hotspot didn&apos;t show up. Check that it&apos;s on, then pick %2 in Windows&apos; Wi-Fi list.</source>
         <translation>%1のテザリングが表示されませんでした。オンになっているか確認し、WindowsのWi-Fiリストから%2を選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="545"/>
+        <location filename="rust_strings.h" line="549"/>
         <source>Connected to %1&apos;s hotspot.</source>
         <translation>%1のテザリングに接続しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="546"/>
+        <location filename="rust_strings.h" line="550"/>
         <source>Couldn&apos;t join %1&apos;s hotspot. Pick %2 in Windows&apos; Wi-Fi list.</source>
         <translation>%1のテザリングに接続できませんでした。WindowsのWi-Fiリストから%2を選択してください。</translation>
     </message>
@@ -9023,87 +9072,87 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>JumpList</name>
     <message>
-        <location filename="rust_strings.h" line="547"/>
+        <location filename="rust_strings.h" line="551"/>
         <source>Capture a photo with your phone camera and paste it here</source>
         <translation>スマートフォンのカメラで写真を撮ってここに貼り付けます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="548"/>
+        <location filename="rust_strings.h" line="552"/>
         <source>Choose files to send to your phone</source>
         <translation>スマートフォンに送るファイルを選びます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="549"/>
+        <location filename="rust_strings.h" line="553"/>
         <source>Find my phone</source>
         <translation>スマートフォンを探す</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="550"/>
+        <location filename="rust_strings.h" line="554"/>
         <source>Make your paired phone ring</source>
         <translation>ペアリング済みのスマートフォンを鳴らします</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="551"/>
+        <location filename="rust_strings.h" line="555"/>
         <source>Make your phone ring, even on silent</source>
         <translation>マナーモード中でもスマートフォンを鳴らします</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="552"/>
+        <location filename="rust_strings.h" line="556"/>
         <source>Open Timeline</source>
         <translation>Timeline を開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="553"/>
+        <location filename="rust_strings.h" line="557"/>
         <source>Open the chronological activity feed in NectarLink</source>
         <translation>NectarLink で時系列のアクティビティを開きます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="554"/>
+        <location filename="rust_strings.h" line="558"/>
         <source>Open the file picker to send files to your phone</source>
         <translation>ファイル選択を開いてスマートフォンにファイルを送ります</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="555"/>
+        <location filename="rust_strings.h" line="559"/>
         <source>Open your cross-device Timeline</source>
         <translation>デバイスをまたいだ Timeline を開きます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="556"/>
+        <location filename="rust_strings.h" line="560"/>
         <source>Send clipboard</source>
         <translation>クリップボードを送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="557"/>
+        <location filename="rust_strings.h" line="561"/>
         <source>Send clipboard to phone</source>
         <translation>クリップボードをスマートフォンに送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="558"/>
+        <location filename="rust_strings.h" line="562"/>
         <source>Send files</source>
         <translation>ファイルを送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="559"/>
+        <location filename="rust_strings.h" line="563"/>
         <source>Send files to phone</source>
         <translation>ファイルをスマートフォンに送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="560"/>
+        <location filename="rust_strings.h" line="564"/>
         <source>Send what&apos;s copied on this PC to your phone</source>
         <translation>この PC でコピーした内容をスマートフォンに送ります</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="561"/>
+        <location filename="rust_strings.h" line="565"/>
         <source>Send what&apos;s currently copied on this PC to your phone</source>
         <translation>この PC で今コピーしている内容をスマートフォンに送ります</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="562"/>
+        <location filename="rust_strings.h" line="566"/>
         <source>Take a photo with your phone&apos;s camera and paste it here</source>
         <translation>スマートフォンのカメラで写真を撮ってここに貼り付けます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="563"/>
+        <location filename="rust_strings.h" line="567"/>
         <source>Take photo with phone</source>
         <translation>スマートフォンで写真を撮る</translation>
     </message>
@@ -9111,187 +9160,187 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Keymap</name>
     <message>
-        <location filename="rust_strings.h" line="564"/>
+        <location filename="rust_strings.h" line="568"/>
         <source>Back button</source>
         <translation>戻るボタン</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="565"/>
+        <location filename="rust_strings.h" line="569"/>
         <source>Backspace</source>
         <translation>Backspace</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="566"/>
+        <location filename="rust_strings.h" line="570"/>
         <source>Caps Lock</source>
         <translation>Caps Lock</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="567"/>
+        <location filename="rust_strings.h" line="571"/>
         <source>Couldn&apos;t make a new key mapping.</source>
         <translation>新しいキー割り当てを作成できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="568"/>
+        <location filename="rust_strings.h" line="572"/>
         <source>Couldn&apos;t save the key mapping.</source>
         <translation>キー割り当てを保存できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="569"/>
+        <location filename="rust_strings.h" line="573"/>
         <source>Delete</source>
         <translation>Delete</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="570"/>
+        <location filename="rust_strings.h" line="574"/>
         <source>Down</source>
         <translation>↓ キー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="571"/>
+        <location filename="rust_strings.h" line="575"/>
         <source>End</source>
         <translation>End</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="572"/>
+        <location filename="rust_strings.h" line="576"/>
         <source>Enter</source>
         <translation>Enter</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="573"/>
+        <location filename="rust_strings.h" line="577"/>
         <source>Esc</source>
         <translation>Esc</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="574"/>
+        <location filename="rust_strings.h" line="578"/>
         <source>Forward button</source>
         <translation>進むボタン</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="575"/>
+        <location filename="rust_strings.h" line="579"/>
         <source>Home</source>
         <translation>Home</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="576"/>
+        <location filename="rust_strings.h" line="580"/>
         <source>Insert</source>
         <translation>Insert</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="577"/>
+        <location filename="rust_strings.h" line="581"/>
         <source>Key mapping saved.</source>
         <translation>キー割り当てを保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="578"/>
+        <location filename="rust_strings.h" line="582"/>
         <source>Left</source>
         <translation>← キー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="579"/>
+        <location filename="rust_strings.h" line="583"/>
         <source>Left Alt</source>
         <translation>左 Alt</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="580"/>
+        <location filename="rust_strings.h" line="584"/>
         <source>Left Cmd</source>
         <translation>左 Cmd</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="581"/>
+        <location filename="rust_strings.h" line="585"/>
         <source>Left Ctrl</source>
         <translation>左 Ctrl</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="582"/>
+        <location filename="rust_strings.h" line="586"/>
         <source>Left Shift</source>
         <translation>左 Shift</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="583"/>
+        <location filename="rust_strings.h" line="587"/>
         <source>Left Win</source>
         <translation>左 Win</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="584"/>
+        <location filename="rust_strings.h" line="588"/>
         <source>Left click</source>
         <translation>左クリック</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="585"/>
+        <location filename="rust_strings.h" line="589"/>
         <source>Middle click</source>
         <translation>中クリック</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="586"/>
+        <location filename="rust_strings.h" line="590"/>
         <source>Num %1</source>
         <translation>テンキー %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="587"/>
+        <location filename="rust_strings.h" line="591"/>
         <source>Num Enter</source>
         <translation>テンキー Enter</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="588"/>
+        <location filename="rust_strings.h" line="592"/>
         <source>Page Down</source>
         <translation>Page Down</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="589"/>
+        <location filename="rust_strings.h" line="593"/>
         <source>Page Up</source>
         <translation>Page Up</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="590"/>
+        <location filename="rust_strings.h" line="594"/>
         <source>Right</source>
         <translation>→ キー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="591"/>
+        <location filename="rust_strings.h" line="595"/>
         <source>Right Alt</source>
         <translation>右 Alt</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="592"/>
+        <location filename="rust_strings.h" line="596"/>
         <source>Right Cmd</source>
         <translation>右 Cmd</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="593"/>
+        <location filename="rust_strings.h" line="597"/>
         <source>Right Ctrl</source>
         <translation>右 Ctrl</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="594"/>
+        <location filename="rust_strings.h" line="598"/>
         <source>Right Shift</source>
         <translation>右 Shift</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="595"/>
+        <location filename="rust_strings.h" line="599"/>
         <source>Right Win</source>
         <translation>右 Win</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="596"/>
+        <location filename="rust_strings.h" line="600"/>
         <source>Right click</source>
         <translation>右クリック</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="597"/>
+        <location filename="rust_strings.h" line="601"/>
         <source>Space</source>
         <translation>Space</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="598"/>
+        <location filename="rust_strings.h" line="602"/>
         <source>Tab</source>
         <translation>Tab</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="599"/>
+        <location filename="rust_strings.h" line="603"/>
         <source>This isn&apos;t a key mapping NectarLink can read.</source>
         <translation>NectarLink が読み込めるキー割り当てではありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="600"/>
+        <location filename="rust_strings.h" line="604"/>
         <source>Up</source>
         <translation>↑ キー</translation>
     </message>
@@ -9412,67 +9461,67 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Links</name>
     <message>
-        <location filename="rust_strings.h" line="601"/>
+        <location filename="rust_strings.h" line="605"/>
         <source>%1: tap the notification on your phone to continue watching.</source>
         <translation>%1: スマートフォンで通知をタップして、視聴を続けてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="602"/>
+        <location filename="rust_strings.h" line="606"/>
         <source>%1: tap the notification on your phone to open in Maps.</source>
         <translation>%1: スマートフォンで通知をタップすると、マップで開きます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="603"/>
+        <location filename="rust_strings.h" line="607"/>
         <source>Copy a link or address first</source>
         <translation>まずリンクまたはアドレスをコピーしてください</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="604"/>
+        <location filename="rust_strings.h" line="608"/>
         <source>Copy a web link (https://…), geo: URI, or street address, then choose this again.</source>
         <translation>ウェブリンク（https://…）、geo: URI、または住所をコピーし、再度こちらを選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="605"/>
+        <location filename="rust_strings.h" line="609"/>
         <source>Copy a web link, video URL, or street address, then choose this again to open it on your phone.</source>
         <translation>ウェブリンク、動画URL、または住所をコピーし、再度これを選択してスマートフォンで開いてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="606"/>
+        <location filename="rust_strings.h" line="610"/>
         <source>Couldn&apos;t send it</source>
         <translation>送信できませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="607"/>
+        <location filename="rust_strings.h" line="611"/>
         <source>It opened in the browser there.</source>
         <translation>向こうのブラウザで開きました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="608"/>
+        <location filename="rust_strings.h" line="612"/>
         <source>No phone to open it on</source>
         <translation>開くためのスマートフォンがない</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="609"/>
+        <location filename="rust_strings.h" line="613"/>
         <source>Pair a phone first, or enable opening links on your phone.</source>
         <translation>先にスマートフォンをペアリングするか、スマートフォンでリンクを開く設定を有効にしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="610"/>
+        <location filename="rust_strings.h" line="614"/>
         <source>Sent to %1</source>
         <translation>%1 に送信済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="611"/>
+        <location filename="rust_strings.h" line="615"/>
         <source>Tap the notification on your phone to open it.</source>
         <translation>スマートフォンの通知をタップして開きます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="612"/>
+        <location filename="rust_strings.h" line="616"/>
         <source>That&apos;s not a link or address</source>
         <translation>それはリンクやアドレスではありません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="613"/>
+        <location filename="rust_strings.h" line="617"/>
         <source>Update NectarLink on %1.</source>
         <translation>%1 で NectarLink を更新します。</translation>
     </message>
@@ -9869,17 +9918,17 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Media</name>
     <message>
-        <location filename="rust_strings.h" line="614"/>
+        <location filename="rust_strings.h" line="618"/>
         <source>Media is turned off for that device.</source>
         <translation>そのデバイスのメディアはオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="615"/>
+        <location filename="rust_strings.h" line="619"/>
         <source>That player can&apos;t do that.</source>
         <translation>そのプレイヤーにはそれはできません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="616"/>
+        <location filename="rust_strings.h" line="620"/>
         <source>That player isn&apos;t playing anymore.</source>
         <translation>そのプレーヤーはもう再生していません。</translation>
     </message>
@@ -9981,57 +10030,57 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>MediaTray</name>
     <message>
-        <location filename="rust_strings.h" line="617"/>
+        <location filename="rust_strings.h" line="621"/>
         <source>%1 on %2</source>
         <translation>%2 の %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="618"/>
+        <location filename="rust_strings.h" line="622"/>
         <source>%1 on this PC</source>
         <translation>このPCの %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="619"/>
+        <location filename="rust_strings.h" line="623"/>
         <source>%1 on your phone</source>
         <translation>スマートフォンの %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="620"/>
+        <location filename="rust_strings.h" line="624"/>
         <source>A player</source>
         <translation>プレーヤー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="621"/>
+        <location filename="rust_strings.h" line="625"/>
         <source>Next</source>
         <translation>次の曲</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="622"/>
+        <location filename="rust_strings.h" line="626"/>
         <source>Nothing playing</source>
         <translation>再生なし</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="623"/>
+        <location filename="rust_strings.h" line="627"/>
         <source>Open Now playing</source>
         <translation>「再生中」を開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="624"/>
+        <location filename="rust_strings.h" line="628"/>
         <source>Pause</source>
         <translation>一時停止</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="625"/>
+        <location filename="rust_strings.h" line="629"/>
         <source>Paused</source>
         <translation>一時停止中</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="626"/>
+        <location filename="rust_strings.h" line="630"/>
         <source>Play</source>
         <translation>再生</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="627"/>
+        <location filename="rust_strings.h" line="631"/>
         <source>Previous</source>
         <translation>前の曲</translation>
     </message>
@@ -10084,7 +10133,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Messages</name>
     <message>
-        <location filename="rust_strings.h" line="628"/>
+        <location filename="rust_strings.h" line="632"/>
         <source>Attachment is %1 (MMS supports up to 900 KB)</source>
         <translation>添付ファイルは %1 です（MMSは最大900 KBまで対応しています）</translation>
     </message>
@@ -10093,97 +10142,97 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">グループメッセージはまだPCから送信できません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="637"/>
+        <location filename="rust_strings.h" line="641"/>
         <source>Only image or voice-note audio files can be attached.</source>
         <translation>添付できるのは画像またはボイスメモの音声ファイルのみです。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="645"/>
+        <location filename="rust_strings.h" line="649"/>
         <source>The text wasn&apos;t sent: this conversation isn&apos;t loaded yet. Try again in a moment.</source>
         <translation>テキストが送信されませんでした：この会話はまだ読み込まれていません。しばらくしてからもう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="638"/>
+        <location filename="rust_strings.h" line="642"/>
         <source>Picture saved.</source>
         <translation>画像を保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="643"/>
+        <location filename="rust_strings.h" line="647"/>
         <source>The picture couldn&apos;t be saved.</source>
         <translation>画像を保存できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="644"/>
+        <location filename="rust_strings.h" line="648"/>
         <source>The share sheet couldn&apos;t be opened.</source>
         <translation>共有メニューを開けませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="633"/>
+        <location filename="rust_strings.h" line="637"/>
         <source>Couldn&apos;t send that reply. The notification may have been dismissed on your phone.</source>
         <translation>返信を送信できませんでした。スマートフォンで通知が消去された可能性があります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="629"/>
+        <location filename="rust_strings.h" line="633"/>
         <source>Couldn&apos;t delete on the phone: it doesn&apos;t delete texts for this PC. It was removed from this PC only.</source>
         <translation>スマートフォン側で削除できませんでした。このPC向けのメッセージ削除に対応していません。このPCからのみ削除しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="630"/>
+        <location filename="rust_strings.h" line="634"/>
         <source>Couldn&apos;t delete on the phone: it isn&apos;t connected. It was removed from this PC only.</source>
         <translation>スマートフォン側で削除できませんでした。接続されていません。このPCからのみ削除しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="631"/>
+        <location filename="rust_strings.h" line="635"/>
         <source>Couldn&apos;t delete on the phone: its messages refused the change (some phones don&apos;t allow it). It was removed from this PC only.</source>
         <translation>スマートフォン側で削除できませんでした。メッセージ側が変更を拒否しました（許可しない機種があります）。このPCからのみ削除しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="632"/>
+        <location filename="rust_strings.h" line="636"/>
         <source>Couldn&apos;t delete on the phone: messages are turned off for this PC there. It was removed from this PC only.</source>
         <translation>スマートフォン側で削除できませんでした。そのスマートフォンでこのPCのメッセージ機能がオフになっています。このPCからのみ削除しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="634"/>
+        <location filename="rust_strings.h" line="638"/>
         <source>Messages are turned off for this phone.</source>
         <translation>このスマートフォンではメッセージがオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="635"/>
+        <location filename="rust_strings.h" line="639"/>
         <source>No phone can send texts from this PC right now.</source>
         <translation>現在、この PC から SMS を送信できるスマートフォンがありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="636"/>
+        <location filename="rust_strings.h" line="640"/>
         <source>Notifications are turned off for this phone.</source>
         <translation>このスマートフォンでは通知がオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="639"/>
+        <location filename="rust_strings.h" line="643"/>
         <source>That attachment or message is too large (MMS supports up to 900 KB).</source>
         <translation>添付ファイルまたはメッセージが大きすぎます（MMS は 900 KB まで）。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="640"/>
+        <location filename="rust_strings.h" line="644"/>
         <source>The phone couldn&apos;t send it.</source>
         <translation>スマートフォンで送信できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="641"/>
+        <location filename="rust_strings.h" line="645"/>
         <source>The phone doesn&apos;t send texts for this PC. Allow it in the NectarLink app on the phone.</source>
         <translation>スマートフォンはこの PC からの SMS 送信を許可していません。スマートフォンの NectarLink アプリで許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="642"/>
+        <location filename="rust_strings.h" line="646"/>
         <source>The phone isn&apos;t connected.</source>
         <translation>スマートフォンが接続されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="646"/>
+        <location filename="rust_strings.h" line="650"/>
         <source>To reply to a group, update NectarLink on the phone.</source>
         <translation>グループに返信するには、スマートフォンの NectarLink をアップデートしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="647"/>
+        <location filename="rust_strings.h" line="651"/>
         <source>To text a group, update NectarLink on the phone.</source>
         <translation>グループにメッセージを送るには、スマートフォンの NectarLink をアップデートしてください。</translation>
     </message>
@@ -10802,227 +10851,227 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Mirror</name>
     <message>
-        <location filename="rust_strings.h" line="652"/>
+        <location filename="rust_strings.h" line="656"/>
         <source>Couldn&apos;t start recording.</source>
         <translation>録画を開始できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="654"/>
+        <location filename="rust_strings.h" line="658"/>
         <source>Lowering the picture so this PC keeps up</source>
         <translation>この PC が追いつけるよう画質を下げています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="655"/>
+        <location filename="rust_strings.h" line="659"/>
         <source>Mirror recording</source>
         <translation>ミラー録画</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="656"/>
+        <location filename="rust_strings.h" line="660"/>
         <source>Mirror screenshot</source>
         <translation>ミラーのスクリーンショット</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="657"/>
+        <location filename="rust_strings.h" line="661"/>
         <source>Mirroring is turned off for this phone.</source>
         <translation>このスマートフォンではミラーリングがオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="664"/>
+        <location filename="rust_strings.h" line="668"/>
         <source>Recording from %1, saved in Downloads/Nectarlink</source>
         <translation>%1から録画、Downloads/Nectarlinkに保存済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="665"/>
+        <location filename="rust_strings.h" line="669"/>
         <source>Recording from %1, saved in Downloads\Nectarlink</source>
         <translation>%1から録画、Downloads\Nectarlinkに保存済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="667"/>
+        <location filename="rust_strings.h" line="671"/>
         <source>Saved %1</source>
         <translation>保存済み %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="668"/>
+        <location filename="rust_strings.h" line="672"/>
         <source>Saved %1 to Downloads/Nectarlink.</source>
         <translation>%1をDownloads/Nectarlinkに保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="669"/>
+        <location filename="rust_strings.h" line="673"/>
         <source>Saved %1 to Downloads\Nectarlink.</source>
         <translation>%1をDownloads\Nectarlinkに保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="671"/>
+        <location filename="rust_strings.h" line="675"/>
         <source>Screenshot copied to clipboard.</source>
         <translation>スクリーンショットをクリップボードにコピーしました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="672"/>
+        <location filename="rust_strings.h" line="676"/>
         <source>Screenshot from %1, saved in Downloads/Nectarlink</source>
         <translation>%1のスクリーンショット、Downloads/Nectarlinkに保存済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="673"/>
+        <location filename="rust_strings.h" line="677"/>
         <source>Screenshot from %1, saved in Downloads\Nectarlink</source>
         <translation>%1のスクリーンショット、Downloads\Nectarlinkに保存済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="674"/>
+        <location filename="rust_strings.h" line="678"/>
         <source>Sending %1 files…</source>
         <translation>%1 個のファイルを送信中…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="675"/>
+        <location filename="rust_strings.h" line="679"/>
         <source>Sending %1…</source>
         <translation>%1を送信中…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="676"/>
+        <location filename="rust_strings.h" line="680"/>
         <source>Set up Wireless debugging in NectarLink on the phone to open its apps here.</source>
         <translation>スマートフォンのNectarLinkでワイヤレス デバッグを設定すると、ここでアプリを開けます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="677"/>
+        <location filename="rust_strings.h" line="681"/>
         <source>Show in folder</source>
         <translation>フォルダーで表示</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="679"/>
+        <location filename="rust_strings.h" line="683"/>
         <source>The app didn&apos;t open on the phone. Try again, or open NectarLink on the phone to check Wireless debugging.</source>
         <translation>スマートフォンでアプリが開きませんでした。もう一度お試しいただくか、スマートフォンでNectarLinkを開いてワイヤレス デバッグを確認してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="681"/>
+        <location filename="rust_strings.h" line="685"/>
         <source>The phone ignores taps from this PC. In its Developer options, turn on USB debugging (Security settings).</source>
         <translation>スマートフォンがこのPCからのタップを認識しません。開発者向けオプションの「セキュリティ設定」でUSB デバッグを有効にしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="682"/>
+        <location filename="rust_strings.h" line="686"/>
         <source>The phone isn&apos;t connected.</source>
         <translation>スマートフォンが接続されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="683"/>
+        <location filename="rust_strings.h" line="687"/>
         <source>The screenshot couldn&apos;t be copied to the clipboard.</source>
         <translation>スクリーンショットをクリップボードにコピーできませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="684"/>
+        <location filename="rust_strings.h" line="688"/>
         <source>The screenshot couldn&apos;t be saved.</source>
         <translation>スクリーンショットを保存できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="685"/>
+        <location filename="rust_strings.h" line="689"/>
         <source>This PC can&apos;t decode the phone&apos;s video.</source>
         <translation>このPCではスマートフォンの動画をデコードできません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="678"/>
+        <location filename="rust_strings.h" line="682"/>
         <source>Showing the phone&apos;s video needs Windows&apos; Media Feature Pack. Add it in Settings › System › Optional features.</source>
         <translation>スマートフォンの動画を表示するには、Windows の Media Feature Pack が必要です。[設定] › [システム] › [オプション機能] から追加してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="686"/>
+        <location filename="rust_strings.h" line="690"/>
         <source>This PC keeps up again: sharper picture</source>
         <translation>この PC が追いつけるようになりました：画質を上げます</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="688"/>
+        <location filename="rust_strings.h" line="692"/>
         <source>This phone&apos;s app doesn&apos;t share its screen yet. Update NectarLink on the phone.</source>
         <translation>このスマートフォンのアプリはまだ画面共有に対応していません。スマートフォンでNectarLinkをアップデートしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="689"/>
+        <location filename="rust_strings.h" line="693"/>
         <source>Turning the phone to landscape</source>
         <translation>スマートフォンを横向きにしています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="690"/>
+        <location filename="rust_strings.h" line="694"/>
         <source>Turning the phone to portrait</source>
         <translation>スマートフォンを縦向きにしています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="692"/>
+        <location filename="rust_strings.h" line="696"/>
         <source>Wait for the screen to appear first.</source>
         <translation>まず画面が表示されるまでお待ちください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="660"/>
+        <location filename="rust_strings.h" line="664"/>
         <source>Open</source>
         <translation>開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="680"/>
+        <location filename="rust_strings.h" line="684"/>
         <source>The phone couldn&apos;t start the app: %1</source>
         <translation>スマートフォンでアプリを起動できませんでした: %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="649"/>
+        <location filename="rust_strings.h" line="653"/>
         <source>Couldn&apos;t copy screenshot</source>
         <translation>スクリーンショットをコピーできませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="650"/>
+        <location filename="rust_strings.h" line="654"/>
         <source>Couldn&apos;t save screenshot</source>
         <translation>スクリーンショットを保存できませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="651"/>
+        <location filename="rust_strings.h" line="655"/>
         <source>Couldn&apos;t start recording</source>
         <translation>録画を開始できませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="653"/>
+        <location filename="rust_strings.h" line="657"/>
         <source>Keeping phone awake while mirroring</source>
         <translation>ミラーリング中はスマートフォンの画面を点灯したままにします</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="659"/>
+        <location filename="rust_strings.h" line="663"/>
         <source>On your phone, tap Allow / turn on Control from your PC in NectarLink</source>
         <translation>スマートフォンで「許可」をタップするか、NectarLink の「PCからの操作」をオンにしてください</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="661"/>
+        <location filename="rust_strings.h" line="665"/>
         <source>Phone screen turned back on</source>
         <translation>スマートフォンの画面を再びオンにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="662"/>
+        <location filename="rust_strings.h" line="666"/>
         <source>Phone screen turned off</source>
         <translation>スマートフォンの画面をオフにしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="663"/>
+        <location filename="rust_strings.h" line="667"/>
         <source>Phone sleep timeout restored</source>
         <translation>スマートフォンのスリープ時間を元に戻しました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="666"/>
+        <location filename="rust_strings.h" line="670"/>
         <source>Recording started</source>
         <translation>録画を開始しました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="670"/>
+        <location filename="rust_strings.h" line="674"/>
         <source>Screenshot copied to clipboard</source>
         <translation>スクリーンショットをクリップボードにコピーしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="687"/>
+        <location filename="rust_strings.h" line="691"/>
         <source>This phone can&apos;t mirror at that quality, so it&apos;s using Balanced</source>
         <translation>このスマートフォンはその画質でミラーリングできないため、「バランス」を使用しています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="691"/>
+        <location filename="rust_strings.h" line="695"/>
         <source>Wait for the screen to appear first</source>
         <translation>画面が表示されるまでお待ちください</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="658"/>
+        <location filename="rust_strings.h" line="662"/>
         <source>Mirroring stopped because %1 moved away.</source>
         <translation>%1 が離れたため、ミラーリングを停止しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="648"/>
+        <location filename="rust_strings.h" line="652"/>
         <source>%1 is away from this PC. Bring it closer to mirror its screen.</source>
         <translation>%1 がこのPCから離れています。画面をミラーリングするには近づけてください。</translation>
     </message>
@@ -11030,32 +11079,32 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>MirrorDrag</name>
     <message>
-        <location filename="rust_strings.h" line="693"/>
+        <location filename="rust_strings.h" line="697"/>
         <source>That file couldn&apos;t be kept on this PC.</source>
         <translation>そのファイルをこのPCに保存できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="694"/>
+        <location filename="rust_strings.h" line="698"/>
         <source>That file is gone from the phone.</source>
         <translation>そのファイルはスマートフォンにもうありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="695"/>
+        <location filename="rust_strings.h" line="699"/>
         <source>The phone couldn&apos;t send that file.</source>
         <translation>スマートフォンがそのファイルを送信できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="696"/>
+        <location filename="rust_strings.h" line="700"/>
         <source>The phone doesn&apos;t share that with this PC. Allow it in NectarLink on the phone.</source>
         <translation>スマートフォンはこれをこのPCと共有していません。スマートフォンの NectarLink で許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="697"/>
+        <location filename="rust_strings.h" line="701"/>
         <source>The phone is away from this PC.</source>
         <translation>スマートフォンがこのPCから離れています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="698"/>
+        <location filename="rust_strings.h" line="702"/>
         <source>The phone isn&apos;t connected.</source>
         <translation>スマートフォンが接続されていません。</translation>
     </message>
@@ -11577,7 +11626,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Mp4</name>
     <message>
-        <location filename="rust_strings.h" line="699"/>
+        <location filename="rust_strings.h" line="703"/>
         <source>No video frames were recorded yet.</source>
         <translation>まだビデオフレームは記録されていません。</translation>
     </message>
@@ -11806,67 +11855,67 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Notifications</name>
     <message>
-        <location filename="rust_strings.h" line="700"/>
+        <location filename="rust_strings.h" line="704"/>
         <source>Code copied</source>
         <translation>コードをコピーしました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="701"/>
+        <location filename="rust_strings.h" line="705"/>
         <source>Copied</source>
         <translation>コピー済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="702"/>
+        <location filename="rust_strings.h" line="706"/>
         <source>Copy code</source>
         <translation>コードをコピー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="703"/>
+        <location filename="rust_strings.h" line="707"/>
         <source>Dismissed %1 from %2</source>
         <translation>%2 から %1 を消去しました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="704"/>
+        <location filename="rust_strings.h" line="708"/>
         <source>Dismissed %1 notifications</source>
         <translation>%1件の通知を消去しました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="705"/>
+        <location filename="rust_strings.h" line="709"/>
         <source>Dismissed from %1</source>
         <translation>%1 から消去しました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="708"/>
+        <location filename="rust_strings.h" line="712"/>
         <source>Notification dismissed</source>
         <translation>通知を消去しました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="709"/>
+        <location filename="rust_strings.h" line="713"/>
         <source>Open</source>
         <translation>開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="710"/>
+        <location filename="rust_strings.h" line="714"/>
         <source>Reply</source>
         <translation>返信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="712"/>
+        <location filename="rust_strings.h" line="716"/>
         <source>That notification is gone from the phone.</source>
         <translation>その通知がスマートフォンから消えました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="711"/>
+        <location filename="rust_strings.h" line="715"/>
         <source>Send</source>
         <translation>送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="707"/>
+        <location filename="rust_strings.h" line="711"/>
         <source>No code from the last 2 minutes.</source>
         <translation>直近2分以内のコードはありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="706"/>
+        <location filename="rust_strings.h" line="710"/>
         <source>Let go of the shortcut&apos;s keys to type the code.</source>
         <translation>コードを入力するには、ショートカットのキーを離してください。</translation>
     </message>
@@ -12263,17 +12312,17 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Obs</name>
     <message>
-        <location filename="rust_strings.h" line="713"/>
+        <location filename="rust_strings.h" line="717"/>
         <source>OBS isn&apos;t reachable on port %1. Turn on its WebSocket server.</source>
         <translation>OBSがポート%1で接続できません。WebSocketサーバーを起動してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="714"/>
+        <location filename="rust_strings.h" line="718"/>
         <source>OBS: %1</source>
         <translation>OBS: %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="715"/>
+        <location filename="rust_strings.h" line="719"/>
         <source>The service on that port isn&apos;t OBS.</source>
         <translation>そのポートのサービスはOBSではありません。</translation>
     </message>
@@ -12487,7 +12536,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>PcMirror</name>
     <message>
-        <location filename="rust_strings.h" line="716"/>
+        <location filename="rust_strings.h" line="720"/>
         <source>Can&apos;t find the player&apos;s window. Play the video on this PC again, then turn on Play on phone.</source>
         <translation>プレーヤーのウィンドウが見つかりません。このPCで動画を再生し直してから、「スマートフォンで再生」をオンにしてください。</translation>
     </message>
@@ -12619,187 +12668,187 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>PhoneFiles</name>
     <message>
-        <location filename="rust_strings.h" line="717"/>
+        <location filename="rust_strings.h" line="721"/>
         <source>%1 could run a program on this PC, so it doesn&apos;t open from here. Save it to the PC first if you trust it.</source>
         <translation>%1 はこのPCでプログラムを実行できるため、ここからは開けません。信頼できる場合は、先にPCに保存してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="718"/>
+        <location filename="rust_strings.h" line="722"/>
         <source>%1 couldn&apos;t be brought over.</source>
         <translation>%1 件をPCに取り込めませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="719"/>
+        <location filename="rust_strings.h" line="723"/>
         <source>%1 couldn&apos;t be deleted.</source>
         <translation>%1 件を削除できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="720"/>
+        <location filename="rust_strings.h" line="724"/>
         <source>%1 couldn&apos;t be moved.</source>
         <translation>%1 件を移動できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="721"/>
+        <location filename="rust_strings.h" line="725"/>
         <source>%1 couldn&apos;t be sent.</source>
         <translation>%1 件を送信できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="722"/>
+        <location filename="rust_strings.h" line="726"/>
         <source>%1 is too large to open from here. Save it to the PC instead.</source>
         <translation>%1 は大きすぎるため、ここからは開けません。代わりにPCに保存してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="723"/>
+        <location filename="rust_strings.h" line="727"/>
         <source>A name can&apos;t have / or \ in it, or be . or ..</source>
         <translation>名前に / や \ は使えません。また、. や .. という名前にはできません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="724"/>
+        <location filename="rust_strings.h" line="728"/>
         <source>Deleted %1 items.</source>
         <translation>%1 個の項目を削除しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="725"/>
+        <location filename="rust_strings.h" line="729"/>
         <source>Deleted %1.</source>
         <translation>%1 を削除しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="726"/>
+        <location filename="rust_strings.h" line="730"/>
         <source>Deleted 1 item.</source>
         <translation>1 個の項目を削除しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="727"/>
+        <location filename="rust_strings.h" line="731"/>
         <source>Moved %1 items to %2.</source>
         <translation>%1 件を %2 に移動しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="728"/>
+        <location filename="rust_strings.h" line="732"/>
         <source>Moved %1 items to the phone&apos;s trash and deleted %2.</source>
         <translation>%1 個の項目をスマートフォンのゴミ箱に移動し、%2 個を削除しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="729"/>
+        <location filename="rust_strings.h" line="733"/>
         <source>Moved %1 items to the phone&apos;s trash.</source>
         <translation>%1 個の項目をスマートフォンのゴミ箱に移動しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="730"/>
+        <location filename="rust_strings.h" line="734"/>
         <source>Moved %1 to %2.</source>
         <translation>%1 を %2 に移動しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="731"/>
+        <location filename="rust_strings.h" line="735"/>
         <source>Moved %1 to the phone&apos;s trash.</source>
         <translation>%1 をスマートフォンのゴミ箱に移動しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="732"/>
+        <location filename="rust_strings.h" line="736"/>
         <source>Moved 1 item to %1.</source>
         <translation>1 件を %1 に移動しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="733"/>
+        <location filename="rust_strings.h" line="737"/>
         <source>Moved 1 item to the phone&apos;s trash.</source>
         <translation>1 個の項目をスマートフォンのゴミ箱に移動しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="734"/>
+        <location filename="rust_strings.h" line="738"/>
         <source>New folder</source>
         <translation>新しいフォルダー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="735"/>
+        <location filename="rust_strings.h" line="739"/>
         <source>Nothing was saved.</source>
         <translation>何も保存されませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="736"/>
+        <location filename="rust_strings.h" line="740"/>
         <source>Nothing was sent.</source>
         <translation>何も送信されませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="737"/>
+        <location filename="rust_strings.h" line="741"/>
         <source>Saved %1 files to %2.</source>
         <translation>%1 個のファイルを %2 に保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="738"/>
+        <location filename="rust_strings.h" line="742"/>
         <source>Saved %1 to %2.</source>
         <translation>%1を%2に保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="739"/>
+        <location filename="rust_strings.h" line="743"/>
         <source>Saved 1 file to %1.</source>
         <translation>1 個のファイルを %1 に保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="740"/>
+        <location filename="rust_strings.h" line="744"/>
         <source>Sent %1 files to the phone.</source>
         <translation>%1 個のファイルをスマートフォンに送信しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="741"/>
+        <location filename="rust_strings.h" line="745"/>
         <source>Sent %1 to the phone.</source>
         <translation>%1 をスマートフォンに送信しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="742"/>
+        <location filename="rust_strings.h" line="746"/>
         <source>Sent 1 file to the phone.</source>
         <translation>1 個のファイルをスマートフォンに送信しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="743"/>
+        <location filename="rust_strings.h" line="747"/>
         <source>Some were left out: one Save takes up to %1 files, %2 folders deep.</source>
         <translation>一部は含まれていません。1 回の保存で扱えるのは最大 %1 個のファイル、%2 階層のフォルダーまでです。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="744"/>
+        <location filename="rust_strings.h" line="748"/>
         <source>That isn&apos;t a path on the phone. Try one like /DCIM/Camera.</source>
         <translation>スマートフォン上のパスではありません。/DCIM/Camera のようなパスを入力してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="745"/>
+        <location filename="rust_strings.h" line="749"/>
         <source>That&apos;s gone from the phone.</source>
         <translation>その項目はスマートフォンにもうありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="746"/>
+        <location filename="rust_strings.h" line="750"/>
         <source>The phone couldn&apos;t do that.</source>
         <translation>スマートフォンでその操作を実行できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="747"/>
+        <location filename="rust_strings.h" line="751"/>
         <source>The phone doesn&apos;t let this PC change its files.</source>
         <translation>スマートフォンがこのPCにファイルの変更を許可していません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="748"/>
+        <location filename="rust_strings.h" line="752"/>
         <source>The phone doesn&apos;t share its files with this PC.</source>
         <translation>スマートフォンがこのPCとファイルを共有していません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="749"/>
+        <location filename="rust_strings.h" line="753"/>
         <source>The phone isn&apos;t connected.</source>
         <translation>スマートフォンが接続されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="750"/>
+        <location filename="rust_strings.h" line="754"/>
         <source>There&apos;s already something called %1 here.</source>
         <translation>ここにはすでに %1 という名前の項目があります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="751"/>
+        <location filename="rust_strings.h" line="755"/>
         <source>There&apos;s no folder at %1 on the phone.</source>
         <translation>スマートフォンの %1 にフォルダーがありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="752"/>
+        <location filename="rust_strings.h" line="756"/>
         <source>This PC couldn&apos;t write the file.</source>
         <translation>このPCでファイルを書き込めませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="753"/>
+        <location filename="rust_strings.h" line="757"/>
         <source>Type a name.</source>
         <translation>名前を入力してください。</translation>
     </message>
@@ -13340,102 +13389,102 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>PhoneInstall</name>
     <message>
-        <location filename="rust_strings.h" line="754"/>
+        <location filename="rust_strings.h" line="758"/>
         <source>Android said: %1</source>
         <translation>Android が表示：%1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="755"/>
+        <location filename="rust_strings.h" line="759"/>
         <source>Another build of NectarLink is on this phone</source>
         <translation>このスマートフォンには別のバージョンのNectarLinkが搭載されています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="756"/>
+        <location filename="rust_strings.h" line="760"/>
         <source>Check this PC&apos;s internet connection and try again. (%1)</source>
         <translation>このPCのインターネット接続を確認して、もう一度お試しください。(%1)</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="757"/>
+        <location filename="rust_strings.h" line="761"/>
         <source>Couldn&apos;t download the phone app</source>
         <translation>スマートフォン用アプリをダウンロードできませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="758"/>
+        <location filename="rust_strings.h" line="762"/>
         <source>Free up some storage on the phone, then try again.</source>
         <translation>スマートフォンのストレージを空けてから、もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="759"/>
+        <location filename="rust_strings.h" line="763"/>
         <source>In Developer options, turn on Install via USB, then try again. On Xiaomi, Redmi and POCO phones it may ask you to sign in to a Xiaomi account first.</source>
         <translation>「開発者向けオプション」で「USB経由でインストール」を有効にしてから、再度お試しください。Xiaomi、Redmi、POCO製のスマートフォンでは、最初にXiaomiアカウントへのサインインを求められる場合があります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="760"/>
+        <location filename="rust_strings.h" line="764"/>
         <source>It didn&apos;t match its checksum, so it wasn&apos;t installed. Try again.</source>
         <translation>チェックサムが一致しなかったため、インストールされませんでした。もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="761"/>
+        <location filename="rust_strings.h" line="765"/>
         <source>It was signed differently (a test build, or one from another store), so Android won&apos;t update it. Replacing it removes it with its data, including the PCs it&apos;s paired with, then installs this one.</source>
         <translation>署名が異なっていたため（テストビルドか、別のストアのもの）、Androidではアップデートできません。置き換えると、ペアリング済みのPCを含むデータごと削除され、その後こちらがインストールされます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="762"/>
+        <location filename="rust_strings.h" line="766"/>
         <source>Keep it plugged in and unlocked until the install is done, then try again.</source>
         <translation>インストールが完了するまで、接続したままロックを解除した状態でお待ちいただき、その後もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="763"/>
+        <location filename="rust_strings.h" line="767"/>
         <source>NectarLink needs Android 8.0 or newer.</source>
         <translation>NectarLinkにはAndroid 8.0以降が必要です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="764"/>
+        <location filename="rust_strings.h" line="768"/>
         <source>The download was damaged</source>
         <translation>ダウンロードファイルが破損していました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="765"/>
+        <location filename="rust_strings.h" line="769"/>
         <source>The install was stopped on the phone</source>
         <translation>スマートフォンでインストールが停止しました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="766"/>
+        <location filename="rust_strings.h" line="770"/>
         <source>The phone already has a newer version</source>
         <translation>スマートフォンにはすでに新しいバージョンがインストールされています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="767"/>
+        <location filename="rust_strings.h" line="771"/>
         <source>The phone asked whether to allow it and the answer was no, or Google Play Protect stopped it. Try again and allow it on the phone. If Play Protect stops it, turn off Verify apps over USB in Developer options for the install.</source>
         <translation>スマートフォンで許可を求められ、拒否したか、あるいはGoogle Play プロテクトによってブロックされました。もう一度試して、スマートフォンで許可してください。Play プロテクトがブロックする場合は、インストール時の「開発者向けオプション」で「USB 経由のアプリ検証」をオフにしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="768"/>
+        <location filename="rust_strings.h" line="772"/>
         <source>The phone blocks installs over USB</source>
         <translation>スマートフォンはUSB経由でインストールをブロックします</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="769"/>
+        <location filename="rust_strings.h" line="773"/>
         <source>The phone didn&apos;t install it</source>
         <translation>スマートフォンにインストールされなかった</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="770"/>
+        <location filename="rust_strings.h" line="774"/>
         <source>The phone is out of space</source>
         <translation>スマートフォンの空き容量が不足しています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="771"/>
+        <location filename="rust_strings.h" line="775"/>
         <source>The phone stopped answering</source>
         <translation>スマートフォンが応答しなくなった</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="772"/>
+        <location filename="rust_strings.h" line="776"/>
         <source>There&apos;s nothing to install. Open NectarLink on the phone to pair it.</source>
         <translation>インストールは不要です。スマートフォンでNectarLinkを開いてペアリングしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="773"/>
+        <location filename="rust_strings.h" line="777"/>
         <source>This phone&apos;s Android is too old</source>
         <translation>このスマートフォンのAndroidは古すぎます</translation>
     </message>
@@ -13712,17 +13761,17 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>PhoneMic</name>
     <message>
-        <location filename="rust_strings.h" line="774"/>
+        <location filename="rust_strings.h" line="778"/>
         <source>Tap Start on %1 to use its microphone.</source>
         <translation>%1の「開始」をタップして、マイクを使用します。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="775"/>
+        <location filename="rust_strings.h" line="779"/>
         <source>The microphone is turned off for this PC on %1.</source>
         <translation>このPCのマイクは、%1でオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="776"/>
+        <location filename="rust_strings.h" line="780"/>
         <source>Update NectarLink on %1 to use its microphone.</source>
         <translation>%1 のNectarLinkを更新すると、マイクを利用できます。</translation>
     </message>
@@ -13730,32 +13779,32 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>PhonePicker</name>
     <message>
-        <location filename="rust_strings.h" line="777"/>
+        <location filename="rust_strings.h" line="781"/>
         <source>That file can&apos;t be attached.</source>
         <translation>このファイルは添付できません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="778"/>
+        <location filename="rust_strings.h" line="782"/>
         <source>That file is gone from the phone.</source>
         <translation>そのファイルはスマートフォンにもうありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="779"/>
+        <location filename="rust_strings.h" line="783"/>
         <source>That file is too large to attach.</source>
         <translation>このファイルは大きすぎて添付できません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="780"/>
+        <location filename="rust_strings.h" line="784"/>
         <source>The phone couldn&apos;t send that file.</source>
         <translation>スマートフォンがそのファイルを送信できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="781"/>
+        <location filename="rust_strings.h" line="785"/>
         <source>The phone doesn&apos;t share that with this PC. Allow it in the NectarLink app on the phone.</source>
         <translation>スマートフォンはこれをこのPCと共有していません。スマートフォンの NectarLink アプリで許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="782"/>
+        <location filename="rust_strings.h" line="786"/>
         <source>The phone isn&apos;t connected.</source>
         <translation>スマートフォンが接続されていません。</translation>
     </message>
@@ -14060,22 +14109,22 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>PhoneSound</name>
     <message>
-        <location filename="rust_strings.h" line="783"/>
+        <location filename="rust_strings.h" line="787"/>
         <source>%1 couldn&apos;t ask to share its sound. Check that NectarLink can show notifications on the phone.</source>
         <translation>%1 はサウンドの共有をリクエストできませんでした。NectarLink がスマートフォンで通知を表示できるか確認してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="784"/>
+        <location filename="rust_strings.h" line="788"/>
         <source>Mirroring is turned off for this phone.</source>
         <translation>このスマートフォンではミラーリングがオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="785"/>
+        <location filename="rust_strings.h" line="789"/>
         <source>The phone isn&apos;t connected.</source>
         <translation>スマートフォンが接続されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="786"/>
+        <location filename="rust_strings.h" line="790"/>
         <source>Update NectarLink on %1 to play its sound here.</source>
         <translation>%1でNectarLinkを更新して、ここで音を再生してください。</translation>
     </message>
@@ -14083,72 +14132,72 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>PhotoBackup</name>
     <message>
-        <location filename="rust_strings.h" line="787"/>
+        <location filename="rust_strings.h" line="791"/>
         <source>Can&apos;t write to the backup folder.</source>
         <translation>バックアップフォルダーに書き込めません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="788"/>
+        <location filename="rust_strings.h" line="792"/>
         <source>Copying, %1 left</source>
         <translation>コピー中、残り%1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="789"/>
+        <location filename="rust_strings.h" line="793"/>
         <source>Looking for new photos…</source>
         <translation>新しい写真を検索中…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="790"/>
+        <location filename="rust_strings.h" line="794"/>
         <source>Off</source>
         <translation>オフ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="791"/>
+        <location filename="rust_strings.h" line="795"/>
         <source>Photo backup couldn&apos;t save some items</source>
         <translation>写真のバックアップで一部の項目を保存できませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="792"/>
+        <location filename="rust_strings.h" line="796"/>
         <source>Photos are turned off for this PC on %1.</source>
         <translation>このPCの写真は%1でオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="793"/>
+        <location filename="rust_strings.h" line="797"/>
         <source>The backup folder&apos;s drive is full.</source>
         <translation>バックアップフォルダーのドライブがいっぱいです。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="794"/>
+        <location filename="rust_strings.h" line="798"/>
         <source>The backup stopped. It tries again in a few minutes.</source>
         <translation>バックアップが停止しました。数分後に再試行します。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="795"/>
+        <location filename="rust_strings.h" line="799"/>
         <source>They&apos;re still on %1. The backup tries them again later.</source>
         <translation>%1 にはまだ残っています。あとでもう一度バックアップします。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="796"/>
+        <location filename="rust_strings.h" line="800"/>
         <source>Up to date</source>
         <translation>最新の状態</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="797"/>
+        <location filename="rust_strings.h" line="801"/>
         <source>Up to date, %1 backed up</source>
         <translation>最新、%1件バックアップ済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="798"/>
+        <location filename="rust_strings.h" line="802"/>
         <source>Update NectarLink on %1 to back up its photos.</source>
         <translation>%1 のNectarLinkを更新すると、写真をバックアップできます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="799"/>
+        <location filename="rust_strings.h" line="803"/>
         <source>Waiting for %1</source>
         <translation>%1 を待機中</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="800"/>
+        <location filename="rust_strings.h" line="804"/>
         <source>Waiting for Wi-Fi</source>
         <translation>Wi-Fiを待機中</translation>
     </message>
@@ -14156,93 +14205,93 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Photos</name>
     <message>
-        <location filename="rust_strings.h" line="801"/>
+        <location filename="rust_strings.h" line="805"/>
         <source>%1 saved · %2 failed to save · %3 not fetched</source>
         <oldsource>%1 of %2 couldn&apos;t be moved to %3. They&apos;re in %4.</oldsource>
         <translation>保存済み %1 件 · 保存失敗 %2 件 · 未取得 %3 件</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="802"/>
+        <location filename="rust_strings.h" line="806"/>
         <source>Confirm on your phone to move them to the trash.</source>
         <translation>ゴミ箱に移動するには、スマートフォンで確認してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="803"/>
+        <location filename="rust_strings.h" line="807"/>
         <source>Copied to clipboard.</source>
         <translation>クリップボードにコピーしました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="805"/>
+        <location filename="rust_strings.h" line="809"/>
         <source>Couldn&apos;t download all selected items. The phone originals were kept.</source>
         <translation>すべての項目をダウンロードできませんでした。元のファイルはスマートフォンに残っています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="806"/>
+        <location filename="rust_strings.h" line="810"/>
         <source>Couldn&apos;t open the share window. Try Save instead.</source>
         <translation>共有ウィンドウを開けませんでした。代わりに「保存」をお試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="807"/>
+        <location filename="rust_strings.h" line="811"/>
         <source>Couldn&apos;t prepare the clipboard. Downloaded items are in Downloads.</source>
         <translation>クリップボードを準備できませんでした。ファイルはダウンロードフォルダーにあります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="808"/>
+        <location filename="rust_strings.h" line="812"/>
         <source>Couldn&apos;t set the clipboard. The phone originals were kept.</source>
         <translation>クリップボードに書き込めませんでした。元のファイルはスマートフォンに残っています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="810"/>
+        <location filename="rust_strings.h" line="814"/>
         <source>From %1</source>
         <translation>%1から</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="811"/>
+        <location filename="rust_strings.h" line="815"/>
         <source>Move stopped after saving %1 of %2 items. The phone originals were kept.</source>
         <translation>%2 件中 %1 件を保存したところで移動を停止しました。元のファイルはスマートフォンに残っています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="812"/>
+        <location filename="rust_strings.h" line="816"/>
         <source>Moved %1 items to %2.</source>
         <translation>%1 件を %2 に移動しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="813"/>
+        <location filename="rust_strings.h" line="817"/>
         <source>Moved 1 item to %1.</source>
         <translation>1 件を %1 に移動しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="814"/>
+        <location filename="rust_strings.h" line="818"/>
         <source>New photo</source>
         <translation>新しい写真</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="815"/>
+        <location filename="rust_strings.h" line="819"/>
         <source>New screenshot</source>
         <translation>新しいスクリーンショット</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="816"/>
+        <location filename="rust_strings.h" line="820"/>
         <source>No recent photos found on the phone.</source>
         <translation>スマートフォンに最近の写真が見つかりませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="817"/>
+        <location filename="rust_strings.h" line="821"/>
         <source>Opening latest photo…</source>
         <translation>最新の写真を開いています…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="819"/>
+        <location filename="rust_strings.h" line="823"/>
         <source>Saved %1 items to %2.</source>
         <translation>%1件のアイテムを%2に保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="822"/>
+        <location filename="rust_strings.h" line="826"/>
         <source>Saved to %1. Confirm on your phone to move the originals to the trash.</source>
         <translation>%1 に保存しました。元のファイルをゴミ箱に移動するには、スマートフォンで確認してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="832"/>
+        <location filename="rust_strings.h" line="836"/>
         <source>Update NectarLink on the phone to move originals. You can still save a copy.</source>
         <translation>元のファイルを移動するには、スマートフォンの NectarLink を更新してください。コピーは引き続き保存できます。</translation>
     </message>
@@ -14251,62 +14300,62 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">%1を%2に保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="829"/>
+        <location filename="rust_strings.h" line="833"/>
         <source>The phone kept them. Deleting from the PC needs All files access on the phone (Android 11 or later).</source>
         <translation>スマートフォン側で保持されていました。PCから削除するには、スマートフォン側のすべてのファイルへのアクセス権限が必要です（Android 11以降）。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="809"/>
+        <location filename="rust_strings.h" line="813"/>
         <source>Deleted %1 of %2.</source>
         <translation>%2 の %1 を削除しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="820"/>
+        <location filename="rust_strings.h" line="824"/>
         <source>Saved 1 item to %1.</source>
         <translation>1 件を %1 に保存しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="821"/>
+        <location filename="rust_strings.h" line="825"/>
         <source>Saved to %1. Check the phone&apos;s trash to confirm which originals were moved.</source>
         <translation>%1 に保存しました。移動した元のファイルはスマートフォンのゴミ箱で確認してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="823"/>
+        <location filename="rust_strings.h" line="827"/>
         <source>Saved to %1. Moved %2 of %3 originals to the phone&apos;s trash.</source>
         <translation>%1 に保存しました。元のファイル %3 件のうち %2 件をスマートフォンのゴミ箱に移動しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="824"/>
+        <location filename="rust_strings.h" line="828"/>
         <source>Select at most %1 items at once.</source>
         <translation>一度に選択できるのは %1 件までです。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="825"/>
+        <location filename="rust_strings.h" line="829"/>
         <source>Select at most %1 items to share at once.</source>
         <translation>共有する項目は %1 件まで選択できます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="826"/>
+        <location filename="rust_strings.h" line="830"/>
         <source>That photo isn&apos;t on the phone anymore.</source>
         <translation>その写真はもうスマートフォンにありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="827"/>
+        <location filename="rust_strings.h" line="831"/>
         <source>The phone doesn&apos;t share photos or files with this PC.</source>
         <translation>スマートフォンはこのPCと写真やファイルを共有しません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="828"/>
+        <location filename="rust_strings.h" line="832"/>
         <source>The phone isn&apos;t connected right now.</source>
         <translation>現在、スマートフォンは接続されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="830"/>
+        <location filename="rust_strings.h" line="834"/>
         <source>The photo couldn&apos;t be copied to the clipboard.</source>
         <translation>写真をクリップボードにコピーできませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="831"/>
+        <location filename="rust_strings.h" line="835"/>
         <source>The photo couldn&apos;t be copied. It&apos;s in %1.</source>
         <translation>写真はコピーできませんでした。%1にあります。</translation>
     </message>
@@ -14319,12 +14368,12 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">写真はコピーできませんでした。Downloads\Nectarlinkにあります。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="804"/>
+        <location filename="rust_strings.h" line="808"/>
         <source>Copy</source>
         <translation>コピー</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="818"/>
+        <location filename="rust_strings.h" line="822"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
@@ -14851,32 +14900,32 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>PlayOnPhone</name>
     <message>
-        <location filename="rust_strings.h" line="833"/>
+        <location filename="rust_strings.h" line="837"/>
         <source>Connect your phone to play on it.</source>
         <translation>スマートフォンを接続して再生してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="834"/>
+        <location filename="rust_strings.h" line="838"/>
         <source>Media is turned off for %1.</source>
         <translation>%1のメディアがオフになっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="835"/>
+        <location filename="rust_strings.h" line="839"/>
         <source>Opening in %1 on %2. Tap the notification there.</source>
         <translation>%2 の %1 で開きます。そこにある通知をタップしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="836"/>
+        <location filename="rust_strings.h" line="840"/>
         <source>Sent to %1. Tap the notification there.</source>
         <translation>%1に送信しました。そちらの通知をタップしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="837"/>
+        <location filename="rust_strings.h" line="841"/>
         <source>Tap the notification on %1 to watch.</source>
         <translation>%1の通知をタップして視聴してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="838"/>
+        <location filename="rust_strings.h" line="842"/>
         <source>Update NectarLink on %1 to play on it.</source>
         <translation>%1でNectarLinkを更新して、再生してください。</translation>
     </message>
@@ -14884,17 +14933,17 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Prefs</name>
     <message>
-        <location filename="rust_strings.h" line="839"/>
+        <location filename="rust_strings.h" line="843"/>
         <source>Connected to OBS.</source>
         <translation>OBSに接続済み。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="840"/>
+        <location filename="rust_strings.h" line="844"/>
         <source>Files can&apos;t be saved in that folder. Choose another one.</source>
         <translation>そのフォルダーにはファイルを保存できません。別のフォルダーを選んでください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="841"/>
+        <location filename="rust_strings.h" line="845"/>
         <source>That isn&apos;t a folder on this PC. Choose a folder on one of its drives.</source>
         <translation>この PC 上のフォルダーではありません。いずれかのドライブにあるフォルダーを選んでください。</translation>
     </message>
@@ -15088,37 +15137,37 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Recordings</name>
     <message>
-        <location filename="rust_strings.h" line="847"/>
+        <location filename="rust_strings.h" line="851"/>
         <source>Recording from %1 saved</source>
         <translation>%1からの録音を保存しました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="846"/>
+        <location filename="rust_strings.h" line="850"/>
         <source>Open</source>
         <translation>開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="848"/>
+        <location filename="rust_strings.h" line="852"/>
         <source>Show in folder</source>
         <translation>フォルダーで表示</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="843"/>
+        <location filename="rust_strings.h" line="847"/>
         <source>%1 · %2 markers</source>
         <translation>%1 · マーカー %2 個</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="844"/>
+        <location filename="rust_strings.h" line="848"/>
         <source>%1 · 1 marker</source>
         <translation>%1 · マーカー 1 個</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="842"/>
+        <location filename="rust_strings.h" line="846"/>
         <source>%1 markers</source>
         <translation>マーカー %1 個</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="845"/>
+        <location filename="rust_strings.h" line="849"/>
         <source>1 marker</source>
         <translation>マーカー 1 個</translation>
     </message>
@@ -15305,17 +15354,17 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>ReportRequests</name>
     <message>
-        <location filename="rust_strings.h" line="849"/>
+        <location filename="rust_strings.h" line="853"/>
         <source>%1 asks for this PC&apos;s log</source>
         <translation>%1 がこの PC のログを求めています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="851"/>
+        <location filename="rust_strings.h" line="855"/>
         <source>Don&apos;t share</source>
         <translation>共有しない</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="852"/>
+        <location filename="rust_strings.h" line="856"/>
         <source>For a problem report you&apos;re making. The log has no names, messages, files, numbers or addresses. You see the whole report before it&apos;s sent.</source>
         <translation>作成中の問題レポート用です。ログには名前、メッセージ、ファイル、番号、アドレスは含まれません。送信前にレポート全体を確認できます。</translation>
     </message>
@@ -15324,62 +15373,62 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">レポート #%1。開いて GitHub で読む。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="855"/>
+        <location filename="rust_strings.h" line="859"/>
         <source>Share</source>
         <translation>共有</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="858"/>
+        <location filename="rust_strings.h" line="862"/>
         <source>There&apos;s a reply to your report</source>
         <translation>レポートに返信があります</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="861"/>
+        <location filename="rust_strings.h" line="865"/>
         <source>Your phone</source>
         <translation>お使いのスマートフォン</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="863"/>
+        <location filename="rust_strings.h" line="867"/>
         <source>Your report was closed</source>
         <translation>レポートがクローズされました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="854"/>
+        <location filename="rust_strings.h" line="858"/>
         <source>Report #%1. Open it to read it.</source>
         <translation>レポート #%1。開いて読んでください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="853"/>
+        <location filename="rust_strings.h" line="857"/>
         <source>Reply</source>
         <translation>返信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="860"/>
+        <location filename="rust_strings.h" line="864"/>
         <source>You</source>
         <translation>あなた</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="856"/>
+        <location filename="rust_strings.h" line="860"/>
         <source>Someone with the same problem</source>
         <translation>同じ問題がある人</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="862"/>
+        <location filename="rust_strings.h" line="866"/>
         <source>Your reply wasn&apos;t sent</source>
         <translation>返信は送信されませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="857"/>
+        <location filename="rust_strings.h" line="861"/>
         <source>That&apos;s the most replies for today. Try again tomorrow.</source>
         <translation>今日の返信の上限に達しました。明日もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="859"/>
+        <location filename="rust_strings.h" line="863"/>
         <source>This report can&apos;t take replies any more.</source>
         <translation>このレポートにはもう返信できません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="850"/>
+        <location filename="rust_strings.h" line="854"/>
         <source>Check the connection, then send it again from Your reports.</source>
         <translation>接続を確認してから、「送信したレポート」からもう一度送信してください。</translation>
     </message>
@@ -15592,137 +15641,137 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>SendTo</name>
     <message>
-        <location filename="rust_strings.h" line="870"/>
+        <location filename="rust_strings.h" line="874"/>
         <source>Copied to your phone&apos;s clipboard.</source>
         <translation>スマートフォンのクリップボードにコピーされました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="871"/>
+        <location filename="rust_strings.h" line="875"/>
         <source>Couldn&apos;t reach %1.</source>
         <translation>%1 に接続できませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="873"/>
+        <location filename="rust_strings.h" line="877"/>
         <source>Couldn&apos;t send %1</source>
         <translation>%1を送信できませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="874"/>
+        <location filename="rust_strings.h" line="878"/>
         <source>Couldn&apos;t send to %1</source>
         <translation>%1 に送信できませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="875"/>
+        <location filename="rust_strings.h" line="879"/>
         <source>Couldn&apos;t share with %1</source>
         <translation>%1 と共有できませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="876"/>
+        <location filename="rust_strings.h" line="880"/>
         <source>File failed integrity check; partial file kept to resume.</source>
         <translation>ファイルの整合性チェックに失敗しました。再開のため、一部のファイルを保持しています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="881"/>
+        <location filename="rust_strings.h" line="885"/>
         <source>Send to %1 with NectarLink</source>
         <translation>NectarLinkで%1に送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="882"/>
+        <location filename="rust_strings.h" line="886"/>
         <source>Send with NectarLink</source>
         <translation>NectarLinkで送信</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="883"/>
+        <location filename="rust_strings.h" line="887"/>
         <source>Sending to %1…</source>
         <translation>%1へ送信中…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="884"/>
+        <location filename="rust_strings.h" line="888"/>
         <source>Sent to %1</source>
         <translation>%1 に送信済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="887"/>
+        <location filename="rust_strings.h" line="891"/>
         <source>The transfer didn&apos;t go through.</source>
         <translation>転送がうまくいきませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="890"/>
+        <location filename="rust_strings.h" line="894"/>
         <source>Waiting for %1…</source>
         <translation>%1を待機中…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="864"/>
+        <location filename="rust_strings.h" line="868"/>
         <source>%1 doesn&apos;t accept files from this PC.</source>
         <translation>%1 はこの PC からのファイルを受け付けていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="865"/>
+        <location filename="rust_strings.h" line="869"/>
         <source>%1 is offline. Will send when it&apos;s back.</source>
         <translation>%1 はオフラインです。戻ったら送信します。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="866"/>
+        <location filename="rust_strings.h" line="870"/>
         <source>%1 is out of space.</source>
         <translation>%1 の空き容量が不足しています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="868"/>
+        <location filename="rust_strings.h" line="872"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="877"/>
+        <location filename="rust_strings.h" line="881"/>
         <source>Files are turned off for this device. Turn them on in NectarLink.</source>
         <translation>このデバイスではファイルが無効になっています。NectarLink で有効にしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="880"/>
+        <location filename="rust_strings.h" line="884"/>
         <source>Paused</source>
         <translation>一時停止中</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="867"/>
+        <location filename="rust_strings.h" line="871"/>
         <source>%1 of %2</source>
         <translation>%1 / %2</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="869"/>
+        <location filename="rust_strings.h" line="873"/>
         <source>Copied to the clipboard there.</source>
         <translation>向こうのクリップボードにコピーしました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="872"/>
+        <location filename="rust_strings.h" line="876"/>
         <source>Couldn&apos;t send</source>
         <translation>送信できませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="878"/>
+        <location filename="rust_strings.h" line="882"/>
         <source>No phone paired</source>
         <translation>ペアリング済みのスマートフォンがありません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="879"/>
+        <location filename="rust_strings.h" line="883"/>
         <source>Pair your phone in NectarLink to share with it.</source>
         <translation>共有するには NectarLink でスマートフォンをペアリングしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="885"/>
+        <location filename="rust_strings.h" line="889"/>
         <source>That device isn&apos;t paired with this PC anymore.</source>
         <translation>そのデバイスはこの PC とのペアリングが解除されています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="886"/>
+        <location filename="rust_strings.h" line="890"/>
         <source>That&apos;s too many files to send at once.</source>
         <translation>一度に送信するにはファイル数が多すぎます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="888"/>
+        <location filename="rust_strings.h" line="892"/>
         <source>There&apos;s nothing to send in there.</source>
         <translation>そこに送信するものはありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="889"/>
+        <location filename="rust_strings.h" line="893"/>
         <source>Those files can&apos;t be read.</source>
         <translation>それらのファイルを読み取れません。</translation>
     </message>
@@ -15929,85 +15978,85 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>SettingsPage</name>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6500"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6497"/>
         <source>Copy</source>
         <translation>コピー</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="5352"/>
         <location filename="../qml/pages/SettingsPage.qml" line="5355"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5358"/>
         <source>Detailed log</source>
         <translation>詳細ログ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6457"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6454"/>
         <source>Live</source>
         <translation>ライブ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6418"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6415"/>
         <source>Log</source>
         <translation>ログ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5356"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5353"/>
         <source>Logs more about the USB cable, the connection and calls&apos; sound, to find what went wrong. Names, numbers and messages are never logged.</source>
         <translation>問題の原因を探すため、USB ケーブル、接続、通話の音声についてより詳しく記録します。名前、番号、メッセージは記録されません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6479"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6476"/>
         <source>Nothing logged that matches.</source>
         <translation>一致するログはありません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6450"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6447"/>
         <source>Only lines with…</source>
         <translation>含む行のみ…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6494"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6491"/>
         <source>Open folder</source>
         <translation>フォルダーを開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6443"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6440"/>
         <source>Show only lines with</source>
         <translation>次を含む行だけを表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5368"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5365"/>
         <source>The end of this app&apos;s log, as it goes. Pick a word to show only the lines with it, such as usb.</source>
         <translation>このアプリのログの末尾をリアルタイムで表示します。単語を入れると、その単語を含む行だけを表示します（例: usb）。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5367"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5364"/>
         <source>View the log</source>
         <translation>ログを表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5372"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5369"/>
         <source>View</source>
         <translation>表示</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="4833"/>
         <location filename="../qml/pages/SettingsPage.qml" line="4836"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4839"/>
         <source>Hide from screen sharing</source>
         <translation>画面共有で非表示にする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4837"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4834"/>
         <source>Keep NectarLink windows, mirrored screens, and popups out of screen shares and screenshots.</source>
         <translation>NectarLink のウィンドウ、ミラーリング画面、ポップアップを画面共有やスクリーンショットに映さないようにします。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="5151"/>
         <location filename="../qml/pages/SettingsPage.qml" line="5154"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5157"/>
         <source>Clear photo thumbnails when disconnected</source>
         <translation>切断時に写真のサムネイルを消去する</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5155"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5152"/>
         <source>Remove cached photo thumbnails from this PC as soon as a phone disconnects.</source>
         <translation>スマートフォンが切断されるとすぐに、このPC上のキャッシュ済み写真のサムネイルを削除します。</translation>
     </message>
@@ -16193,7 +16242,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="67"/>
         <location filename="../qml/pages/SettingsPage.qml" line="117"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4126"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4123"/>
         <source>Calls</source>
         <translation>通話</translation>
     </message>
@@ -16218,7 +16267,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="141"/>
         <location filename="../qml/pages/SettingsPage.qml" line="303"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2051"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2048"/>
         <source>Voice recordings</source>
         <translation>音声録音</translation>
     </message>
@@ -16335,166 +16384,166 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>新しいデバイスをペアリングする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3302"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3386"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3299"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3383"/>
         <source>Theme</source>
         <translation>テーマ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3305"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3302"/>
         <source>Hive</source>
         <translation>Hive</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3306"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3303"/>
         <source>Bloom</source>
         <translation>Bloom</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3307"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3304"/>
         <source>Glass</source>
         <translation>Glass</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3308"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3305"/>
         <source>Graphite</source>
         <translation>Graphite</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3320"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3317"/>
         <source>Mode</source>
         <translation>モード</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3323"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3387"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3907"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3320"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3384"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3904"/>
         <source>System</source>
         <translation>システム</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3324"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3321"/>
         <source>Light</source>
         <translation>ライト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3325"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4267"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3322"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4264"/>
         <source>Dark</source>
         <translation>ダーク</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3432"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3990"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3429"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3987"/>
         <source>Color</source>
         <translation>色</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3457"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3454"/>
         <source>Wallpaper</source>
         <translation>壁紙</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3533"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3530"/>
         <source>AMOLED</source>
         <translation>AMOLED</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3541"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3749"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3753"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3538"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3746"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3750"/>
         <source>Pure black (AMOLED)</source>
         <translation>純黒（AMOLED）</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3568"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3599"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3565"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3596"/>
         <source>Media artwork</source>
         <translation>メディアのアートワーク</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3706"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3715"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3703"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3712"/>
         <source>Animated comb</source>
         <translation>蜂の巣のアニメーション</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3710"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3707"/>
         <source>Still while animations are off in system settings.</source>
         <translation>システム設定でアニメーションがオフの間は静止します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3709"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3706"/>
         <source>Still while animations are off in Windows.</source>
         <translation>Windowsでアニメーションがオフの間は静止します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3712"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3709"/>
         <source>Still while energy saver is on.</source>
         <translation>省エネ機能がオンの間は静止します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3713"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3710"/>
         <source>The honeycomb breathes and pulses.</source>
         <translation>蜂の巣が呼吸し、脈動します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3750"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3747"/>
         <source>Pitch-black #000000 surfaces.</source>
         <translation>真っ黒（#000000）のダーク表示。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3785"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3792"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3782"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3789"/>
         <source>Mica backdrop</source>
         <translation>Micaの背景</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3787"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3784"/>
         <source>Tint window with desktop wallpaper.</source>
         <translation>デスクトップの壁紙でウィンドウを着色。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3788"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3785"/>
         <source>Only on Windows 11.</source>
         <translation>Windows 11のみ。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3899"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6193"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3896"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6190"/>
         <source>Language</source>
         <translation>言語</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3902"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3899"/>
         <source>NectarLink follows the system unless you pick one.</source>
         <translation>NectarLinkは、別途設定しない限りシステムに従います。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3901"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3898"/>
         <source>NectarLink follows Windows unless you pick one.</source>
         <translation>NectarLinkは、別途選択しない限りWindowsに準じます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3389"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3910"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3386"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3907"/>
         <source>More</source>
         <translation>その他</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="3937"/>
         <location filename="../qml/pages/SettingsPage.qml" line="3940"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3943"/>
         <source>Start with Windows</source>
         <translation>Windowsと同時に起動</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="3937"/>
         <location filename="../qml/pages/SettingsPage.qml" line="3940"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3943"/>
         <source>Start at login</source>
         <translation>ログイン時に開始</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3941"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3938"/>
         <source>Launch in the tray when you sign in.</source>
         <translation>サインイン時にトレイで起動します。</translation>
     </message>
@@ -16508,13 +16557,13 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="301"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4071"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4076"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4068"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4073"/>
         <source>Nectar Island</source>
         <translation>Nectar Island</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4074"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4071"/>
         <source>Top-screen pill for calls, transfers &amp; media.</source>
         <translation>通話、転送、メディア用の画面上部ピル。</translation>
     </message>
@@ -16530,71 +16579,71 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">スマートフォンのバッテリー残量が少なくなったときや満充電になったときに通知します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4115"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4112"/>
         <source>Island triggers</source>
         <translation>Nectar Island のトリガー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4118"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4115"/>
         <source>Choose when the top pill appears.</source>
         <translation>上部のピルが表示されるタイミングを選択してください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4127"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4124"/>
         <source>Transfers</source>
         <translation>転送</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4128"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4125"/>
         <source>Media</source>
         <translation>メディア</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4129"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4126"/>
         <source>Alerts</source>
         <translation>アラート</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2241"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2244"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2247"/>
         <source>Clipboard follows control</source>
         <translation>クリップボードは操作に追従します</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2245"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2242"/>
         <source>Send your clipboard to the phone when you start controlling it, or when the mouse moves into its window.</source>
         <translation>操作を開始したときや、マウスがウィンドウ内に入ったときに、クリップボードの内容をスマートフォンに送信します。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2265"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2268"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2271"/>
         <source>Copy one-time codes</source>
         <translation>ワンタイムコードをコピー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2269"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2266"/>
         <source>Auto-copy verification codes from texts.</source>
         <translation>テキストから認証コードを自動コピー。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2016"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2019"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2022"/>
         <source>Copy received files</source>
         <translation>受信したファイルをコピー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2020"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2017"/>
         <source>Ready to Ctrl+V incoming files anywhere.</source>
         <translation>受信ファイルをどこでもCtrl+Vで貼り付けられます。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2253"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2256"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2259"/>
         <source>Suggest clipboard actions</source>
         <translation>クリップボード操作の提案</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2257"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2254"/>
         <source>Open links, maps, numbers &amp; emails from phone clips.</source>
         <translation>スマートフォンのクリップからリンク、マップ、電話番号、メールを開く。</translation>
     </message>
@@ -16623,7 +16672,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="1128"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6612"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6609"/>
         <source>Unpair</source>
         <translation>ペアリング解除</translation>
     </message>
@@ -16653,27 +16702,27 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>ネットワークを選択</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1839"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5026"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5455"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5553"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5566"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5579"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5615"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5629"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5643"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1836"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5023"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5452"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5550"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5563"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5576"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5612"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5626"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5640"/>
         <source>Open</source>
         <translation>開く</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="301"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2913"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2916"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2919"/>
         <source>Stream PC audio to phone</source>
         <translation>PCの音声をスマートフォンにストリーミングする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2917"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2914"/>
         <source>Listen to PC audio through your phone.</source>
         <translation>PCの音声をスマートフォンで聴く。</translation>
     </message>
@@ -16695,7 +16744,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="169"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2967"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2964"/>
         <source>Phone as microphone</source>
         <translation>スマートフォンをマイクとして使用</translation>
     </message>
@@ -16720,7 +16769,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">Claude Code、Codex、Cursor など</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5651"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5648"/>
         <source>Support NectarLink</source>
         <translation>NectarLinkを支援</translation>
     </message>
@@ -16748,12 +16797,12 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>モバイルデータ通信経由で、このスマートフォンが共有PCファイルを閲覧・ダウンロードできるようにします。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3309"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3306"/>
         <source>Fluent</source>
         <translation>Fluent</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3336"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3333"/>
         <source>App size</source>
         <translation>アプリのサイズ</translation>
     </message>
@@ -16762,203 +16811,203 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">テキストやその他の表示をすべて大きくします。NectarLinkを再起動すると適用されます。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2398"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2401"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2404"/>
         <source>Enter sends messages</source>
         <translation>Enterでメッセージを送信します</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2402"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2399"/>
         <source>In mirroring and app windows, Enter presses the app&apos;s Send and Ctrl+Enter makes a new line. Needs Assist on the phone.</source>
         <translation>ミラーリングおよびアプリウィンドウでは、Enterキーでアプリの送信、Ctrl+Enterで改行が行われます。スマートフォンで Assist が必要です。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2412"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2415"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2418"/>
         <source>Right-click is a long press</source>
         <translation>右クリックは長押しです</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2416"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2413"/>
         <source>In mirroring and app windows, right-click holds a finger down, for menus and selecting. Esc is Back. Shift+click is a long press either way.</source>
         <translation>ミラーリングやアプリのウィンドウでは、右クリックで長押しとなり、メニュー表示や選択ができます。Escキーで戻れます。Shift＋クリックも、どちらの場合も長押しになります。</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="307"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2227"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2230"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2233"/>
         <source>Sync clipboard</source>
         <translation>クリップボードを同期</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2231"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2228"/>
         <source>Share copied text and images with your phone and paired PCs.</source>
         <translation>コピーしたテキストや画像をスマートフォンやペアリング済みのPCと共有します。</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="1187"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="1926"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1923"/>
         <source>Not on macOS yet.</source>
         <translation>macOSではまだ利用できません。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="5691"/>
         <location filename="../qml/pages/SettingsPage.qml" line="5694"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5697"/>
         <source>Keep phone screen off</source>
         <translation>スマートフォンの画面をオフにする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5695"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5692"/>
         <source>Mirroring and app windows start with this phone&apos;s screen off. Needs Elevated.</source>
         <translation>ミラーリングとアプリウィンドウは、このスマートフォンの画面がオフの状態で起動します。Elevated が必要です。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5721"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5718"/>
         <source>Beside this PC</source>
         <translation>このPCの横に配置</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5725"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5722"/>
         <source>Move the mouse past that edge of the screen to use it on this phone, and type there. Move it back, or press Ctrl+Alt+Esc, to return. Needs Elevated.</source>
         <translation>設定した画面端を越えてマウスを移動すると、このスマートフォン上でカーソル操作や文字入力ができます。戻すにはマウスを元の画面に戻すか、Ctrl+Alt+Esc を押します。Elevated が必要です。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3693"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4026"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5728"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3690"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4023"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5725"/>
         <source>Off</source>
         <translation>オフ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4232"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5729"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4229"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5726"/>
         <source>Left</source>
         <translation>左</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4234"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5730"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4231"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5727"/>
         <source>Right</source>
         <translation>右</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2356"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2353"/>
         <source>Mirror quality</source>
         <translation>ミラーリング画質</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2358"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2355"/>
         <source>The phone&apos;s full resolution. Uses more of its battery, and needs good Wi-Fi or USB and a GPU on this PC.</source>
         <translation>スマートフォンのフル解像度。バッテリー消費が多く、良好なWi-Fi環境、またはUSB接続とこのPCのGPUが必要です。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2360"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2357"/>
         <source>A softer picture that holds up better on weak Wi-Fi.</source>
         <translation>電波の弱いWi-Fi環境でも安定する、より滑らかな映像。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2363"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2385"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2360"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2382"/>
         <source>For the phone&apos;s screen and app windows, from the next time you open them.</source>
         <translation>スマートフォンの画面やアプリウィンドウには、次回開いたときから適用されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2366"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2363"/>
         <source>Balanced</source>
         <translation>バランス</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2367"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2364"/>
         <source>Sharper</source>
         <translation>より鮮明に</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2368"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2365"/>
         <source>Smoother</source>
         <translation>よりスムーズに</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2971"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2968"/>
         <source>Live from %1, playing into %2.</source>
         <translation>%1からライブ配信中、%2で再生しています。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2974"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2971"/>
         <source>Tap Start on %1.</source>
         <translation>%1の「開始」をタップしてください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2976"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2973"/>
         <source>Plays into %1, so apps can pick its other end as a microphone.</source>
         <translation>%1に出力されるため、アプリがそのもう一方の端をマイクとして利用できます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2977"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2974"/>
         <source>Plays into %1. To use it as a microphone in other apps, install a virtual audio cable such as VB-CABLE.</source>
         <translation>%1で再生します。他のアプリでマイクとして使用するには、VB-CABLEなどの仮想オーディオケーブルをインストールしてください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2983"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2980"/>
         <source>Output</source>
         <translation>出力</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2993"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5540"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2990"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5537"/>
         <source>Start</source>
         <translation>開始</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2993"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3035"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2990"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3032"/>
         <source>Stop</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3002"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3010"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2999"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3007"/>
         <source>Microphone volume</source>
         <translation>マイク音量</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3003"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3011"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3000"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3008"/>
         <source>%1%</source>
         <translation>%1%</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="302"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2595"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2592"/>
         <source>Virtual camera add-on</source>
         <translation>仮想カメラアドオン</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2597"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2594"/>
         <source>Registered for Zoom, Teams &amp; Meet.</source>
         <translation>Zoom、Teams、Meetに登録済み。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2600"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2597"/>
         <source>One-time setup (admin required) for Zoom, Teams &amp; Meet.</source>
         <translation>Zoom、Teams、Meet用の初回設定（管理者権限が必要）。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2619"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3267"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2616"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3264"/>
         <source>Ready</source>
         <translation>準備完了</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2149"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2627"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4777"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2146"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2624"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4774"/>
         <source>Remove</source>
         <translation>削除</translation>
     </message>
     <message>
         <location filename="../qml/components/UnlockExtra.qml" line="200"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2573"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2627"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2570"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2624"/>
         <source>Set up</source>
         <translation>セットアップ</translation>
     </message>
@@ -16968,7 +17017,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>デバイスを使うアシスタント</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5604"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5601"/>
         <source>Community</source>
         <translation>コミュニティ</translation>
     </message>
@@ -16978,7 +17027,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="304"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5535"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5532"/>
         <source>Report a problem</source>
         <translation>問題を報告</translation>
     </message>
@@ -17009,27 +17058,27 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>「%1」に一致する設定はありません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3982"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3979"/>
         <source>Tray icon</source>
         <translation>トレイアイコン</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3984"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3981"/>
         <source>One color turns white or black to match the taskbar.</source>
         <translation>単色はタスクバーに合わせて白か黒になります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3987"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3984"/>
         <source>One color takes the panel&apos;s colors where the desktop recolors tray icons, as KDE Plasma does.</source>
         <translation>単色にすると、KDE Plasma のようにトレイアイコンの色を変えるデスクトップでは、パネルの色に合わせます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3991"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3988"/>
         <source>One color</source>
         <translation>単色</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4228"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4225"/>
         <source>Island position</source>
         <translation>Nectar Island の位置</translation>
     </message>
@@ -17038,76 +17087,76 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">画面上部のどこにピルを置くか。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4233"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4230"/>
         <source>Center</source>
         <translation>中央</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4263"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4260"/>
         <source>Island look</source>
         <translation>Nectar Island の外観</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="4246"/>
         <location filename="../qml/pages/SettingsPage.qml" line="4249"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4252"/>
         <source>Keep out of the way</source>
         <translation>邪魔にならないようにする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4250"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4247"/>
         <source>With a window under it, the pill gets small and clicks go through to the window. Rest the pointer on it to bring it back. Hidden behind full-screen apps, except for calls.</source>
         <translation>下にウィンドウがあるとピルが小さくなり、クリックはそのウィンドウに届きます。ポインターをピルの上で少し止めると元に戻ります。全画面アプリの前では非表示になります（通話を除く）。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4264"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4261"/>
         <source>Always dark, or light and dark with the app.</source>
         <translation>常にダーク、またはアプリに合わせてライトとダーク。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4268"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4265"/>
         <source>Like the app</source>
         <translation>アプリと同じ</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="4299"/>
         <location filename="../qml/pages/SettingsPage.qml" line="4302"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4305"/>
         <source>This PC&apos;s players too</source>
         <translation>このPCのプレーヤーも</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4303"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4300"/>
         <source>Also show music and videos playing on this PC. With more than one, a button switches between them.</source>
         <translation>このPCで再生中の音楽や動画も表示します。複数ある場合はボタンで切り替えられます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1734"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1735"/>
         <source>Low battery at</source>
         <translation>バッテリー低下の基準</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1735"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1736"/>
         <source>Alert once when a phone gets down to this level.</source>
         <translation>スマートフォンがこのレベルまで下がったら一度通知します。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2426"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2429"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2432"/>
         <source>Toolbar in mirroring and app windows</source>
         <translation>ミラーリングやアプリのウィンドウのツールバー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2462"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2466"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2459"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2463"/>
         <source>Toolbar beside the picture</source>
         <translation>ツールバーを画面の外に置く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2464"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2461"/>
         <source>Gives the toolbar a strip of the window beside the phone&apos;s picture, so it never covers the app. The window grows to make room for it.</source>
         <translation>ツールバーをスマホの画面の横にある専用の帯に置き、アプリに重ならないようにします。ウィンドウはその分だけ大きくなります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2430"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2427"/>
         <source>Shows when the pointer is near the top of the window. Off, Ctrl+Shift+T in a window shows it again.</source>
         <translation>ポインターをウィンドウ上部に近づけると表示されます。オフのときは、ウィンドウでCtrl＋Shift＋Tを押すと再表示されます。</translation>
     </message>
@@ -17193,117 +17242,117 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>更新</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2362"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2359"/>
         <source>Starts at Balanced and lowers the picture while this PC can&apos;t keep up, then goes back up once it can.</source>
         <translation>バランスで始まり、この PC が追いつけない間は画質を下げ、追いつけるようになると戻します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2369"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2366"/>
         <source>Adaptive</source>
         <translation>自動調整</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2379"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2506"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2376"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2503"/>
         <source>Frame rate</source>
         <translation>フレームレート</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2382"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2379"/>
         <source>Smoother motion where the phone&apos;s screen refreshes that fast. Uses more battery, Wi-Fi and PC.</source>
         <translation>スマートフォンの画面がその速さで更新される場合、動きがより滑らかになります。バッテリー、Wi-Fi、PC の負荷が増えます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2384"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2381"/>
         <source>Half the frames: easier on the phone&apos;s battery and weak Wi-Fi.</source>
         <translation>フレーム数が半分: スマートフォンのバッテリーや弱い Wi-Fi に優しい設定です。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2947"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2944"/>
         <source>Phone sound buffer</source>
         <translation>スマートフォンのサウンドのバッファー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2948"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2945"/>
         <source>If phone sound on this PC skips on a busy Wi-Fi, a bigger buffer smooths it out, with a little more delay.</source>
         <translation>Wi-Fiが混んでいてこのPCでスマートフォンの音が途切れる場合、バッファーを大きくすると、少し遅れが増える代わりに滑らかになります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2951"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2948"/>
         <source>Low</source>
         <translation>低</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2952"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2949"/>
         <source>Medium</source>
         <translation>中</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2953"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2950"/>
         <source>High</source>
         <translation>高</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2638"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2635"/>
         <source>Phone</source>
         <translation>スマートフォン</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="74"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2659"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2656"/>
         <source>Camera</source>
         <translation>カメラ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2662"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2659"/>
         <source>Back</source>
         <translation>背面</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2663"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2660"/>
         <source>Front</source>
         <translation>前面</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2673"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2675"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2670"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2672"/>
         <source>Mirror image</source>
         <translation>鏡像</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2486"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2684"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2483"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2681"/>
         <source>Resolution</source>
         <translation>解像度</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2697"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2700"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2703"/>
         <source>Torch on with the back camera</source>
         <translation>背面カメラ使用時にライトをオンにする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2701"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2698"/>
         <source>Turns the phone&apos;s torch on when the webcam starts with the back camera.</source>
         <translation>背面カメラでウェブカメラを開始すると、スマートフォンのライトを自動的にオンにします。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2729"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2726"/>
         <source>Preview · %1</source>
         <translation>プレビュー · %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2730"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2727"/>
         <source>Pair a phone to use its camera as a webcam</source>
         <translation>スマートフォンをペアリングして、カメラをウェブカメラとして使用する</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2741"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2738"/>
         <source>Stop webcam</source>
         <translation>ウェブカメラを停止</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2742"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2739"/>
         <source>Start webcam</source>
         <translation>ウェブカメラを起動</translation>
     </message>
@@ -17421,236 +17470,236 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">非表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1923"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="1930"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1920"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1927"/>
         <source>File Explorer Send to</source>
         <translation>エクスプローラーの「送信先」</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1924"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="1931"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1921"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1928"/>
         <source>File manager Send to</source>
         <translation>ファイルマネージャーの「送信先」</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1924"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="1931"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1921"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1928"/>
         <source>Finder Send to</source>
         <translation>Finderの「送信先」</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1927"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1924"/>
         <source>Send files from right-click menu.</source>
         <translation>右クリックメニューからファイルを送信します。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2185"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2188"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2191"/>
         <source>Your PC in your pocket</source>
         <translation>ポケットの中のPC</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2189"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2186"/>
         <source>Share Downloads, Documents, Desktop &amp; Pictures.</source>
         <translation>ダウンロード、ドキュメント、デスクトップ、写真を共有。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2028"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2031"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2034"/>
         <source>LocalSend on local network</source>
         <translation>ローカルネットワーク上のLocalSend</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2032"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2029"/>
         <source>Share with nearby LocalSend devices without pairing.</source>
         <translation>ペアリング不要で、近くにあるLocalSendデバイスと共有できます。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2004"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2007"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2010"/>
         <source>Open files shared from the phone</source>
         <translation>スマートフォンから共有されたファイルを開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2008"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2005"/>
         <source>Opens a shared photo or document as soon as it arrives.</source>
         <translation>共有された写真やドキュメントが届くとすぐに開きます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2071"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4372"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4449"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4522"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4599"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4667"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2068"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4369"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4446"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4519"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4596"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4664"/>
         <source>Reset</source>
         <translation>リセット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1846"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="1997"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2078"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1843"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1994"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2075"/>
         <source>Choose folder</source>
         <translation>フォルダーを選択</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2167"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2170"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2173"/>
         <source>Sync on Wi-Fi only</source>
         <translation>Wi-Fi接続時のみ同期</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2171"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2168"/>
         <source>Folder sync and photo backup wait while the phone is away, so they don&apos;t use its mobile data.</source>
         <translation>フォルダー同期と写真のバックアップは、スマートフォンが離れている間は待機するため、モバイルデータ通信を使用しません。</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="306"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="1803"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1800"/>
         <source>Photo backup</source>
         <translation>写真のバックアップ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1804"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1801"/>
         <source>Copies new photos from every album into a folder on this PC, by year and month. Nothing is deleted, here or on the phone. Needs only the phone&apos;s photos permission.</source>
         <translation>すべてのアルバムから新しい写真を、年月別にこのPC上のフォルダーにコピーします。こちらでもスマートフォン上でも、何も削除されません。必要なのはスマートフォンの写真へのアクセス権限のみです。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1822"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1819"/>
         <source>Back up photos from %1</source>
         <translation>%1から写真をバックアップする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1832"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1829"/>
         <source>Backup folder</source>
         <translation>バックアップフォルダー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1858"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="1873"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1855"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1870"/>
         <source>Include videos</source>
         <translation>動画を含める</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1859"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1856"/>
         <source>Videos can be large. Copied one at a time, so a lost connection costs at most one file.</source>
         <translation>動画は容量が大きくなることがあります。1つずつコピーするため、接続が切れても失われるのは最大で1ファイルだけです。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1867"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1864"/>
         <source>Back up now</source>
         <translation>今すぐバックアップ</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="302"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2093"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2090"/>
         <source>Synced folders</source>
         <translation>同期済みフォルダー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2094"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2091"/>
         <source>One-way or two-way folder sync between phone and PC.</source>
         <translation>スマートフォンとPC間での片方向または双方向のフォルダー同期。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2101"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2098"/>
         <source>Sync now</source>
         <translation>今すぐ同期</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2129"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2126"/>
         <source>Two-way sync · conflict copies kept · deletions go across</source>
         <translation>双方向同期 · 競合コピーを保持 · 削除は双方に反映</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2130"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2127"/>
         <source>Two-way sync · conflict copies kept</source>
         <translation>双方向同期 · 競合コピーを保持</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2131"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2128"/>
         <source>One-way · PC to phone</source>
         <translation>片方向 · PCからスマートフォンへ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2132"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2129"/>
         <source>One-way · phone to PC · removes files deleted on the phone</source>
         <translation>片方向 · スマートフォンからPCへ · スマートフォンで削除したファイルをPCからも削除</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2133"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2130"/>
         <source>One-way · phone to PC</source>
         <translation>片方向 · スマートフォンからPCへ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2141"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2138"/>
         <source>Edit</source>
         <translation>編集</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="304"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4363"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4360"/>
         <source>Command palette</source>
         <translation>コマンドパレット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4364"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4361"/>
         <source>Open from any app.</source>
         <translation>任意のアプリから開けます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4411"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4408"/>
         <source>Command palette shortcut</source>
         <translation>コマンドパレットのショートカット</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="304"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4440"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4437"/>
         <source>File shelf</source>
         <translation>Shelf</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4441"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4438"/>
         <source>Toggle screen-edge shelf.</source>
         <translation>画面端の Shelf を切り替えます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4488"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4485"/>
         <source>Shelf shortcut</source>
         <translation>Shelf のショートカット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4513"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4510"/>
         <source>Take photo</source>
         <translation>写真を撮る</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4514"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4511"/>
         <source>Capture &amp; paste photo.</source>
         <translation>写真を撮影して貼り付けます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4561"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4558"/>
         <source>Take photo shortcut</source>
         <translation>写真撮影ショートカット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4590"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4587"/>
         <source>Scan document</source>
         <translation>ドキュメントをスキャン</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4591"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4588"/>
         <source>Scan &amp; paste document.</source>
         <translation>ドキュメントをスキャンして貼り付けます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4638"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4635"/>
         <source>Scan document shortcut</source>
         <translation>ドキュメントスキャンのショートカット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4729"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4726"/>
         <source>Trigger-action rules</source>
         <translation>トリガー・アクションルール</translation>
     </message>
@@ -17659,81 +17708,81 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">スマートフォンの接続、切断、または着信時にアクションを実行します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4737"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4734"/>
         <source>Lock PC on disconnect</source>
         <translation>切断時にPCをロック</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4751"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4748"/>
         <source>Pause media on ring</source>
         <translation>着信時にメディアを一時停止</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3105"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3102"/>
         <source>OBS Studio</source>
         <translation>OBS Studio</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3106"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3103"/>
         <source>For Deck tiles that run obs: commands. Turn on OBS&apos;s WebSocket server in Tools › WebSocket Server Settings.</source>
         <translation>obs: コマンドを実行するDeck タイル用。「ツール」＞「WebSocketサーバー設定」でOBSのWebSocketサーバーを有効にしてください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3114"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3111"/>
         <source>Port</source>
         <translation>ポート</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3139"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3136"/>
         <source>OBS WebSocket port</source>
         <translation>OBS WebSocketポート</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3146"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3143"/>
         <source>Password</source>
         <translation>パスワード</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3171"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3168"/>
         <source>OBS WebSocket password</source>
         <translation>OBS WebSocketパスワード</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3177"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3174"/>
         <source>Saved</source>
         <translation>保存済み</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3177"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3174"/>
         <source>None</source>
         <translation>なし</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3186"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6041"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3183"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6038"/>
         <source>Save</source>
         <translation>保存</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3197"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3194"/>
         <source>Test connection</source>
         <translation>接続テスト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3204"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3201"/>
         <source>Remove password</source>
         <translation>パスワードを削除</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="305"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2298"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2301"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2304"/>
         <source>Sync copied passwords</source>
         <translation>コピーしたパスワードを同期する</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4852"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4856"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4849"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4853"/>
         <source>Send an anonymous daily count</source>
         <translation>匿名の1日1回のカウントを送信</translation>
     </message>
@@ -17742,40 +17791,40 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">1日1回、アプリのバージョン、プラットフォームと機種、各機能が成功・失敗した回数を送ります。IDや個人的な情報は含みません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4879"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4903"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4876"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4900"/>
         <source>Clipboard history</source>
         <translation>クリップボード履歴</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4883"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4880"/>
         <source>%1 clips · %2 · kept 7 days</source>
         <translation>%1 件のクリップ · %2 · 7日間保持</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4892"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4950"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5013"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5073"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5104"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5141"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6657"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4889"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4947"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5010"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5070"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5101"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5138"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6654"/>
         <source>Clear</source>
         <translation>クリア</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4894"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4891"/>
         <source>Clear clipboard history?</source>
         <translation>クリップボードの履歴をクリアしますか？</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4895"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4892"/>
         <source>Deletes the clips kept on this PC. What&apos;s on the clipboard now stays.</source>
         <translation>このPCに保存されているクリップを削除します。現在クリップボードにあるものはそのまま残ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4936"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4958"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4933"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4955"/>
         <source>Notification history</source>
         <translation>通知履歴</translation>
     </message>
@@ -17784,319 +17833,317 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">%1 件の通知 · %2 · 24時間保持</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4952"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4949"/>
         <source>Clear notification history?</source>
         <translation>通知履歴をクリアしますか？</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4953"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4950"/>
         <source>Deletes the notifications kept after they went away. Ones still showing stay.</source>
         <translation>消えた後も残っている通知を削除します。まだ表示されているものは残ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4999"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4996"/>
         <source>Cross-device timeline</source>
         <translation>デバイス間 Timeline</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5003"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5000"/>
         <source>1 item stored (max 5,000).</source>
         <translation>1件保存済み（最大5,000件）。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5004"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5001"/>
         <source>%1 items stored (max 5,000).</source>
         <translation>%1件保存済み（最大5,000件）。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5015"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5012"/>
         <source>Clear the Timeline?</source>
         <translation>Timeline をクリアしますか？</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5016"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5013"/>
         <source>Deletes the Timeline&apos;s entries on this PC. Files stay where they were saved.</source>
         <translation>このPC上の Timeline のエントリを削除します。ファイルは保存されたままになります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5032"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5029"/>
         <source>30d</source>
         <translation>30日</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5033"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5030"/>
         <source>90d</source>
         <translation>90日</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5034"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5031"/>
         <source>1y</source>
         <translation>1年</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5035"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5032"/>
         <source>All</source>
         <translation>すべて</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5050"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5047"/>
         <source>Cached messages</source>
         <translation>キャッシュ済みメッセージ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5058"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5055"/>
         <source>1 chat</source>
         <translation>チャット 1件</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5058"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5055"/>
         <source>%1 chats</source>
         <translation>%1 件のチャット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5059"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5056"/>
         <source>1 message</source>
         <translation>1件のメッセージ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5059"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5056"/>
         <source>%1 messages</source>
         <translation>%1 件のメッセージ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5060"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5057"/>
         <source>%1 · %2 · %3 · kept 90 days</source>
         <translation>%1 · %2 · %3 · 90日間保持</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5094"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5091"/>
         <source>Photo thumbnails</source>
         <translation>写真のサムネイル</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5098"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5095"/>
         <source>%1 cached · %2 · kept 30 days</source>
         <translation>%1 キャッシュ済み · %2 · 30日間保持</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5132"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5129"/>
         <source>Transfer history</source>
         <translation>転送履歴</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5135"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5132"/>
         <source>%1 records · kept with timeline</source>
         <translation>%1件のレコード · Timeline に保存済み</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5143"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5140"/>
         <source>Clear transfer history?</source>
         <translation>転送履歴をクリアしますか？</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5144"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5141"/>
         <source>Deletes the list of past transfers. The files stay where they were saved.</source>
         <translation>過去の転送リストを削除します。ファイルは保存されていた場所にそのまま残ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5168"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5165"/>
         <source>Clear all local history &amp; caches</source>
         <translation>ローカルの履歴とキャッシュをすべて消去</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5169"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5166"/>
         <source>Wipes local history and caches; keeps paired devices and settings.</source>
         <translation>ローカルの履歴とキャッシュを消去し、ペアリング済みデバイスと設定を保持します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5174"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5171"/>
         <source>Clear everything…</source>
         <translation>すべてクリア…</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5203"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5200"/>
         <source>Connection Doctor</source>
         <translation>接続診断</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5204"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5201"/>
         <source>Diagnose and fix firewall, network, or VPN issues.</source>
         <translation>ファイアウォール、ネットワーク、またはVPNの問題を診断し、解決します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5208"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5205"/>
         <source>Check</source>
         <translation>確認</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5216"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5213"/>
         <source>Connect over mobile data</source>
         <translation>モバイルデータ通信で接続</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5217"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5214"/>
         <source>Stay connected over LTE/5G or relay when away from Wi-Fi.</source>
         <translation>Wi-Fi環境外でも、LTE/5Gやリレーで接続を維持できます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5228"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5236"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5225"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5233"/>
         <source>Use USB debugging</source>
         <translation>USB デバッグを使用</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5231"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5228"/>
         <source>Applies when NectarLink restarts.</source>
         <translation>NectarLink の再起動後に適用されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5233"/>
         <source>Connect, pair, install the app and start Elevated over a USB cable. Your phone asks once to allow USB debugging.</source>
-        <translation>USB ケーブルで接続、ペアリング、アプリのインストール、Elevated の起動を行います。スマートフォンでは USB デバッグの許可を一度だけ求められます。</translation>
+        <translation type="vanished">USB ケーブルで接続、ペアリング、アプリのインストール、Elevated の起動を行います。スマートフォンでは USB デバッグの許可を一度だけ求められます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5234"/>
         <source>Off: NectarLink never asks a phone on a cable for USB debugging. Wi-Fi works as usual.</source>
-        <translation>オフ: NectarLink はケーブルでつないだスマートフォンに USB デバッグを求めません。Wi-Fi は通常どおり使えます。</translation>
+        <translation type="vanished">オフ: NectarLink はケーブルでつないだスマートフォンに USB デバッグを求めません。Wi-Fi は通常どおり使えます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5261"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6072"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5258"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6069"/>
         <source>Network interface</source>
         <translation>ネットワークインターフェース</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5262"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5259"/>
         <source>Local connections switch after a restart. Relays switch right away if the app started with an interface selected.</source>
         <translation>ローカル接続は再起動後に切り替わります。リレーは、インターフェースを選択してアプリを起動した場合はすぐに切り替わります。</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="1377"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5266"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6079"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5263"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6076"/>
         <source>System default</source>
         <translation>システムデフォルト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6078"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6075"/>
         <source>%1 · Direct (without a VPN)</source>
         <translation>%1 · 直接（VPNなし）</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6102"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6099"/>
         <source>Could not use this network interface.</source>
         <translation>このネットワークインターフェースは使用できませんでした。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5278"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5275"/>
         <source>Iroh relay servers</source>
         <translation>Irohリレーサーバー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4940"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4937"/>
         <source>%1 alerts · %2</source>
         <translation>%1 件の通知 · %2</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4975"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4972"/>
         <source>Keep notification history for</source>
         <translation>通知履歴の保持期間</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4977"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4974"/>
         <source>Notifications that went away stay in the feed&apos;s history this long.</source>
         <translation>消えた通知はこの期間、履歴に残ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4980"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4977"/>
         <source>1 day</source>
         <translation>1 日</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4981"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4978"/>
         <source>3 days</source>
         <translation>3 日</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4982"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4979"/>
         <source>1 week</source>
         <translation>1 週間</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4983"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4980"/>
         <source>30 days</source>
         <translation>30 日</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5279"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5276"/>
         <source>View active routes, check latency and manage relay servers.</source>
         <translation>アクティブなルートの表示、レイテンシの確認、およびリレーサーバーの管理が可能です。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5283"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5280"/>
         <source>Manage</source>
         <translation>管理</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="303"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3247"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3244"/>
         <source>Wake from your phone</source>
         <translation>スマートフォンでスリープを解除する</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3252"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3249"/>
         <source>No active network adapter found.</source>
         <translation>有効なネットワーク アダプターが見つかりませんでした。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3254"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3251"/>
         <source>%1 · Wake on Magic Packet ready.</source>
         <translation>%1 · マジック パケットによるウェイクアップの準備完了。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3255"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3252"/>
         <source>%1 · Enable Wake on Magic Packet in Device Manager.</source>
         <translation>%1 · デバイス マネージャーでマジック パケットによるウェイクアップを有効にします。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3269"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3266"/>
         <source>Off in Windows</source>
         <translation>Windowsでオフ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3269"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3266"/>
         <source>Off in the adapter&apos;s settings</source>
         <translation>アダプターの設定でオフ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3270"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3267"/>
         <source>Check settings</source>
         <translation>設定を確認</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3271"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3268"/>
         <source>No adapter</source>
         <translation>アダプターなし</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5291"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5331"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5288"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5328"/>
         <source>Local automation API</source>
         <translation>ローカル自動化API</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5293"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5290"/>
         <source>Listening on 127.0.0.1:%1 · Token in %2</source>
         <translation>127.0.0.1:%1 で待機中 · トークンは %2 に格納されています</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5294"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5291"/>
         <source>Local HTTP/SSE server (127.0.0.1:%1) for scripts and tools.</source>
         <translation>スクリプトやツール用のローカルHTTP/SSEサーバー (127.0.0.1:%1)。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5342"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5346"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5339"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5343"/>
         <source>Notifications and messages</source>
         <translation>通知とメッセージ</translation>
     </message>
@@ -18105,56 +18152,56 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">API を使うツールが、スマートフォンの通知と会話も読めるようになります。非表示にしたアプリは非表示のままです。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5401"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5587"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5398"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5584"/>
         <source>NectarLink %1</source>
         <translation>NectarLink %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5588"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5585"/>
         <source>This PC: %1</source>
         <translation>このPC: %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5420"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5417"/>
         <source>Update download</source>
         <translation>アップデートのダウンロード</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5441"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5438"/>
         <source>Update to %1</source>
         <translation>%1に更新</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5442"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5466"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5471"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5439"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5463"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5468"/>
         <source>Check for updates</source>
         <translation>アップデートを確認</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5593"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5590"/>
         <source>Open logs</source>
         <translation>ログを開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5452"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5449"/>
         <source>What&apos;s new</source>
         <translation>新機能</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5453"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5450"/>
         <source>What changed since your last update.</source>
         <translation>前回のアップデート以降の変更点。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5485"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5482"/>
         <source>It&apos;s the same for everyone who uses NectarLink on this PC.</source>
         <translation>このPCでNectarLinkを使うすべての人に共通です。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="5499"/>
         <location filename="../qml/pages/SettingsPage.qml" line="5502"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5505"/>
         <source>Install updates automatically</source>
         <translation>アップデートを自動的にインストールする</translation>
     </message>
@@ -18168,82 +18215,82 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">確認、チャンネル、新機能</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5405"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5402"/>
         <source>This copy doesn&apos;t update itself: it runs from its folder, or it&apos;s the Mac app, which doesn&apos;t yet.</source>
         <translation>このコピーは自動で更新されません。フォルダーから直接実行しているか、まだ対応していない Mac 版です。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5407"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5404"/>
         <source>Last checked %1</source>
         <translation>最終確認: %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5408"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5405"/>
         <source>Not checked yet.</source>
         <translation>まだ確認していません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5503"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5500"/>
         <source>When nobody is using the PC and nothing is in progress.</source>
         <translation>PCを使用しておらず、処理が実行されていないときに適用されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5561"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5558"/>
         <source>Setup walkthrough</source>
         <translation>セットアップ手順</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5562"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5559"/>
         <source>Re-open the setup guide.</source>
         <translation>セットアップガイドを再表示します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5574"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5571"/>
         <source>Features guide</source>
         <translation>機能ガイド</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5575"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5572"/>
         <source>What each feature needs and where to find it.</source>
         <translation>各機能に必要なものと、その場所。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5609"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5606"/>
         <source>Discord</source>
         <translation>Discord</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5610"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5607"/>
         <source>Our server. Ask questions, share ideas and try new builds with others.</source>
         <translation>私たちのサーバーです。質問やアイデアの共有、新しいビルドのお試しをみんなで。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5625"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5622"/>
         <source>Follow me. I post what&apos;s coming to NectarLink and other things I make.</source>
         <translation>フォローしてください。NectarLink の次の機能や、ほかに作っているものを投稿しています。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5638"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5635"/>
         <source>GitHub</source>
         <translation>GitHub</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5639"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5636"/>
         <source>Source code, issues and releases.</source>
         <translation>ソースコード、Issue、リリース。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5652"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5649"/>
         <source>NectarLink is free and open source. If it makes your days a little easier, you can help keep it going. Thank you!</source>
         <translation>NectarLinkは無料かつオープンソースです。もし日々の生活が少しでも便利になったなら、ぜひ活動の継続にご協力ください。ありがとうございます！</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5657"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5654"/>
         <source>Support</source>
         <translation>サポート</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5536"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5533"/>
         <source>Tell us what went wrong. You see the whole report before it goes anywhere.</source>
         <translation>何がうまくいかなかったか教えてください。送る前にレポート全体を確認できます。</translation>
     </message>
@@ -18252,175 +18299,175 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">フォルダーを同期する</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5896"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5893"/>
         <source>The phone asks once to let this PC in. NectarLink there also needs All files access, or this folder under Selected folders only.</source>
         <translation>スマートフォンから、このPCを許可するよう一度だけ求められます。NectarLink側でも、「すべてのファイルへのアクセス」権、または「選択したフォルダーのみ」のこのフォルダーへのアクセス権が必要です。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5899"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5896"/>
         <source>Folder on the phone</source>
         <translation>スマートフォン上のフォルダー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5933"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5930"/>
         <source>Another folder on the phone</source>
         <translation>スマートフォンの別のフォルダ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5945"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5942"/>
         <source>Another folder, like WhatsApp/Media</source>
         <translation>別のフォルダ（例：WhatsApp/Media）</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5950"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5947"/>
         <source>Folder on this PC</source>
         <translation>このPC上のフォルダー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5957"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5954"/>
         <source>A folder of its own for each, in Pictures, Music, Videos or Documents</source>
         <translation>それぞれ「ピクチャ」「ミュージック」「ビデオ」「ドキュメント」内に専用フォルダ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5967"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5964"/>
         <source>Choose…</source>
         <translation>選択…</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="5971"/>
         <location filename="../qml/pages/SettingsPage.qml" line="5974"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5977"/>
         <source>Keep each folder&apos;s name</source>
         <translation>各フォルダ名を保持</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5975"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5972"/>
         <source>Each phone folder goes into a folder of its own name in the one you chose, instead of straight into it.</source>
         <translation>スマートフォンの各フォルダは、選んだフォルダの直下ではなく、同じ名前のフォルダに入ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6003"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6000"/>
         <source>Phone to PC</source>
         <translation>スマートフォンからPCへ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6004"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6001"/>
         <source>PC to phone</source>
         <translation>PCからスマートフォンへ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6005"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6002"/>
         <source>Both ways</source>
         <translation>双方向</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6016"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6013"/>
         <source>New and changed files on the PC are copied to the phone. Nothing on the phone comes to the PC, and nothing is deleted.</source>
         <translation>PC上の新規ファイルや変更されたファイルは、スマートフォンにコピーされます。スマートフォン上のデータがPCに反映されることはなく、削除もされません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6018"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6015"/>
         <source>Changes on either side are copied to the other. When a file changed on both, both versions are kept.</source>
         <translation>双方の変更内容はもう一方にコピーされます。両方でファイルが変更された場合は、どちらのバージョンも保持されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6019"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6016"/>
         <source>New and changed files on the phone are copied to the PC. Nothing on the PC goes to the phone.</source>
         <translation>スマートフォン上の新規・変更ファイルはPCにコピーされます。PC上のデータがスマートフォンに転送されることはありません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6025"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6030"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6022"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6027"/>
         <source>Also remove from the PC</source>
         <translation>PCからも削除する</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6025"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6030"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6022"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6027"/>
         <source>Also remove deleted files</source>
         <translation>削除済みファイルも削除する</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6027"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6024"/>
         <source>A synced file you delete on one side leaves the other. On the PC it goes to the Recycle Bin. On the phone, photos and videos go to its trash where Android has one, and other files are gone for good.</source>
         <translation>同期済みのファイルを片方で削除すると、もう一方にも反映されます。PCではごみ箱に移動します。スマートフォンでは、写真や動画はAndroidのゴミ箱に移動し、その他のファイルは完全に削除されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6028"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6025"/>
         <source>A synced file you delete on the phone goes to the PC&apos;s Recycle Bin.</source>
         <translation>スマートフォンで削除した同期済みファイルは、PCのごみ箱に移動します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6042"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6039"/>
         <source>Add %1 folders</source>
         <translation>%1 個のフォルダを追加</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6043"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6040"/>
         <source>Add</source>
         <translation>追加</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6131"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6128"/>
         <source>Phone&apos;s hotspot network</source>
         <translation>スマートフォンのテザリングネットワーク</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6139"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6136"/>
         <source>Wi-Fi networks this PC has joined before. Your system keeps their passwords; NectarLink never sees them.</source>
         <translation>このPCが過去に接続したWi-Fiネットワークです。パスワードはシステムに保存されており、NectarLinkが参照することはありません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6140"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6137"/>
         <source>This PC hasn&apos;t saved any Wi-Fi networks yet. Join the phone&apos;s hotspot once from your system Wi-Fi list first.</source>
         <translation>このPCにはまだWi-Fiネットワークが保存されていません。まず、システムのWi-Fi一覧からスマートフォンのテザリングに一度接続してください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6142"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6139"/>
         <source>Wi-Fi networks this PC has joined before. Windows keeps their passwords; NectarLink never sees them.</source>
         <translation>このPCが過去に接続したことのあるWi-Fiネットワーク。パスワードはWindowsが保持しており、NectarLinkは一切参照しません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6143"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6140"/>
         <source>This PC hasn&apos;t saved any Wi-Fi networks yet. Join the phone&apos;s hotspot once from Windows&apos; Wi-Fi list first.</source>
         <translation>このPCにはまだWi-Fiネットワークが保存されていません。まずWindowsのWi-Fi一覧から、スマートフォンのテザリングに一度接続してください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6173"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6170"/>
         <source>Don&apos;t join</source>
         <translation>接続しない</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6104"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6182"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6210"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6384"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6503"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6538"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6558"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6586"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6101"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6179"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6207"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6381"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6500"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6535"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6555"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6583"/>
         <source>Close</source>
         <translation>閉じる</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6569"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6566"/>
         <source>Play the phone&apos;s microphone into</source>
         <translation>スマートフォンのマイクの出力先</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6599"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6596"/>
         <source>Unpair %1?</source>
         <translation>%1 のペアリングを解除しますか？</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6605"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6602"/>
         <source>Both devices forget each other. You can pair them again any time.</source>
         <translation>両方のデバイスから互いのペアリング情報が削除されます。いつでも再度ペアリングできます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6039"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6610"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6654"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6690"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6036"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6607"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6651"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6687"/>
         <source>Cancel</source>
         <translation>キャンセル</translation>
     </message>
@@ -18436,137 +18483,137 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>ここで会話を読むとスマートフォンでも既読になり、ここで未読にするとスマートフォンでも未読になります。Google メッセージなどのメッセージアプリは独自の状態も持つため、バッジが変わらないことがあります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2108"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2105"/>
         <source>Add folder</source>
         <translation>フォルダーを追加</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2302"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2299"/>
         <source>Also sends what password managers mark private. It leaves the phone&apos;s clipboard after a minute where Android allows it, and is never kept in history.</source>
         <translation>また、パスワードマネージャーが非公開としてマークしているものも送信します。Androidで許可されている場合は1分後にスマートフォンのクリップボードから消去され、履歴に残ることはありません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4073"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4070"/>
         <source>Live calls, transfers and media in the menu bar, or as a floating pill.</source>
         <translation>進行中の通話、転送、メディアをメニューバーに、またはフローティングピルとして表示します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4097"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4094"/>
         <source>Island style</source>
         <translation>Island のスタイル</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4098"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4095"/>
         <source>On the menu bar icon, like the Mac&apos;s own Live Activities, or as a pill floating below the menu bar.</source>
         <translation>Mac のライブアクティビティのようにメニューバーのアイコンに、またはメニューバーの下に浮かぶピルとして表示します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4102"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4099"/>
         <source>In the menu bar</source>
         <translation>メニューバー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4103"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4100"/>
         <source>Floating</source>
         <translation>フローティング</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4117"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4114"/>
         <source>Choose what shows in the menu bar. Notifications stay banners.</source>
         <translation>メニューバーに表示する内容を選びます。通知はバナーのままです。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4204"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4201"/>
         <source>Island edge</source>
         <translation>Nectar Island の端</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4207"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4204"/>
         <source>Top of the screen, or the bottom just above the taskbar.</source>
         <translation>画面の上か、タスクバーのすぐ上の画面下に置きます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4209"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4206"/>
         <source>Top of the screen, or the bottom just above the Dock.</source>
         <translation>画面の上か、Dock のすぐ上の画面下に置きます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4210"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4207"/>
         <source>Top of the screen, or the bottom just above the panel.</source>
         <translation>画面の上か、パネルのすぐ上の画面下に置きます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4213"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4210"/>
         <source>Top</source>
         <translation>上</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4214"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4211"/>
         <source>Bottom</source>
         <translation>下</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4229"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4226"/>
         <source>Where the pill sits along that edge.</source>
         <translation>その端のどこにピルを置くか。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4280"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4277"/>
         <source>Island size</source>
         <translation>Island のサイズ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4282"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4279"/>
         <source>How big the Island is, on top of App size.</source>
         <translation>アプリのサイズに加えて、Island の大きさを決めます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4285"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4282"/>
         <source>Small</source>
         <translation>小</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4286"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4283"/>
         <source>Normal</source>
         <translation>標準</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5344"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5341"/>
         <source>Tools using the API can also read your phones&apos; notifications, conversations, call history and photos. Apps you hide stay hidden.</source>
         <translation>API を使うツールが、スマートフォンの通知、会話、通話履歴、写真も読めるようになります。非表示にしたアプリは非表示のままです。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5468"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5465"/>
         <source>Looks for a new build every couple of hours, and tells your phone.</source>
         <translation>数時間おきに新しいビルドがないか確認し、スマートフォンに通知します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5469"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5466"/>
         <source>Looks for a new release twice a day, and tells your phone.</source>
         <translation>1日2回、新しいリリースがないか確認し、スマートフォンに通知します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5480"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5477"/>
         <source>Update channel</source>
         <translation>更新チャネル</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5482"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5479"/>
         <source>The newest build from every couple of hours, with the latest fixes and features, and sometimes new bugs. Back on Stable, this PC keeps its build until the next release is newer.</source>
         <translation>2時間おきに更新される最新ビルドで、最新の修正や機能が追加されますが、時には新たなバグが含まれることもあります。「Stable」に戻した場合、このPCは次のリリースがより新しくなるまで、そのビルドを維持します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5483"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5480"/>
         <source>Releases, tested and less often.</source>
         <translation>リリース版。テスト済みで、更新頻度は低めです。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5489"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5486"/>
         <source>Stable</source>
         <translation>Stable</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5490"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5487"/>
         <source>Nightly</source>
         <translation>Nightly</translation>
     </message>
@@ -18576,119 +18623,116 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>送信しました。%1 で完了してください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5774"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5771"/>
         <source>Try Settings on one page?</source>
         <translation>設定を 1 ページで試しますか?</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5783"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5780"/>
         <source>Every section on one page, each opening where it is. You can switch back any time in Appearance.</source>
         <translation>すべてのセクションが 1 ページに並び、それぞれその場で開きます。外観 からいつでも戻せます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5790"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5787"/>
         <source>Not now</source>
         <translation>今はしない</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5797"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5794"/>
         <source>Try</source>
         <translation>試す</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5887"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5884"/>
         <source>Edit synced folder</source>
         <translation>同期フォルダを編集</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5887"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5884"/>
         <source>Sync folders</source>
         <translation>フォルダを同期</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6289"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6304"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6286"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6301"/>
         <source>Search fonts</source>
         <translation>フォントを検索</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6373"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6370"/>
         <source>No fonts match.</source>
         <translation>一致するフォントはありません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6380"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6377"/>
         <source>Only fonts with the letters for %1 are listed.</source>
         <translation>%1 の文字を含むフォントだけを表示しています。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6514"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6511"/>
         <source>Talk on calls through</source>
         <translation>通話に使用するマイク</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6533"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6530"/>
         <source>No microphone found on this PC.</source>
         <translation>このPCにマイクが見つかりませんでした。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6676"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6673"/>
         <source>Clear all local history &amp; caches?</source>
         <translation>ローカルの履歴とキャッシュをすべて消去しますか？</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6685"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6682"/>
         <source>Deletes clipboard history, Timeline, notification history, cached messages, photo thumbnails and transfer history on this PC. Paired devices, settings and downloaded files are kept.</source>
         <translation>このPC上のクリップボード履歴、Timeline、通知履歴、キャッシュ済みメッセージ、写真のサムネイル、および転送履歴を削除します。ペアリング済みデバイス、設定、ダウンロード済みファイルは保持されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6693"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6690"/>
         <source>Clear everything</source>
         <translation>すべてクリア</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1748"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1749"/>
         <source>Full charge target</source>
         <translation>フル充電目標値</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1749"/>
         <source>Alert at 100%, or at 80% if your phone has battery protection enabled.</source>
-        <translation>100%で通知、またはスマートフォンのバッテリー保護機能が有効な場合は80%で通知します。</translation>
+        <translation type="vanished">100%で通知、またはスマートフォンのバッテリー保護機能が有効な場合は80%で通知します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1752"/>
         <source>100% (Standard)</source>
-        <translation>100%（標準）</translation>
+        <translation type="vanished">100%（標準）</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1753"/>
         <source>80% (Protect battery)</source>
-        <translation>80%（バッテリー保護）</translation>
+        <translation type="vanished">80%（バッテリー保護）</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5548"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5545"/>
         <source>Your reports</source>
         <translation>送信したレポート</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5549"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5546"/>
         <source>The reports you sent, the answers to them, and a place to reply without a GitHub account.</source>
         <translation>送信したレポートとその返信。GitHub アカウントがなくてもここから返信できます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5724"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5721"/>
         <source>Move the mouse past that edge of the screen to use it on that PC, and type there with this keyboard. Move it back, or press Ctrl+Alt+Esc, to return. That PC asks the first time, or turn on Remote mouse, keyboard &amp; Deck for this PC there.</source>
         <translation>画面のその端の先へマウスを動かすと、その PC でマウスを使い、このキーボードで入力できます。戻すにはマウスを戻すか Ctrl+Alt+Esc を押します。初回はその PC で確認されます。その PC でこの PC のリモートマウス、キーボード＆Deck をオンにしても使えます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5247"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="5251"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5244"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5248"/>
         <source>Bluetooth when there&apos;s no network</source>
         <translation>ネットワークがないときは Bluetooth</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="5249"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5246"/>
         <source>A phone paired with this PC in Bluetooth settings stays connected without Wi-Fi or data, for notifications, texts, calls and the clipboard. Turn it on in the phone&apos;s Settings too.</source>
         <translation>Bluetooth 設定でこの PC とペアリングしたスマートフォンは、Wi-Fi やモバイルデータがなくても通知、メッセージ、通話、クリップボードのために接続されたままになります。スマートフォンの設定でもオンにしてください。</translation>
     </message>
@@ -18704,27 +18748,27 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>スマートフォンや他の PC でのこの PC の表示名です。空欄にするとコンピューター名 %1 を使います。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2808"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2805"/>
         <source>Now playing time</source>
         <translation>再生中の時間表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2810"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2807"/>
         <source>What the time on the right of Now playing on Home shows. Clicking it there switches too.</source>
         <translation>ホームの「再生中」の右側に表示する時間です。そこをクリックしても切り替わります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2813"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2810"/>
         <source>Remaining</source>
         <translation>残り</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2814"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2811"/>
         <source>Total</source>
         <translation>全体</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2815"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2812"/>
         <source>Both</source>
         <translation>両方</translation>
     </message>
@@ -19097,75 +19141,90 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>スマートフォン上のすべて</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2872"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1750"/>
+        <source>Alert once when a charging phone reaches this level. A phone with its own limits uses those.</source>
+        <translation>充電中のスマートフォンがこのレベルに達したら一度通知します。独自の上限を設定したスマートフォンはその値を使います。</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2869"/>
         <source>Now playing layout</source>
         <translation>再生中のレイアウト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2873"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2870"/>
         <source>Which controls Now playing opens with on Home and in the tray flyout.</source>
         <translation>ホームおよびトレイのフライアウトで再生中を開いたときに表示する操作ボタンです。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2877"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2874"/>
         <source>Controls</source>
         <translation>操作ボタン</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2878"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2875"/>
         <source>Full</source>
         <translation>フル</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2886"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2889"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2892"/>
         <source>Active player at bottom</source>
         <translation>再生中のプレーヤーを下に表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2890"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2887"/>
         <source>In the all-players list, put the active player below the other players so its buttons sit closer to a bottom taskbar.</source>
         <translation>すべてのプレーヤー一覧で再生中のプレーヤーを下に配置し、ボタンを下部のタスクバーに近づけます。</translation>
     </message>
     <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="2899"/>
         <location filename="../qml/pages/SettingsPage.qml" line="2902"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2905"/>
         <source>Show Open app button</source>
         <translation>「アプリを開く」ボタンを表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2903"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2900"/>
         <source>Keep the open-app button in Now playing&apos;s header. Clicking the cover or title still opens the app.</source>
         <translation>再生中のヘッダーにアプリを開くボタンを残します。ジャケットやタイトルをクリックしてもアプリを開けます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2932"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2937"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2929"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2934"/>
         <source>Mute this PC while a phone plays its sound</source>
         <translation>スマートフォンがこのPCの音を再生している間、このPCをミュートにする</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2934"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2931"/>
         <source>With Stream PC audio to phone, Play on phone or Sound on phone. The phone still gets the sound, and this PC&apos;s speakers come back when it stops.</source>
         <translation>「PCの音声をスマートフォンにストリーミングする」「スマートフォンで再生」「スマートフォンで音を再生」のとき。スマートフォンには音が届き、終わるとこのPCのスピーカーが元に戻ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2935"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2932"/>
         <source>With Play on phone or Sound on phone. The phone still gets the sound, and this PC&apos;s speakers come back when it stops.</source>
         <translation>「スマートフォンで再生」「スマートフォンで音を再生」のとき。スマートフォンには音が届き、終わるとこのPCのスピーカーが元に戻ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2972"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2969"/>
         <source>Live from %1, playing into %2. Other apps can pick it as a microphone once a virtual audio cable such as VB-CABLE is installed.</source>
         <translation>%1からライブ配信中、%2で再生しています。VB-CABLE などの仮想オーディオケーブルをインストールすると、ほかのアプリでマイクとして選べます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4854"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4851"/>
         <source>Once a day: the app&apos;s version, the platform and model, how often each feature worked or failed, and a random ID made only for counting installs. Nothing personal.</source>
         <translation>1日1回、アプリのバージョン、プラットフォームと機種、各機能が成功・失敗した回数、インストール数を数えるためだけに作られたランダムなIDを送ります。個人的な情報は含みません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="6708"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="5230"/>
+        <source>Connect, pair, install the app and start Elevated over a USB cable. Your phone asks once to allow USB debugging. Elevated also starts without a cable over Wireless debugging on the phone.</source>
+        <translation>USB ケーブルで接続、ペアリング、アプリのインストール、Elevated の起動を行います。スマートフォンでは USB デバッグの許可を一度だけ求められます。Elevated はスマートフォンのワイヤレス デバッグを使えばケーブルなしでも起動します。</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="5231"/>
+        <source>Off: NectarLink never asks a phone on a cable for USB debugging. Wi-Fi works as usual, and Elevated can still start over Wireless debugging on the phone.</source>
+        <translation>オフ: NectarLink はケーブルでつないだスマートフォンに USB デバッグを求めません。Wi-Fi は通常どおり使え、Elevated はスマートフォンのワイヤレス デバッグで起動できます。</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="6705"/>
         <source>Remove from list</source>
         <translation>リストから削除</translation>
     </message>
@@ -19210,272 +19269,272 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>スマートフォンのバッテリー残量が少なくなったときや満充電になったときに通知します。スマートフォンの通知がオフでも通知します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1764"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1761"/>
         <source>Notification history is in</source>
         <translation>通知履歴の設定:</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1885"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1882"/>
         <source>Sync on Wi-Fi only is in</source>
         <translation>Wi-Fi接続時のみ同期の設定:</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1919"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1916"/>
         <source>Sending and receiving</source>
         <translation>送信と受信</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1942"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="1948"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1939"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1945"/>
         <source>Screen-edge file drop</source>
         <translation>画面端へのファイルドロップ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1944"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1941"/>
         <source>Slide out a drop pill when you drag files to the screen edge.</source>
         <translation>ファイルを画面端にドラッグすると、ドロップ用の枠が出てきます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1945"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1942"/>
         <source>Windows only.</source>
         <translation>Windows のみ。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1961"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1958"/>
         <source>Drop edge</source>
         <translation>ドロップする端</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1962"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1959"/>
         <source>Which screen edge catches dragged files.</source>
         <translation>ドラッグしたファイルを受け取る画面の端。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1965"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1962"/>
         <source>Left edge</source>
         <translation>左端</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1966"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1963"/>
         <source>Right edge</source>
         <translation>右端</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2046"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2043"/>
         <source>Phone storage on this PC</source>
         <translation>この PC でのスマートフォンのストレージ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2184"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2181"/>
         <source>This PC&apos;s folders on your phones</source>
         <translation>スマートフォンでのこの PC のフォルダー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2314"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2311"/>
         <source>Clipboard history is in</source>
         <translation>クリップボード履歴の設定:</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2317"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2314"/>
         <source>Copy received files is in</source>
         <translation>受信したファイルをコピーの設定:</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2352"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2349"/>
         <source>Phone screen on this PC</source>
         <translation>この PC でのスマートフォンの画面</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2480"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2477"/>
         <source>This PC&apos;s screen on your phones</source>
         <translation>スマートフォンでのこの PC の画面</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2487"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2484"/>
         <source>Use the phone&apos;s settings or set the quality here for the next stream.</source>
         <translation>スマートフォンの設定を使うか、次回の配信の画質をここで指定します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2491"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2510"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2488"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2507"/>
         <source>Follow phone</source>
         <translation>スマートフォンに従う</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2565"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2562"/>
         <source>Apps see the webcam once the virtual camera add-on is set up.</source>
         <translation>仮想カメラアドオンを設定すると、アプリからウェブカメラが見えるようになります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2769"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2766"/>
         <source>Take photo and Scan document shortcuts are in</source>
         <translation>「写真を撮る」と「ドキュメントをスキャン」のショートカットの設定:</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3337"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3334"/>
         <source>Makes everything bigger, text included. Applies when you restart NectarLink.</source>
         <translation>テキストを含め、すべてを大きくします。NectarLink の再起動後に反映されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3355"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3352"/>
         <source>Text size</source>
         <translation>文字サイズ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3357"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3354"/>
         <source>Makes text bigger without changing the rest.</source>
         <translation>ほかはそのままで、文字だけを大きくします。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3360"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3357"/>
         <source>Default</source>
         <translation>標準</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3361"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4287"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3358"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4284"/>
         <source>Large</source>
         <translation>大</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3362"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3359"/>
         <source>Larger</source>
         <translation>特大</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3376"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6256"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="6324"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3373"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6253"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="6321"/>
         <source>Font</source>
         <translation>フォント</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3378"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3375"/>
         <source>The theme&apos;s own font, the system&apos;s, or another one on this PC.</source>
         <translation>テーマのフォント、システムのフォント、またはこの PC にある別のフォント。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3408"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3405"/>
         <source>Text</source>
         <translation>文字の表示</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3411"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3408"/>
         <source>Sharp lines letters up with the screen&apos;s pixels. Smooth keeps their exact shapes. Automatic uses Sharp for Chinese and Japanese on Windows.</source>
         <translation>シャープは文字を画面のピクセルに合わせます。スムーズは本来の形を保ちます。自動では、Windows の中国語と日本語にシャープを使います。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3412"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3409"/>
         <source>Sharp lines letters up with the screen&apos;s pixels. Smooth keeps their exact shapes. Automatic uses Smooth.</source>
         <translation>シャープは文字を画面のピクセルに合わせます。スムーズは本来の形を保ちます。自動ではスムーズを使います。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3416"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3413"/>
         <source>Sharp</source>
         <translation>シャープ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3417"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3414"/>
         <source>Smooth</source>
         <translation>スムーズ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3680"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3677"/>
         <source>Backdrop</source>
         <translation>背景</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3682"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3679"/>
         <source>More of your wallpaper&apos;s color, as in tabbed apps.</source>
         <translation>タブ付きのアプリのように、壁紙の色を多めに使います。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3684"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3681"/>
         <source>Blurs what&apos;s behind the window.</source>
         <translation>ウィンドウの後ろをぼかします。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3686"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3683"/>
         <source>Solid colors, no wallpaper tint.</source>
         <translation>壁紙の色を使わない単色です。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3687"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3684"/>
         <source>Tinted with your wallpaper, as in Windows&apos; own apps.</source>
         <translation>Windows 標準のアプリのように、壁紙の色をうっすら反映します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3690"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3687"/>
         <source>Mica</source>
         <translation>Mica</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3691"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3688"/>
         <source>Mica Alt</source>
         <translation>Mica Alt</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3692"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3689"/>
         <source>Acrylic</source>
         <translation>アクリル</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3819"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3816"/>
         <source>Settings layout</source>
         <translation>設定のレイアウト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3822"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3819"/>
         <source>Sidebar shows one section at a time. One page lists every section, and each opens where it is.</source>
         <translation>サイドバーは一度に 1 つのセクションを表示します。1 ページではすべてのセクションが並び、それぞれその場で開きます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3823"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3820"/>
         <source>Sidebar shows one section at a time. One page lists every section, and each opens where it is. A narrow window always shows one page.</source>
         <translation>サイドバーは一度に 1 つのセクションを表示します。1 ページではすべてのセクションが並び、それぞれその場で開きます。幅の狭いウィンドウでは常に 1 ページで表示します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3827"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3824"/>
         <source>Sidebar</source>
         <translation>サイドバー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3828"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3825"/>
         <source>One page</source>
         <translation>1 ページ</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3846"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3843"/>
         <source>Home layout</source>
         <translation>ホームのレイアウト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3848"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3845"/>
         <source>Every phone&apos;s Home is back to the default.</source>
         <translation>すべてのスマートフォンのホームをデフォルトに戻しました。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3849"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3846"/>
         <source>Each phone&apos;s Home keeps the cards you arranged. Customize it from Home.</source>
         <translation>各スマートフォンのホームには、並べたカードがそのまま残ります。ホームからカスタマイズできます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3856"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3853"/>
         <source>Undo</source>
         <translation>元に戻す</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3857"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3854"/>
         <source>Undo resetting Home</source>
         <translation>ホームのリセットを元に戻す</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3867"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3864"/>
         <source>Reset Home on all devices</source>
         <translation>すべてのデバイスのホームをリセット</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3986"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3983"/>
         <source>One color turns white or black to match the menu bar.</source>
         <translation>単色にすると、メニューバーに合わせて白または黒になります。</translation>
     </message>
@@ -19492,7 +19551,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">NectarLinkを開く</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4027"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4024"/>
         <source>Now playing</source>
         <translation>再生中</translation>
     </message>
@@ -19505,7 +19564,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">再生中のものに対して動作します。両方で再生中の場合はスマートフォンが優先されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4045"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4042"/>
         <source>Nothing</source>
         <translation>何もしない</translation>
     </message>
@@ -19514,27 +19573,27 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">再生または一時停止</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4021"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4018"/>
         <source>Tray hover</source>
         <translation>トレイのホバー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4022"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4019"/>
         <source>Rest the pointer on the tray icon to show Now playing. It replaces the icon&apos;s tooltip.</source>
         <translation>トレイアイコンにポインターを置くと「再生中」を表示します。アイコンのツールチップの代わりに表示されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4040"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4037"/>
         <source>Tray mouse wheel</source>
         <translation>トレイのマウスホイール</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4041"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4038"/>
         <source>Scroll over the tray icon to change the volume of what&apos;s playing. The phone comes first when both play.</source>
         <translation>トレイアイコンの上でスクロールすると、再生中のものの音量を変更します。両方で再生中の場合はスマートフォンが優先されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4046"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4043"/>
         <source>Volume</source>
         <translation>音量</translation>
     </message>
@@ -19549,94 +19608,94 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>サウンド (%1)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3021"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3018"/>
         <source>Ring sound</source>
         <translation>鳴らすときの音</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3024"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3021"/>
         <source>The default sound plays when a phone rings this PC.</source>
         <translation>スマートフォンがこのPCを鳴らすと、既定の音が鳴ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3026"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3023"/>
         <source>Can&apos;t find %1, so the default sound plays.</source>
         <translation>%1 が見つからないため、既定の音が鳴ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3027"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3024"/>
         <source>Plays %1 when a phone rings this PC.</source>
         <translation>スマートフォンがこのPCを鳴らすと、%1 が鳴ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3035"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3032"/>
         <source>Play</source>
         <translation>再生</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3036"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3033"/>
         <source>Stop the ring sound</source>
         <translation>鳴らすときの音を停止</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3036"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3033"/>
         <source>Play the ring sound</source>
         <translation>鳴らすときの音を再生</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3051"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3048"/>
         <source>Use default</source>
         <translation>既定に戻す</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="3061"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3058"/>
         <source>Choose file</source>
         <translation>ファイルを選択</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2443"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2440"/>
         <source>Toolbar layout</source>
         <translation>ツールバーのレイアウト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2449"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2446"/>
         <source>Top bar</source>
         <translation>上部バー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2450"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2447"/>
         <source>Side bar</source>
         <translation>サイドバー</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2451"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2876"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2448"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2873"/>
         <source>Compact</source>
         <translation>コンパクト</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2445"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2442"/>
         <source>Top bar keeps every button in one row. Side bar puts them down the window&apos;s left or right edge. Compact shows the ones used most and keeps the rest behind More. A right-click on the toolbar changes it too.</source>
         <translation>上部バーはすべてのボタンを1列に並べます。サイドバーはウィンドウの左端か右端に縦に並べます。コンパクトはよく使うボタンだけを表示し、残りは「その他」にまとめます。ツールバーを右クリックしても変更できます。</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="580"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="1979"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1976"/>
         <source>Save received files in</source>
         <translation>受信したファイルの保存先</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1981"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1978"/>
         <source>The folder you chose isn&apos;t available, so files are saved in %1 for now.</source>
         <translation>選んだフォルダーが使えないため、当面は %1 に保存されます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1990"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1987"/>
         <source>Reset to default</source>
         <translation>既定に戻す</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="1998"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="1995"/>
         <source>Choose where received files are saved</source>
         <translation>受信したファイルの保存先を選択</translation>
     </message>
@@ -19668,7 +19727,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     </message>
     <message>
         <location filename="../qml/components/UnlockExtra.qml" line="70"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2599"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2596"/>
         <source>Needs NectarLink in its default folder, Program Files. Reinstall it there to use this; your settings and pairings stay.</source>
         <translation>NectarLink が既定のフォルダー (Program Files) にある必要があります。使うにはそこに再インストールしてください。設定とペアリングはそのまま残ります。</translation>
     </message>
@@ -19678,50 +19737,50 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>Windows は Program Files にある NectarLink からしかこれを読み込みません。既定のフォルダーに再インストールしてから、オフにしてオンにし直してください。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2826"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2830"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2823"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2827"/>
         <source>Play one at a time</source>
         <translation>一度に1つだけ再生</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2828"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2825"/>
         <source>Pressing Play in NectarLink pauses whatever else is playing on this PC and your phones.</source>
         <translation>NectarLinkで再生を押すと、このPCとスマートフォンで再生中のほかのものが一時停止します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2840"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2844"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2837"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2841"/>
         <source>Plain Now playing</source>
         <translation>シンプルな再生中</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2842"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2839"/>
         <source>Now playing on Home and in the tray flyout uses the app&apos;s colors instead of the artwork&apos;s.</source>
         <translation>ホームとトレイのポップアップの再生中に、アートワークではなくアプリの色を使います。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2854"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2851"/>
         <source>Player order</source>
         <translation>プレーヤーの順序</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2856"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2853"/>
         <source>The order of this PC&apos;s player buttons in Now playing. With Custom, drag a button there to move it.</source>
         <translation>再生中に表示されるこのPCのプレーヤーボタンの順序です。カスタムでは、そこでボタンをドラッグして移動できます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2859"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="3415"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2856"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="3412"/>
         <source>Automatic</source>
         <translation>自動</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2860"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2857"/>
         <source>A to Z</source>
         <translation>A〜Z順</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2861"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2858"/>
         <source>Custom</source>
         <translation>カスタム</translation>
     </message>
@@ -19730,39 +19789,39 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">「スマートフォンで再生」や「スマートフォンで音を再生」を使っている場合も、スマートフォン側に音が届きます。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2281"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="2287"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2278"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2284"/>
         <source>Clear copied codes</source>
         <translation>コピーしたコードを消去</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2283"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2280"/>
         <source>Take a code copied automatically off the clipboard after 45 seconds, unless anything was copied since. On Linux this needs a Wayland desktop that lets apps use the clipboard in the background, such as KDE Plasma or Sway; elsewhere the code stays.</source>
         <translation>自動でコピーしたコードを45秒後にクリップボードから消去します。その間に何かがコピーされた場合は消去しません。Linux では、KDE Plasma や Sway など、アプリがバックグラウンドでクリップボードを使える Wayland デスクトップが必要です。それ以外ではコードは残ります。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="2284"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="2281"/>
         <source>Take a code copied automatically off the clipboard after 45 seconds, unless anything was copied since.</source>
         <translation>自動でコピーしたコードを45秒後にクリップボードから消去します。その間に何かがコピーされた場合は消去しません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4654"/>
-        <location filename="../qml/pages/SettingsPage.qml" line="4712"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4651"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4709"/>
         <source>Type latest code</source>
         <translation>最新のコードを入力</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4656"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4653"/>
         <source>Types the newest one-time code from the last 2 minutes into the field you&apos;re in. The clipboard isn&apos;t used.</source>
         <translation>直近2分以内に届いた最新のワンタイムコードを、入力中の欄に入力します。クリップボードは使いません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4657"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4654"/>
         <source>Typing a code with a shortcut works on Windows for now.</source>
         <translation>ショートカットでのコード入力は、現在 Windows のみ対応しています。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4707"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4704"/>
         <source>Type latest code shortcut</source>
         <translation>最新のコードを入力するショートカット</translation>
     </message>
@@ -19838,12 +19897,12 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation>このPCは Bluetooth 信号を送れないため、スマートフォンは同じネットワークにいるかどうかしか確認できません。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4730"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4727"/>
         <source>Run actions when your phone connects, disconnects, moves away, or rings.</source>
         <translation>スマートフォンの接続、切断、離れたとき、着信時に操作を実行します。</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="4744"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="4741"/>
         <source>Lock PC when phone moves away</source>
         <translation>スマートフォンが離れたらPCをロック</translation>
     </message>
@@ -19851,127 +19910,127 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Setup</name>
     <message>
-        <location filename="rust_strings.h" line="893"/>
+        <location filename="rust_strings.h" line="897"/>
         <source>Choose a folder on a drive inside this PC, not a USB or network drive.</source>
         <translation>USBやネットワークドライブではなく、このPC内のドライブにあるフォルダーを選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="894"/>
+        <location filename="rust_strings.h" line="898"/>
         <source>Choose a folder on one of this PC&apos;s drives.</source>
         <translation>このPCのドライブのいずれかでフォルダーを選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="897"/>
+        <location filename="rust_strings.h" line="901"/>
         <source>Couldn&apos;t start setup: %1</source>
         <translation>セットアップを開始できませんでした: %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="898"/>
+        <location filename="rust_strings.h" line="902"/>
         <source>Couldn&apos;t uninstall NectarLink: %1</source>
         <translation>NectarLinkをアンインストールできませんでした: %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="903"/>
+        <location filename="rust_strings.h" line="907"/>
         <source>Setup can&apos;t use that folder. Choose another one.</source>
         <translation>セットアップでそのフォルダーは使用できません。別のフォルダーを選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="904"/>
+        <location filename="rust_strings.h" line="908"/>
         <source>Setup is taking too long. Try again after restarting the PC.</source>
         <translation>セットアップに時間がかかりすぎています。PCを再起動してからもう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="906"/>
+        <location filename="rust_strings.h" line="910"/>
         <source>Setup stopped with code %1.</source>
         <translation>コード %1 でセットアップが停止しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="907"/>
+        <location filename="rust_strings.h" line="911"/>
         <source>That drive can&apos;t keep the app&apos;s files safe (it isn&apos;t NTFS). Choose another drive.</source>
         <translation>そのドライブではアプリのファイルを安全に保存できません（NTFSではありません）。別のドライブを選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="908"/>
+        <location filename="rust_strings.h" line="912"/>
         <source>That folder&apos;s path is too long. Choose one closer to the top of a drive.</source>
         <translation>そのフォルダーのパスが長すぎます。ドライブの上位に近いものを選んでください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="909"/>
+        <location filename="rust_strings.h" line="913"/>
         <source>The uninstaller is missing. Reinstall NectarLink, then uninstall it.</source>
         <translation>アンインストーラーがありません。NectarLinkを再インストールしてから、アンインストールしてください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="910"/>
+        <location filename="rust_strings.h" line="914"/>
         <source>There&apos;s a file named %1 there. Choose another place.</source>
         <translation>そこに %1 という名前のファイルがあります。別の場所を選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="911"/>
+        <location filename="rust_strings.h" line="915"/>
         <source>There&apos;s already a %1 folder there with files in it. Choose another place.</source>
         <translation>そこにはすでにファイルが入った %1 フォルダーがあります。別の場所を選択してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="912"/>
+        <location filename="rust_strings.h" line="916"/>
         <source>Uninstall stopped with code %1.</source>
         <translation>アンインストールがコード %1 で停止しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="914"/>
+        <location filename="rust_strings.h" line="918"/>
         <source>Updates here will ask for your permission each time.</source>
         <translation>ここでの更新には、その都度許可が求められます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="891"/>
+        <location filename="rust_strings.h" line="895"/>
         <source>Adding shortcuts</source>
         <translation>ショートカットを追加しています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="892"/>
+        <location filename="rust_strings.h" line="896"/>
         <source>Allowing through Windows Firewall</source>
         <translation>Windows ファイアウォールで許可しています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="895"/>
+        <location filename="rust_strings.h" line="899"/>
         <source>Closing NectarLink</source>
         <translation>NectarLink を終了しています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="896"/>
+        <location filename="rust_strings.h" line="900"/>
         <source>Copying files</source>
         <translation>ファイルをコピーしています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="899"/>
+        <location filename="rust_strings.h" line="903"/>
         <source>Not enough space on the disk.</source>
         <translation>ディスクの空き容量が足りません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="900"/>
+        <location filename="rust_strings.h" line="904"/>
         <source>Removing files</source>
         <translation>ファイルを削除しています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="901"/>
+        <location filename="rust_strings.h" line="905"/>
         <source>Setting up the firewall</source>
         <translation>ファイアウォールを設定しています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="902"/>
+        <location filename="rust_strings.h" line="906"/>
         <source>Setting up updates</source>
         <translation>アップデートを設定しています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="905"/>
+        <location filename="rust_strings.h" line="909"/>
         <source>Setup needs your permission to install. Nothing was changed.</source>
         <translation>インストールには許可が必要です。何も変更されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="913"/>
+        <location filename="rust_strings.h" line="917"/>
         <source>Uninstalling needs your permission. Nothing was changed.</source>
         <translation>アンインストールには許可が必要です。何も変更されていません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="915"/>
+        <location filename="rust_strings.h" line="919"/>
         <source>Waiting for permission</source>
         <translation>許可を待っています</translation>
     </message>
@@ -20397,22 +20456,22 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Shortcuts</name>
     <message>
-        <location filename="rust_strings.h" line="916"/>
+        <location filename="rust_strings.h" line="920"/>
         <source>Open Command Palette</source>
         <translation>コマンドパレットを開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="917"/>
+        <location filename="rust_strings.h" line="921"/>
         <source>Open File Shelf</source>
         <translation>Shelf を開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="918"/>
+        <location filename="rust_strings.h" line="922"/>
         <source>Scan document with phone</source>
         <translation>スマートフォンでドキュメントをスキャンする</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="919"/>
+        <location filename="rust_strings.h" line="923"/>
         <source>Take photo with phone</source>
         <translation>スマートフォンで写真を撮る</translation>
     </message>
@@ -20448,22 +20507,22 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Storage</name>
     <message>
-        <location filename="rust_strings.h" line="920"/>
+        <location filename="rust_strings.h" line="924"/>
         <source>%1&apos;s files aren&apos;t shared with this PC</source>
         <translation>%1のファイルはこのPCと共有されていません</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="921"/>
+        <location filename="rust_strings.h" line="925"/>
         <source>On the phone, allow All files access for NectarLink.</source>
         <translation>スマートフォンで、NectarLinkに「すべてのファイルへのアクセス」を許可してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="922"/>
+        <location filename="rust_strings.h" line="926"/>
         <source>On the phone, turn on Browse this phone&apos;s storage in File Explorer in NectarLink.</source>
         <translation>スマートフォン側で、NectarLinkの「エクスプローラーでこのスマートフォンのストレージを参照」をオンにします。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="923"/>
+        <location filename="rust_strings.h" line="927"/>
         <source>Phone storage folder is not available</source>
         <translation>スマートフォンのストレージ フォルダーを利用できません</translation>
     </message>
@@ -20471,152 +20530,152 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Timeline</name>
     <message>
-        <location filename="rust_strings.h" line="924"/>
+        <location filename="rust_strings.h" line="928"/>
         <source>App window #%1</source>
         <translation>アプリウィンドウ #%1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="925"/>
+        <location filename="rust_strings.h" line="929"/>
         <source>Clip (removed from clipboard history)</source>
         <translation>クリップ（クリップボード履歴から削除）</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="926"/>
+        <location filename="rust_strings.h" line="930"/>
         <source>Copied image</source>
         <translation>コピーした画像</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="927"/>
+        <location filename="rust_strings.h" line="931"/>
         <source>Copied link to clipboard.</source>
         <translation>リンクをクリップボードにコピーしました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="928"/>
+        <location filename="rust_strings.h" line="932"/>
         <source>Copied to clipboard.</source>
         <translation>クリップボードにコピーしました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="929"/>
+        <location filename="rust_strings.h" line="933"/>
         <source>From %1</source>
         <translation>%1から</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="930"/>
+        <location filename="rust_strings.h" line="934"/>
         <source>In progress</source>
         <translation>進行中</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="931"/>
+        <location filename="rust_strings.h" line="935"/>
         <source>No phone is paired yet.</source>
         <translation>まだペアリングされているスマートフォンはありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="932"/>
+        <location filename="rust_strings.h" line="936"/>
         <source>Opened from %1</source>
         <translation>%1から開きました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="933"/>
+        <location filename="rust_strings.h" line="937"/>
         <source>Opened on %1</source>
         <translation>%1で開きました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="934"/>
+        <location filename="rust_strings.h" line="938"/>
         <source>Phone microphone</source>
         <translation>スマートフォンのマイク</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="935"/>
+        <location filename="rust_strings.h" line="939"/>
         <source>Phone webcam</source>
         <translation>スマートフォンのウェブカメラ</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="936"/>
+        <location filename="rust_strings.h" line="940"/>
         <source>Recorded on %1</source>
         <translation>%1 で録音</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="937"/>
+        <location filename="rust_strings.h" line="941"/>
         <source>Saved from %1</source>
         <translation>%1から保存済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="938"/>
+        <location filename="rust_strings.h" line="942"/>
         <source>Screen mirroring</source>
         <translation>画面ミラーリング</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="939"/>
+        <location filename="rust_strings.h" line="943"/>
         <source>Sending to %1…</source>
         <translation>%1へ送信中…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="940"/>
+        <location filename="rust_strings.h" line="944"/>
         <source>Sent clip to %1.</source>
         <translation>クリップを%1に送信しました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="942"/>
+        <location filename="rust_strings.h" line="946"/>
         <source>Sent to %1</source>
         <translation>%1 に送信済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="943"/>
+        <location filename="rust_strings.h" line="947"/>
         <source>Session</source>
         <translation>セッション</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="944"/>
+        <location filename="rust_strings.h" line="948"/>
         <source>That clip is no longer in clipboard history.</source>
         <translation>そのクリップはクリップボードの履歴から消えました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="945"/>
+        <location filename="rust_strings.h" line="949"/>
         <source>That entry couldn&apos;t be removed. Try again.</source>
         <translation>その項目は削除できませんでした。もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="946"/>
+        <location filename="rust_strings.h" line="950"/>
         <source>That file was moved or deleted.</source>
         <translation>そのファイルは移動または削除されました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="947"/>
+        <location filename="rust_strings.h" line="951"/>
         <source>That isn&apos;t a web link.</source>
         <translation>それはウェブリンクではありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="948"/>
+        <location filename="rust_strings.h" line="952"/>
         <source>That photo was moved or deleted.</source>
         <translation>その写真は移動または削除されました。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="949"/>
+        <location filename="rust_strings.h" line="953"/>
         <source>The Timeline couldn&apos;t be cleared. Try again.</source>
         <translation>Timeline をクリアできませんでした。もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="950"/>
+        <location filename="rust_strings.h" line="954"/>
         <source>The photo couldn&apos;t be copied to the clipboard.</source>
         <translation>写真をクリップボードにコピーできませんでした。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="951"/>
+        <location filename="rust_strings.h" line="955"/>
         <source>Voice recording</source>
         <translation>音声録音</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="952"/>
+        <location filename="rust_strings.h" line="956"/>
         <source>With %1</source>
         <translation>%1で</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="953"/>
+        <location filename="rust_strings.h" line="957"/>
         <source>device</source>
         <translation>デバイス</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="941"/>
+        <location filename="rust_strings.h" line="945"/>
         <source>Sent note to %1.</source>
         <translation>メモを%1に送信しました。</translation>
     </message>
@@ -20947,52 +21006,52 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Transfers</name>
     <message>
-        <location filename="rust_strings.h" line="958"/>
+        <location filename="rust_strings.h" line="962"/>
         <source>Accept in NectarLink to save to %1</source>
         <translation>NectarLinkで承認すると、%1に保存されます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="960"/>
+        <location filename="rust_strings.h" line="964"/>
         <source>Files are turned off for that device.</source>
         <translation>そのデバイスではファイルが無効になっています。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="961"/>
+        <location filename="rust_strings.h" line="965"/>
         <source>From %1, opened from %2</source>
         <translation>%1 から、%2 経由で開きました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="962"/>
+        <location filename="rust_strings.h" line="966"/>
         <source>From %1, saved in %2</source>
         <translation>%1から、%2に保存済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="963"/>
+        <location filename="rust_strings.h" line="967"/>
         <source>Nearby device</source>
         <translation>近くのデバイス</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="966"/>
+        <location filename="rust_strings.h" line="970"/>
         <source>That&apos;s too many files to send at once.</source>
         <translation>一度に送信するにはファイル数が多すぎます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="968"/>
+        <location filename="rust_strings.h" line="972"/>
         <source>There&apos;s nothing to send in there.</source>
         <translation>そこに送信するものはありません。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="964"/>
+        <location filename="rust_strings.h" line="968"/>
         <source>Open</source>
         <translation>開く</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="965"/>
+        <location filename="rust_strings.h" line="969"/>
         <source>Show in folder</source>
         <translation>フォルダーで表示</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="967"/>
+        <location filename="rust_strings.h" line="971"/>
         <source>The folder chosen for received files isn&apos;t available, so they&apos;re saved in %1. Check Settings › Files &amp; Sync.</source>
         <translation>受信したファイル用に選んだフォルダーが使えないため、%1 に保存されます。設定 › ファイルと同期 を確認してください。</translation>
     </message>
@@ -21009,27 +21068,27 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <translation type="vanished">%1から、Downloads\Nectarlinkに保存済み</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="954"/>
+        <location filename="rust_strings.h" line="958"/>
         <source>%1 files</source>
         <translation>%1 個のファイル</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="955"/>
+        <location filename="rust_strings.h" line="959"/>
         <source>%1 items</source>
         <translation>%1件</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="956"/>
+        <location filename="rust_strings.h" line="960"/>
         <source>%1 wants to send %2</source>
         <translation>%1 が %2 を送信しようとしています</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="957"/>
+        <location filename="rust_strings.h" line="961"/>
         <source>Accept</source>
         <translation>承諾</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="959"/>
+        <location filename="rust_strings.h" line="963"/>
         <source>Decline</source>
         <translation>拒否</translation>
     </message>
@@ -21209,12 +21268,12 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Unlock</name>
     <message>
-        <location filename="rust_strings.h" line="969"/>
+        <location filename="rust_strings.h" line="973"/>
         <source>Set up unlocking with %1 again</source>
         <translation>%1 でのロック解除をもう一度設定してください</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="970"/>
+        <location filename="rust_strings.h" line="974"/>
         <source>Windows didn&apos;t accept the password saved for it, so it was probably changed. Set it up again under Unlock this PC with the phone.</source>
         <translation>保存されたパスワードを Windows が受け付けませんでした。変更された可能性があります。「スマートフォンでこの PC のロックを解除」からもう一度設定してください。</translation>
     </message>
@@ -21222,97 +21281,97 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Updater</name>
     <message>
-        <location filename="rust_strings.h" line="971"/>
+        <location filename="rust_strings.h" line="975"/>
         <source>Couldn&apos;t check for updates. Check your internet connection.</source>
         <translation>アップデートを確認できませんでした。インターネット接続を確認してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="972"/>
+        <location filename="rust_strings.h" line="976"/>
         <source>NectarLink %1 is available</source>
         <translation>NectarLink %1 が利用可能です</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="973"/>
+        <location filename="rust_strings.h" line="977"/>
         <source>NectarLink %1 is available.</source>
         <translation>NectarLink %1 が利用可能です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="974"/>
+        <location filename="rust_strings.h" line="978"/>
         <source>NectarLink is still on the version you had. Try again from Settings.</source>
         <translation>NectarLinkはまだ以前のバージョンのままです。設定からもう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="975"/>
+        <location filename="rust_strings.h" line="979"/>
         <source>NectarLink is up to date.</source>
         <translation>NectarLinkは最新の状態です。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="976"/>
+        <location filename="rust_strings.h" line="980"/>
         <source>NectarLink is updated to %1</source>
         <translation>NectarLinkが%1に更新されました</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="977"/>
+        <location filename="rust_strings.h" line="981"/>
         <source>Nightly %1</source>
         <translation>Nightly %1</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="978"/>
+        <location filename="rust_strings.h" line="982"/>
         <source>Nightly %1 (%2)</source>
         <translation>Nightly %1 (%2)</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="979"/>
+        <location filename="rust_strings.h" line="983"/>
         <source>The download was damaged, so it wasn&apos;t installed. Try again.</source>
         <translation>ダウンロードファイルが破損していたため、インストールできませんでした。もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="980"/>
+        <location filename="rust_strings.h" line="984"/>
         <source>The update couldn&apos;t be downloaded. Check your internet connection and try again.</source>
         <translation>アップデートをダウンロードできませんでした。インターネット接続を確認して、もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="981"/>
+        <location filename="rust_strings.h" line="985"/>
         <source>The update couldn&apos;t be saved. Check that there&apos;s free space and try again.</source>
         <translation>アップデートを保存できませんでした。空き容量を確認して、もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="982"/>
+        <location filename="rust_strings.h" line="986"/>
         <source>The update couldn&apos;t be started. Try again.</source>
         <translation>アップデートを開始できませんでした。もう一度お試しください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="983"/>
+        <location filename="rust_strings.h" line="987"/>
         <source>The update didn&apos;t install</source>
         <translation>アップデートがインストールされませんでした</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="984"/>
+        <location filename="rust_strings.h" line="988"/>
         <source>The update is installed. Restart NectarLink to use it.</source>
         <translation>アップデートがインストールされました。NectarLinkを再起動してご利用ください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="987"/>
+        <location filename="rust_strings.h" line="991"/>
         <source>Update now, or later from Settings.</source>
         <translation>今すぐ更新するか、後で「設定」から更新してください。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="988"/>
+        <location filename="rust_strings.h" line="992"/>
         <source>Updates for this copy come from your package manager.</source>
         <translation>このインストールの更新はパッケージマネージャーから提供されます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="989"/>
+        <location filename="rust_strings.h" line="993"/>
         <source>Your phone reconnects on its own.</source>
         <translation>スマートフォンが自動的に再接続されます。</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="986"/>
+        <location filename="rust_strings.h" line="990"/>
         <source>Update</source>
         <translation>更新</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="985"/>
+        <location filename="rust_strings.h" line="989"/>
         <source>There&apos;s no update to install.</source>
         <translation>インストールするアップデートはありません。</translation>
     </message>
@@ -21870,17 +21929,17 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
 <context>
     <name>Webcam</name>
     <message>
-        <location filename="rust_strings.h" line="990"/>
+        <location filename="rust_strings.h" line="994"/>
         <source>Starting camera on %1…</source>
         <translation>%1 でカメラを起動しています…</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="991"/>
+        <location filename="rust_strings.h" line="995"/>
         <source>Streaming %1 × %2 · %3 fps from %4</source>
         <translation>%4 から %1 × %2 · %3 fps でストリーミング中</translation>
     </message>
     <message>
-        <location filename="rust_strings.h" line="992"/>
+        <location filename="rust_strings.h" line="996"/>
         <source>This PC can&apos;t decode the phone&apos;s camera video.</source>
         <translation>この PC ではスマートフォンのカメラ映像をデコードできません。</translation>
     </message>
