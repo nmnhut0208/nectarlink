@@ -135,7 +135,6 @@ import app.nectarlink.android.ui.theme.LocalHomeCardColors
 import app.nectarlink.android.ui.theme.LocalGlassTheme
 import app.nectarlink.android.ui.theme.LocalReducedMotion
 import app.nectarlink.android.ui.theme.bentoWell
-import app.nectarlink.android.ui.theme.glassModalBlur
 import app.nectarlink.android.ui.theme.glassModalContainerColor
 import app.nectarlink.android.ui.theme.glassModalScrimColor
 import app.nectarlink.android.ui.theme.liquidGlassCard
@@ -184,7 +183,6 @@ import kotlinx.coroutines.withContext
 @Composable
 fun HomeScreen(
     state: CoreState,
-    @Suppress("UNUSED_PARAMETER") showNowPlaying: Boolean = true,
     /** The crash card, when there's a crash to offer to report. */
     crashCard: (@Composable () -> Unit)? = null,
     onRing: (id: String, on: Boolean) -> Unit,
@@ -386,9 +384,6 @@ fun HomeScreen(
         finishEditMode()
     }
 
-    val anyModalOpen = browseFilesPcId != null || showClipboardHistory || showTimeline ||
-        editState.galleryOpen || editState.chooseCardId != null
-
     // Scroll to newly added card once the Add cards sheet closes and pulse its border.
     LaunchedEffect(editState.flashCardId, editState.flashTick, editState.galleryOpen) {
         val cardId = editState.flashCardId ?: return@LaunchedEffect
@@ -486,7 +481,7 @@ fun HomeScreen(
     Box(modifier = modifier) {
         LazyColumn(
             state = listState,
-            modifier = Modifier.fillMaxSize().glassModalBlur(isGlass && anyModalOpen),
+            modifier = Modifier.fillMaxSize(),
             contentPadding = androidx.compose.foundation.layout.PaddingValues(
                 start = 16.dp,
                 top = 16.dp,
@@ -923,7 +918,6 @@ internal fun WhatsNewFeaturesGuideCard(
                 cornerRadius = 24.dp,
                 isGlass = isGlass,
                 baseColor = MaterialTheme.colorScheme.secondaryContainer,
-                tintColor = MaterialTheme.colorScheme.primary,
                 outlineColor = if (isGlass) MaterialTheme.colorScheme.outlineVariant else Color.Transparent,
             )
             .padding(18.dp),
@@ -966,7 +960,6 @@ internal fun CommunityInviteCard(onJoin: () -> Unit, onDismiss: () -> Unit) {
                 cornerRadius = 24.dp,
                 isGlass = isGlass,
                 baseColor = MaterialTheme.colorScheme.surfaceContainerHigh,
-                tintColor = MaterialTheme.colorScheme.primary,
                 outlineColor = if (isGlass) MaterialTheme.colorScheme.outlineVariant else Color.Transparent,
             )
             .padding(16.dp),
@@ -1023,7 +1016,6 @@ internal fun HiveInviteCard(onTry: () -> Unit, onDismiss: () -> Unit) {
                 cornerRadius = 24.dp,
                 isGlass = isGlass,
                 baseColor = MaterialTheme.colorScheme.surfaceContainerHigh,
-                tintColor = MaterialTheme.colorScheme.primary,
                 outlineColor = if (isGlass) MaterialTheme.colorScheme.outlineVariant else Color.Transparent,
             )
             .padding(16.dp),
@@ -1082,7 +1074,6 @@ internal fun NoPairedPcCard(
                 cornerRadius = 28.dp,
                 isGlass = isGlass,
                 baseColor = MaterialTheme.colorScheme.primaryContainer,
-                tintColor = MaterialTheme.colorScheme.primary,
                 outlineColor = if (isGlass) MaterialTheme.colorScheme.outlineVariant else Color.Transparent,
             )
             .padding(22.dp),
@@ -1324,7 +1315,6 @@ internal fun PermissionsSetupCard(
                 cornerRadius = 28.dp,
                 isGlass = isGlass,
                 baseColor = MaterialTheme.colorScheme.surfaceContainer,
-                tintColor = MaterialTheme.colorScheme.primary,
                 outlineColor = if (isGlass) MaterialTheme.colorScheme.outlineVariant else Color.Transparent,
             )
             // Same insets as Home's cards, so titles and right edges line up.
@@ -2134,7 +2124,6 @@ internal fun SendQueueCard(
                 cornerRadius = 28.dp,
                 isGlass = isGlass,
                 baseColor = MaterialTheme.colorScheme.surfaceContainer,
-                tintColor = MaterialTheme.colorScheme.primary,
                 outlineColor = if (isGlass) MaterialTheme.colorScheme.outlineVariant else Color.Transparent,
             )
             .padding(20.dp),
@@ -2375,7 +2364,6 @@ internal fun TransfersCard(
                 cornerRadius = 28.dp,
                 isGlass = isGlass,
                 baseColor = MaterialTheme.colorScheme.surfaceContainer,
-                tintColor = MaterialTheme.colorScheme.primary,
                 outlineColor = if (isGlass) MaterialTheme.colorScheme.outlineVariant else Color.Transparent,
             )
             // Same insets and title as Home's cards, so the edges line up.
