@@ -576,6 +576,9 @@ change things that need a step from you, and its notes say so.
 
 ### Fixed
 
+- **A setting saved on the PC no longer undoes another one saved at the same moment.** Keeping a
+  phone's screen off, the call microphone, Play on phone, the webcam and microphone choices and a
+  few others now take their turn with every other settings change.
 - **AI agents don't see one-time codes written with a dash, on their own, or several in one message.**
   Codes like 482-913, a copied code on its own, a second code in the same message and codes in long
   text are hidden from agents now, while balances, dates, prices and phone or order numbers beside
