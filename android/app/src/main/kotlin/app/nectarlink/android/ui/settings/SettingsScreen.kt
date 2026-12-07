@@ -1174,6 +1174,8 @@ fun SettingsScreen(
                     )
                     SettingRowDivider()
                     OpenSharedFilesSetting()
+                    SettingRowDivider()
+                    ReceivedFolderSetting()
                 }
             }
         }

@@ -17,8 +17,8 @@ import java.io.File
  * there); this puts them where the user finds them: Download/Nectarlink.
  */
 object ReceivedFiles {
-    /** A received file where the user can open it. */
-    data class Published(val uri: Uri, val name: String, val mime: String)
+    /** A received file where the user can open it, and its [folder] in Download/Nectarlink (`Trip/Day 1`). */
+    data class Published(val uri: Uri, val name: String, val mime: String, val folder: String? = null)
 
     fun mimeOf(name: String): String =
         MimeTypeMap.getSingleton().getMimeTypeFromExtension(name.substringAfterLast('.', "").lowercase())
@@ -73,7 +73,7 @@ object ReceivedFiles {
             toAppDownloads(context, file, file.name, folder)
         }
         file.delete()
-        Published(uri, file.name, mime)
+        Published(uri, file.name, mime, folder)
     }.getOrNull()
 
     @RequiresApi(Build.VERSION_CODES.Q)
