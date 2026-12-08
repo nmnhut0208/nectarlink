@@ -658,6 +658,14 @@ change things that need a step from you, and its notes say so.
   [@yiriyangguang](https://github.com/yiriyangguang) for asking
   ([#1104](https://github.com/thtbee/nectarlink/issues/1104)).
 
+### Changed
+
+- **Smaller downloads.** The PC downloads are packed tighter, with the same files inside: the
+  Windows installers, the Mac disk image and the .rpm are about a third smaller, and the .deb,
+  AppImage and tarball a little smaller. Windows setup takes a few seconds longer to unpack. The
+  Linux ARM64 CLI is now `Nectarlink-<version>-linux-aarch64-cli.tar.xz`: unpack it with
+  `tar -xf`.
+
 ### Fixed
 
 - **Keep phone screen off works for app windows on Android 14 and later.** Opening an app from
