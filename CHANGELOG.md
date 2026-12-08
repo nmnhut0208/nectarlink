@@ -660,6 +660,10 @@ change things that need a step from you, and its notes say so.
 
 ### Fixed
 
+- **Settings opens without a pause.** Opening it built all 22 sections, and every sheet in them,
+  before it showed anything. It now builds the section you open and fills in the others in the
+  background, a little each frame. Search and links to a setting still find everything, and each
+  sheet is built the first time it opens.
 - **The app shows only replies from the NectarLink team and from people who sent reports.** A
   report's conversation in the app, and its notification, also showed comments anyone on GitHub left
   on the issue. Someone used that to post a harmful command on reports. Other people's comments now
