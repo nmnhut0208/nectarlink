@@ -220,6 +220,20 @@ Item {
             compare(page.findRow("help", "island"), null, "a row is looked for in its own section")
         }
 
+        // The innermost visible item at `item`'s middle, for a failure message.
+        function deepestAt(from, item) {
+            let at = item.mapToItem(from, item.width / 2, item.height / 2)
+            let found = from
+            for (;;) {
+                const next = found.childAt(at.x, at.y)
+                if (!next)
+                    break
+                at = found.mapToItem(next, at.x, at.y)
+                found = next
+            }
+            return String(found) + " " + (found.objectName || "")
+        }
+
         // Scrolls `item` into view in its section and waits for it.
         function reveal(page, section, item) {
             page.showSection(section, item)
@@ -241,7 +255,7 @@ Item {
             verify(!inner.activeFocusOnTab)
             // On the switch itself: one flip, not two.
             mouseClick(inner)
-            compare(Preferences.nectarIslandCalls, false)
+            compare(Preferences.nectarIslandCalls, false, "under the click: " + deepestAt(page, inner))
             verify(!inner.shownOn)
             // On the chip's words.
             mouseClick(chip, 12, chip.height / 2)

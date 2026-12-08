@@ -4068,10 +4068,7 @@ Item {
                                             }
 
                                             HoverHandler { cursorShape: Theme.controlCursor }
-                                            TapHandler {
-                                                gesturePolicy: TapHandler.ReleaseWithinBounds
-                                                onTapped: trigSwitch.flip()
-                                            }
+                                            TapHandler { onTapped: trigSwitch.flip() }
                                         }
                                     }
                                 }
